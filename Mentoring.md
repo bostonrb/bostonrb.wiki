@@ -9,6 +9,7 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 * [[Rob Kaufman]]
 
 ## Proteges
+* [[David Clark]]
 * [[Lindsey Mysse]]
 * [[Liana Leahy]]
 
