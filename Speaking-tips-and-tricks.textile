@@ -1,0 +1,5 @@
+* Use big fonts (especially while editing text or in the console).
+* Don't put information on the bottom third of your slides because it's hard for people to see.  Similarly, when using the command line move your window up so that the prompt isn't at the bottom of the screen.
+* When talking, aim your voice toward the people in the back of the room so everyone can hear.
+* If someone asks you a question, repeat it.
+* Don't compete with your own slides.  If you have a text-heavy slide, people will either be reading your slide or listening to you, but not both.
