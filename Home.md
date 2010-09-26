@@ -6,6 +6,7 @@ We have an active [email list](http://groups.google.com/group/boston-rubygroup) 
 
 ## Directory
 
+* [[Companies]]: companies in Boston working with Ruby
 * [[Events]]: upcoming events of interest to Boston Rubyists
 * [[People]]: the fine folk who make up this community
 * [[Places]]: great coffee shops to code at, offices of Ruby companies, etc.
