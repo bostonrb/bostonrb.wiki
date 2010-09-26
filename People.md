@@ -1,6 +1,6 @@
 The fine folk who make up this community.
 
-Format is: Name, nicknames on Github, Twitter, IRC, etc.
+Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists alphabetical.
 
 ## Rubyists
 
