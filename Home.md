@@ -1,0 +1,3 @@
+Boston.rb is a user group in Boston organized around the [Ruby programming language](http://www.ruby-lang.org/en/).
+
+We meet on the second Tuesday of every month at [Sermo's office near Kendall Square](http://maps.google.com/maps?q=215+First+Street,+Cambridge,+MA,+02142) at 7pm. Meetings are about two hours long and there are usually two speakers who give presentations. Often there are raffles for technical books, discounts to conferences, etc. People announce job openings. Afterwards (9pm), many Rubyists go to a bar in [One Kendall Square](http://maps.google.com/maps?q=1+kendall+square+cambridge) such as the Cambridge Brewing Company, The Friendly Toast, Flattop Johnny's or Tommy Doyle's.
