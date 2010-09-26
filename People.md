@@ -1,0 +1,22 @@
+The fine folk who make up this community.
+
+Format is: Name, nicknames on Github, Twitter, IRC, etc.
+
+## Rubyists
+
+* [[Mike Burns]]
+* [[Mike Champion]], graysky
+* [[Josh Clayton]]
+* [[Dan Croak]], croaky
+* [[Phil Darnowsky]]
+* [[Tristan Dunn]]
+* [[Joe Ferris]]
+* [[Harold Giménez]]
+* [[Emma Lindsay]]
+* [[Matt Mongeau]]
+* [[Jason Morrison]], jayunit
+* [[Chad Pytel]]
+* [[Nick Quaranto]], qrush
+* [[Matthias Schmidt]]
+* [[Greg Sterndale]]
+* [[Jon Yurek]]
