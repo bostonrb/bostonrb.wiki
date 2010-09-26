@@ -1,3 +1,5 @@
+![logo](http://asset3.aws.sortfolio.com/listings/logos/827_1265430601.large.png)
+
 thoughtbot is a software consultancy based in Boston. The company is made up entirely of web developers and web designers. They have built over 50 Rails applications for clients ranging from local startups to Fortune 500 companies. They run [Test-Driven Rails](http://training.thoughtbot.com/) training about every two months.
 
 They host a monthly [[hackfest]] at their office on the first Tuesday of every month at 7pm, to which all members of Boston Ruby have an open invitation.
@@ -9,9 +11,7 @@ They host a monthly [[hackfest]] at their office on the first Tuesday of every m
 * [Github](http://github.com/thoughtbot)
 * [Twitter](http://twitter.com/thoughtbot)
 
-![logo](http://asset3.aws.sortfolio.com/listings/logos/827_1265430601.large.png)
-
-Boston Rubyists
+## Boston Rubyists
 
 * [[Mike Burns]]
 * [[Josh Clayton]]
