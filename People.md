@@ -12,6 +12,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Tristan Dunn]]
 * [[Joe Ferris]]
 * [[Harold Giménez]]
+* [[Wyatt Greene]], techiferous
 * [[Emma Lindsay]]
 * [[Matt Mongeau]]
 * [[Jason Morrison]], jayunit
