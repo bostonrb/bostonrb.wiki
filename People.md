@@ -23,4 +23,5 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Nick Quaranto]], qrush
 * [[Matthias Schmidt]]
 * [[Greg Sterndale]]
+* [[Jeremy Weiskotten]], [[jeremyw|http://github.com/jeremyw]], [[@doctorzaius|http://twitter.com/doctorzaius]]
 * [[Jon Yurek]]
