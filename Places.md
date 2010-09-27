@@ -1,0 +1,14 @@
+Where we hang out.
+
+## Regular events
+
+* Monthly meetings at [[Sermo]]
+* Monthly hackfests at [[thoughtbot]]
+
+## Coffee shops
+
+* [[1369 Central Square]]
+* [[1369 Inman Square]]
+* [[Andala Cafe]], free wireless
+* [[C3]], free wireless for an hour
+* [[Lyndell's]], wireless
