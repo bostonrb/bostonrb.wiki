@@ -1,0 +1,1 @@
+VP Engineering at a downtown Boston startup using Ruby, Python, big data (yeah, okay, there's some Java in there as well).
