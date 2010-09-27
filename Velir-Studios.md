@@ -2,7 +2,6 @@
 
 Velir Studios is a .NET/RoR consultancy located in Davis Square.  We primarily develop CMS/Data visualization web applications in .NET for large non-profit foundations.  We also have developed a number of RoR applications as well.
 
---------------
 More Info
 =======
 
@@ -11,7 +10,6 @@ More Info
 * [Twitter](http://www.twitter.com/velir)
 * [Github](http://www.github.com/Velir)
 
-----------------
 Boston Rubyists
 ============
 
