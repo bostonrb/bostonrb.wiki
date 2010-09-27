@@ -12,3 +12,4 @@ Where we hang out.
 * [[Andala Cafe]], free wireless
 * [[C3]], free wireless for an hour
 * [[Lyndell's]], wireless
+* [Diesel Cafe](http://www.diesel-cafe.com/), paid wireless
