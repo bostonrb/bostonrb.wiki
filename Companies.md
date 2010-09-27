@@ -7,6 +7,7 @@ Format is: Company, interesting details, office location
 * [[Big Room Technology]]
 * [[Bocoup]], Javascript consultancy, Fort Point Channel
 * [[thoughtbot]], Rails consultancy, near Boston Common
+* [[Velir Studios]], .NET/Rails consultancy, Davis Square
 
 ## Product companies
 
