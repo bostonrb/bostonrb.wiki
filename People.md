@@ -16,6 +16,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Wyatt Greene]], techiferous
 * [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
 * [[Emma Lindsay]]
+* [[Chris Maxwell]]
 * [[Matt Mongeau]]
 * [[Jason Morrison]], jayunit
 * [[Chad Pytel]]
