@@ -17,6 +17,8 @@ Books, blog posts, and other things to study.
 * [Version Control with Git](http://www.amazon.com/Version-Control-Git-Collaborative-Development/dp/0596520123/ref=pd_sim_b_1)
 
 ## Screencasts
-
+* [RailsCasts](http://railscasts.com/) and [AsciiCasts](http://asciicasts.com/)
+* [PeepCode](http://peepcode.com/)
+* [Remy's Screencasts](http://remi.org/)
 * [Classy Web Development with Sinatra](http://www.pragprog.com/screencasts/v-aksinatra/classy-web-development-with-sinatra)
 * [Test-Driven Development](http://www.pragprog.com/screencasts/v-kbtdd/test-driven-development) by Kent Beck
