@@ -13,8 +13,10 @@ Format is: Company, interesting details, office location
 
 * [[Backchannel Media]]
 * [[Backupify]]
+* [[Blueleaf]]
 * [[BuyWithMe]], a VC-funded group buying site
 * [[MyPunchBowl]]
+* [[PatientsLikeMe]]
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
 * [[Sermo]], VC-funded social software product company, Kendall Square
 * [[Where.com]], VC-funded, location-based mobile product, North End
