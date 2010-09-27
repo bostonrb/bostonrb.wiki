@@ -14,5 +14,6 @@ Format is: Company, interesting details, office location
 * [[Backupify]]
 * [[BuyWithMe]], a VC-funded group buying site
 * [[MyPunchBowl]]
+* [[RBM Technologies]], Retail Merchandising support, Kendall Square
 * [[Sermo]], VC-funded social software product company, Kendall Square
 * [[Where.com]], VC-funded, location-based mobile product, North End
