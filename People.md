@@ -14,6 +14,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Joe Ferris]]
 * [[Harold Giménez]]
 * [[Wyatt Greene]], techiferous
+* [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
 * [[Emma Lindsay]]
 * [[Matt Mongeau]]
 * [[Jason Morrison]], jayunit
