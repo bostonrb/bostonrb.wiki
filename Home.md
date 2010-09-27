@@ -11,3 +11,4 @@ We have an active [email list](http://groups.google.com/group/boston-rubygroup) 
 * [[People]]: the fine folk who make up this community
 * [[Places]]: great coffee shops to code at, offices of Ruby companies, etc.
 * [[Reading]]: books, blog posts, and other things to study
+* [[BookSwap]]: where unused technical books can find new homes
