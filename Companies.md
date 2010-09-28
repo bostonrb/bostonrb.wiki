@@ -16,6 +16,7 @@ Format is: Company, interesting details, office location
 * [[Blueleaf]]
 * [[BuyWithMe]], a VC-funded group buying site
 * [[MyPunchBowl]]
+* [[oneforty]]
 * [[PatientsLikeMe]]
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
 * [[Sermo]], VC-funded social software product company, Kendall Square
