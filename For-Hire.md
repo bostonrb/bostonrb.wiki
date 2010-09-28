@@ -1,0 +1,20 @@
+The following consultancies, freelancers, and individuals are available for hire.
+
+Add yourself to the "Consultancies" or "Freelancers" sections if you're available for contract work. Add yourself to the "Individuals" section if you're looking for full-time work.
+
+## Consultancies
+
+* [[the 47th]]
+* [[Big Room Technology]]
+* [[Bocoup]]
+* [[Enlight Solutions]]
+* [[thoughtbot]]
+
+## Freelancers
+
+* [[Wyatt Greene]]
+* [[Mark Bates]]
+
+## Individuals
+
+* ?
