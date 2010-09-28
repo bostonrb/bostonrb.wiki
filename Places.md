@@ -13,3 +13,9 @@ Where we hang out.
 * [[C3]], free wireless for an hour
 * [[Lyndell's]], wireless
 * [Diesel Cafe](http://www.diesel-cafe.com/), paid wireless
+* [[Trident Booksellers & Cafe]]
+
+## Quiet spots
+
+* [[Boston Public Library]]
+* [[Cambridge Library]]
