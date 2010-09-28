@@ -49,7 +49,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Mike Champion]], graysky
 * [[Nick Plante]]
 * [[Nick Quaranto]], qrush
-* [[Pascal Rettig]]
+* [[Pascal Rettig]], cykod
 * [[Pat Shaughnessy]]
 * [[Paul Morganthall]], fuzzymuzzle
 * [[Phil Darnowsky]]
