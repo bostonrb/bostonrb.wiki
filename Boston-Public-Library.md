@@ -2,12 +2,11 @@
 
 Check out the Bates Room (photo above). Free wireless with a library card. 
 
-Monday-Thursday, 9am to 9pm
-Friday-Saturday, 9am to 5pm
-Sunday (October to May), 1pm to 5pm
+* Monday-Thursday, 9am to 9pm
+* Friday-Saturday, 9am to 5pm
+* Sunday (October to May), 1pm to 5pm
 
-700 Boylston St
-Boston, MA
+700 Boylston St, Boston, MA
 
 ## More Info
 
