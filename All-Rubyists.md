@@ -59,6 +59,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Ryan Angilly]]
 * [[Sean Hussey]]
 * [[Susan Tucker]]
+* [[Tom Cocca]]
 * [[Tom Dyer]]
 * [[Tristan Dunn]]
 * [[Victor Costan]]
