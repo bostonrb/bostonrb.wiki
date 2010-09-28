@@ -9,6 +9,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Bocoup]]
 * [[Enlight Solutions]]
 * [[thoughtbot]]
+* [[Velir Studios]]
 
 ## Freelancers
 
