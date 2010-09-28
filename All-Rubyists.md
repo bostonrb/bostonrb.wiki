@@ -9,6 +9,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Mike Burns]]
 * [[Braulio Carreno]]
 * [[Brandon Casci]]
+* [[Tom Dyer]]
 * [[Mike Champion]], graysky
 * [[Matt Conway]], [[wr0ngway|http://github.com/wr0ngway]], [[mattconway|http://twitter.com/mattconway]]
 * [[Josh Clayton]]
