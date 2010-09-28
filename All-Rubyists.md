@@ -1,65 +1,65 @@
 Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists alphabetical. Please add your Gravatar to your page so we can put faces to names!
 
-* [[Ryan Angilly]]
-* [[Mark Bates]]
-* [[David Berube]]
-* [[Mike Breen]], hardbap
-* [[Gregory Brown]]
-* [[Evan Burchard]]
-* [[Mike Burns]]
-* [[Braulio Carreno]]
-* [[Brandon Casci]]
-* [[Tom Dyer]]
-* [[Mike Champion]], graysky
-* [[Matt Conway]], [[wr0ngway|http://github.com/wr0ngway]], [[mattconway|http://twitter.com/mattconway]]
-* [[Josh Clayton]]
-* [[Victor Costan]]
-* [[Dan Croak]], croaky
-* [[Jonathan Dance]]
-* [[Phil Darnowsky]]
-* [[Angus Davis]]
-* [[Brian Del Vecchio]], hybernaut
-* [[Tristan Dunn]]
-* [[Jeremy Durham]]
-* [[Jay Fallon]]
-* [[Chris Fernandez]]
-* [[Joe Ferris]]
-* [[Harold Giménez]]
-* [[Wyatt Greene]], techiferous
-* [[Matt Griffin]]
-* [[Robby Grossman]], freerobby
-* [[Jason Haruska]]
-* [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
-* [[Chris Houhoulis]]
-* [[Sean Hussey]]
-* [[Craig Jolicoeur]]
-* [[Liana Leahy]]
-* [[Emma Lindsay]]
-* [[Michael Macasek]]
-* [[Charles Magid]]
-* [[Chris Maxwell]]
-* [[James McElhiney]], bitwelder
-* [[Kevin Menard]]
-* [[Matt Mongeau]]
-* [[Paul Morganthall]], fuzzymuzzle
-* [[Jason Morrison]], jayunit
 * [[Amy Newell]]
-* [[Ron Newman]]
-* [[Joel Oliveira]], jayroh
+* [[Andrew Rollins]]
+* [[Angus Davis]]
 * [[Ben Orenstein]], r00k
-* [[Dan Pickett]]
-* [[Jon Pierce]]
-* [[Nick Plante]]
-* [[Dev Purkayastha]]
+* [[Brandon Casci]]
+* [[Braulio Carreno]]
+* [[Brian Del Vecchio]], hybernaut
 * [[Chad Pytel]]
+* [[Charles Magid]]
+* [[Chris Fernandez]]
+* [[Chris Houhoulis]]
+* [[Chris Maxwell]]
+* [[Craig Jolicoeur]]
+* [[Dan Croak]], croaky
+* [[Dan Pickett]]
+* [[David Berube]]
+* [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
+* [[Dev Purkayastha]]
+* [[Emma Lindsay]]
+* [[Evan Burchard]]
+* [[Foy Savas]]
+* [[Greg Sterndale]]
+* [[Gregory Brown]]
+* [[Harold Giménez]]
+* [[James McElhiney]], bitwelder
+* [[Jason Haruska]]
+* [[Jason Morrison]], jayunit
+* [[Jay Fallon]]
+* [[Jeremy Durham]]
+* [[Jeremy Weiskotten]], [[jeremyw|http://github.com/jeremyw]], [[@doctorzaius|http://twitter.com/doctorzaius]]
+* [[Joe Ferris]]
+* [[Joel Oliveira]], jayroh
+* [[Jon Pierce]]
+* [[Jon Yurek]]
+* [[Jonathan Dance]]
+* [[Josh Clayton]]
+* [[Kevin Menard]]
+* [[Liana Leahy]]
+* [[Mark Bates]]
+* [[Matt Conway]], [[wr0ngway|http://github.com/wr0ngway]], [[mattconway|http://twitter.com/mattconway]]
+* [[Matt Griffin]]
+* [[Matt Mongeau]]
+* [[Matthias Schmidt]]
+* [[Michael Macasek]]
+* [[Mike Breen]], hardbap
+* [[Mike Burns]]
+* [[Mike Champion]], graysky
+* [[Nick Plante]]
 * [[Nick Quaranto]], qrush
 * [[Pascal Rettig]]
-* [[Andrew Rollins]]
-* [[Robert Sanchez]]
-* [[Foy Savas]]
-* [[Matthias Schmidt]]
 * [[Pat Shaughnessy]]
-* [[Greg Sterndale]]
+* [[Paul Morganthall]], fuzzymuzzle
+* [[Phil Darnowsky]]
+* [[Robby Grossman]], freerobby
+* [[Robert Sanchez]]
+* [[Ron Newman]]
+* [[Ryan Angilly]]
+* [[Sean Hussey]]
 * [[Susan Tucker]]
-* [[Jeremy Weiskotten]], [[jeremyw|http://github.com/jeremyw]], [[@doctorzaius|http://twitter.com/doctorzaius]]
-* [[Jon Yurek]]
+* [[Tom Dyer]]
+* [[Tristan Dunn]]
+* [[Victor Costan]]
+* [[Wyatt Greene]], techiferous
