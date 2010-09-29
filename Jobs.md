@@ -1,5 +1,15 @@
 Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be removed to keep the list clean. Feel free to add it back if you're still trying to fill the job.
 
+## PatientsLikeMe
+
+The health care system doesn't work for patients. But you can help change that. [PatientsLikeMe](http://www.patientslikeme.com/about) is leading the social medicine space by focusing on the sharing of real-world data.
+
+We've proven our concept and are now looking for several Senior Engineers to join our team as we change the world.
+
+Not only should you enjoy writing well organized, highly tested code, but you should also enjoy working with a brilliant group of teammates and stakeholders to solve hard problems in both software engineering and science.
+
+[Read More](http://www.patientslikeme.com/about/careers/1-experienced-ruby-on-rails-developers)
+
 ## FashionPlaytes
 
 [FashionPlaytes](fashionplaytes.com) is seeking a Ruby on Rails application developer with the experience and skills to take a leading role in helping us grow to the next level.
