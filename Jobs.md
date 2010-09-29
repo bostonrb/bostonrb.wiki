@@ -1,5 +1,17 @@
 Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be removed to keep the list clean. Feel free to add it back if you're still trying to fill the job.
 
+## Blueleaf
+
+[Blueleaf](http://www.blueleaf.com) is an angel-funded startup building a new way to deliver financial services online that we believe will become THE investing interface on the web. We are seeking a bright, passionate, fearless Rails developer to join our small, top-notch team and contribute across the stack.
+
+We use Rails, jQuery, Haml, Sass, and Git, with RSpec and Cucumber for BDD.
+
+Drop us a line at **engjobs@blueleaf.com**. Please include a resume and links to any online work that you're proud of (sites, GitHub, blog, etc.). 
+
+We offer competitive early stage compensation and equity. No recruiters or contractors please.
+
+[Read More](http://www.blueleaf.com/about/careers-opportunities/)
+
 ## PatientsLikeMe
 
 The health care system doesn't work for patients. But you can help change that. [PatientsLikeMe](http://www.patientslikeme.com/about) is leading the social medicine space by focusing on the sharing of real-world data.
