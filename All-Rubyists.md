@@ -58,7 +58,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Ron Newman]]
 * [[Ryan Angilly]]
 * [[Sean Hussey]]
-* [[Susan Tucker]]
+* [[Susan McM. Tucker]], [[susanmcmtucker|http://twitter.com/susanmcmtucker]]
 * [[Tom Cocca]]
 * [[Tom Dyer]]
 * [[Tristan Dunn]]
