@@ -14,6 +14,8 @@ Where we hang out.
 * [[Lyndell's]], wireless
 * [Diesel Cafe](http://www.diesel-cafe.com/), paid wireless
 * [[Trident Booksellers and Cafe]]
+* [[Bloc 11]] Union Square, paid wireless]]
+* [[Sherman Cafe]] Union Square, first hour free
 
 ## Quiet spots
 
