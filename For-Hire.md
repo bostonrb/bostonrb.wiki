@@ -8,6 +8,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Big Room Technology]]
 * [[Bocoup]]
 * [[Enlight Solutions]]
+* [[Mojo Tech|http://www.mojotech.com]]
 * [[thoughtbot]]
 * [[Velir Studios]]
 
