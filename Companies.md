@@ -10,6 +10,7 @@ Format is: Company, interesting details, office location
 * [[McKinsey & Company]], management consulting
 * [[thoughtbot]], Rails consultancy, near Boston Common
 * [[Velir Studios]], .NET/Rails consultancy, Davis Square
+* [[Vermonster]], Ruby/Rails (some Python and Perl) consultancy, Post Office Sq. Boston
 
 ## Product companies
 
