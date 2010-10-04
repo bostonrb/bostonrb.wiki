@@ -36,6 +36,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Jon Pierce]]
 * [[Jon Yurek]]
 * [[Jonathan Dance]]
+* [[Jonathan Hinkle]], hynkle
 * [[Josh Clayton]]
 * [[Kevin Bedell]], github: [[kevinzen|http://github.com/kevinzen]], twitter: [[kbedell|http://twitter.com/kbedell]], blog:  [[kbedell.com|http://kbedell.com]]
 * [[Kevin Menard]]
