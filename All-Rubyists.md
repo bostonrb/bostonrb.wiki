@@ -37,6 +37,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Jon Yurek]]
 * [[Jonathan Dance]]
 * [[Josh Clayton]]
+* [[Kevin Bedell]], github: [[kevinzen|http://github.com/kevinzen]], twitter: [[kbedell|http://twitter.com/kbedell]], blog:  [[kbedell.com|http://kbedell.com]]
 * [[Kevin Menard]]
 * [[Liana Leahy]]
 * [[Mark Bates]]
