@@ -1,0 +1,1 @@
+Hackfests are events for Boston developers to get together to code instead of listen to lectures. They are open to developers of all skill levels.
