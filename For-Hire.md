@@ -11,6 +11,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[thoughtbot]]
 * [[Velir Studios]]
+* [[Vermonster]]
 
 ## Freelancers
 
