@@ -1,6 +1,7 @@
 [[http://www.patientslikeme.com]]
 
 **Technology Stack**
+=============
 PatientsLikeMe is one of the largest and longest running Rails web applications, with a good volume of traffic, complex user data, and broad automated test coverage.  Some of the technologies we use are:
 * Apache / ha_proxy / Passenger
 * Rails 2.3.5
@@ -15,6 +16,7 @@ PatientsLikeMe is one of the largest and longest running Rails web applications,
 
 
 **About**
+========
 Founded in 2004 by three MIT engineers whose collective experience spans from running the world's only non-profit biotechnology laboratory to large-scale online commerce applications, PatientsLikeMe is a privately funded company dedicated to making a difference in the lives of patients diagnosed with life-changing diseases. Our personal experiences with ALS (Lou Gehrig's disease) inspired us to create a community of patients, doctors, and organizations that inspires, informs, and empowers individuals. We're committed to providing patients with access to the tools, information, and experiences that they need to take control of their disease.
 
 In 1998, a young carpenter named Stephen Heywood was diagnosed with ALS. The Heywood family began taking charge of Stephen's care, searching the world over for ideas that would extend his life and improve the way he lived. This set in motion a series of events that have led to PatientsLikeMe, a new system of medicine by patients for patients. We're here to give patients the power to control their disease and to share what they learn with others. We're here to help you.
