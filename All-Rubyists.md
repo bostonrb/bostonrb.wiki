@@ -26,6 +26,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Harold Giménez]]
 * [[James McElhiney]], bitwelder
 * [[Jason Haruska]]
+* [[Brian Kaney]], bkaney
 * [[Jason Morrison]], jayunit
 * [[Jay Fallon]]
 * [[Jeremy Durham]]
