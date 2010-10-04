@@ -4,7 +4,7 @@ Vermonster, a small consulting firm located in downtown Boston MA.  Vermonster h
 
 ## More Info
 * [[Contact|http://vermonster.com/contact/]]
-* [[Website|http://vermonster/com]]
+* [[Website|http://vermonster.com]]
 
 ## Rubyists
 
