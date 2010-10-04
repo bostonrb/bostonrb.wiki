@@ -1,11 +1,8 @@
 Upcoming events of interest to Boston Rubyists.
 
-## September
-
-* **29th** at [[Andala Cafe]], [[Open Coffee]]
-
 ## October
 
+* **4th** at [[thoughtbot]], [Android hackfest](http://bostonandroid.org/)
 * **5th** at [[thoughtbot]], [[Hackfest]]
 * **6th** in Colorado, ["mountain.rb"](http://mountainrb.com/)
 * **7th** at [[Cambridge Innovation Center]], [[Venture Cafe]] with Jamie Goldstein of Northbridge Venture Partners and Charles Huang of Spark Capital
