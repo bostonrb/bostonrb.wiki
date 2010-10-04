@@ -7,6 +7,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Brandon Casci]]
 * [[Braulio Carreno]]
 * [[Brian Del Vecchio]], hybernaut
+* [[Brian Kaney]], bkaney
 * [[Chad Pytel]]
 * [[Charles Magid]]
 * [[Chris Fernandez]]
@@ -26,7 +27,6 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Harold Giménez]]
 * [[James McElhiney]], bitwelder
 * [[Jason Haruska]]
-* [[Brian Kaney]], bkaney
 * [[Jason Morrison]], jayunit
 * [[Jay Fallon]]
 * [[Jeremy Durham]]
