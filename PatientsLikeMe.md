@@ -3,6 +3,7 @@
 **Technology Stack**
 =============
 PatientsLikeMe is one of the largest and longest running Rails web applications, with a good volume of traffic, complex user data, and broad automated test coverage.  Some of the technologies we use are:
+
 * Apache / ha_proxy / Passenger
 * Rails 2.3.5
 * Postgres
