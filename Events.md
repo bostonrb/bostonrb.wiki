@@ -6,7 +6,7 @@ Upcoming events of interest to Boston Rubyists.
 
 ## October
 
-* **5th** at [[thoughtbot]], Hackfest
+* **5th** at [[thoughtbot]], [[Hackfest]]
 * **6th** in Colorado, ["mountain.rb"](http://mountainrb.com/)
 * **7th** at [[Cambridge Innovation Center]], [[Venture Cafe]] with Jamie Goldstein of Northbridge Venture Partners and Charles Huang of Spark Capital
 * **12th** at [[Sermo]], "Transitioning from BackgroundRB to Resque" and "Websockets with Ruby"
