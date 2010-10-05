@@ -40,6 +40,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Josh Clayton]]
 * [[Kevin Bedell]], github: [[kevinzen|http://github.com/kevinzen]], twitter: [[kbedell|http://twitter.com/kbedell]], blog:  [[kbedell.com|http://kbedell.com]]
 * [[Kevin Menard]]
+* [[Kyle Bolton]],  [[kb|http://github.com/kb]], [[@kyle_bolton|http://twitter.com/kyle_bolton]]
 * [[Liana Leahy]]
 * [[Mark Bates]]
 * [[Matt Conway]], [[wr0ngway|http://github.com/wr0ngway]], [[mattconway|http://twitter.com/mattconway]]
