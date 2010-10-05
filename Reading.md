@@ -16,7 +16,13 @@ Books, blog posts, and other things to study.
 * [RSpec Book](http://www.pragprog.com/titles/achbd/the-rspec-book) ("Behaviour Driven Development with RSpec, Cucumber, and Friends") by David Chelismky, Dave Astels, Aslak Hellesøy, Bryan Helmkamp
 * [Version Control with Git](http://www.amazon.com/Version-Control-Git-Collaborative-Development/dp/0596520123/ref=pd_sim_b_1)
 
+## Blog Posts
+
+* [An Introduction to Outside-In Development](http://rubylearning.com/blog/2010/10/05/outside-in-development/)
+* [Team Rotations](http://robots.thoughtbot.com/post/1133585959/team-rotations)
+
 ## Screencasts
+
 * [RailsCasts](http://railscasts.com/) and [AsciiCasts](http://asciicasts.com/)
 * [PeepCode](http://peepcode.com/)
 * [Remy's Screencasts](http://remi.org/)
