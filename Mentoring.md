@@ -5,3 +5,4 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 * [[Ben Orenstein]]
 * [[Dan Croak]]
 * [[Dan Pickett]]
+* [[Greg Sterndale]]
