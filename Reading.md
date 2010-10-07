@@ -15,6 +15,9 @@ Books, blog posts, and other things to study.
 * [Ruby on Rails Tutorial](http://railstutorial.org/) by Michael Hartl
 * [RSpec Book](http://www.pragprog.com/titles/achbd/the-rspec-book) ("Behaviour Driven Development with RSpec, Cucumber, and Friends") by David Chelismky, Dave Astels, Aslak Hellesøy, Bryan Helmkamp
 * [Version Control with Git](http://www.amazon.com/Version-Control-Git-Collaborative-Development/dp/0596520123/ref=pd_sim_b_1)
+* [Design Patterns: Elements of Reusable Object-Oriented Software](http://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612) by Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides
+* [xUnit Test Patterns: Refactoring Test Code](http://www.amazon.com/xUnit-Test-Patterns-Refactoring-Code/dp/0131495054/) by Gerard Meszaros
+* [Ruby Best Practices](http://www.amazon.com/Ruby-Best-Practices-Gregory-Brown/dp/0596523009/) by Gregory T Brown
 
 ## Blog Posts
 
