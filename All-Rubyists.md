@@ -22,7 +22,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Emma Lindsay]]
 * [[Evan Burchard]]
 * [[Foy Savas]]
-* [[Greg Sterndale]]
+* [[Greg Sterndale]], sternicus
 * [[Gregory Brown]]
 * [[Harold Giménez]]
 * [[James McElhiney]], bitwelder
