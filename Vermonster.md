@@ -8,9 +8,9 @@ Vermonster, a small consulting firm located in downtown Boston MA.  Vermonster h
 
 ## Rubyists
 
-* Shana Golden
-* Jonathan Hinkle
-* Brian Kaney
-* Steve Masterman
-* Jason Powers
-* Greg Salmon
+* [[Shana Golden]]
+* [[Jonathan Hinkle]]
+* [[Brian Kaney]]
+* [[Steve Masterman]]
+* [[Jason Powers]]
+* [[Greg Salmon]]
