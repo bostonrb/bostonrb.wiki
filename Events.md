@@ -2,10 +2,6 @@ Upcoming events of interest to Boston Rubyists.
 
 ## October
 
-* **4th** at [[thoughtbot]], [Android hackfest](http://bostonandroid.org/)
-* **5th** at [[thoughtbot]], [[Hackfest]]
-* **6th** in Colorado, ["mountain.rb"](http://mountainrb.com/)
-* **6th** at [[Bocoup]], ["jQuery Meetup"](http://meetups.jquery.com/events/jquery-ui-and-the-widget)
 * **7th** at [[Cambridge Innovation Center]], [[Venture Cafe]] with Jamie Goldstein of Northbridge Venture Partners and Charles Huang of Spark Capital
 * **12th** at [[Sermo]], "Transitioning from BackgroundRB to Resque" and "Websockets with Ruby"
 * **12th-13th** at [[thoughtbot]], ["Test-Driven Rails"](https://training.thoughtbot.com/courses/17-test-driven-rails/registrations/new) training
