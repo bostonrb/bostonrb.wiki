@@ -7,6 +7,7 @@ We have an active [email list](http://groups.google.com/group/boston-rubygroup) 
 ## Directory
 
 * [[BookSwap]]: where unused technical books can find new homes
+* [[Contracts]]: people and organizations seeking to hire Boston Rubyists on a contract basis
 * [[Companies]]: companies in Boston working with Ruby
 * [[Events]]: upcoming events of interest to Boston Rubyists
 * [[Jobs]]: open Ruby positions at Boston companies
