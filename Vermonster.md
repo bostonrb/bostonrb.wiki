@@ -11,6 +11,6 @@ Vermonster, a small consulting firm located in downtown Boston MA.  Vermonster h
 * Shana Golden
 * Jonathan Hinkle
 * Brian Kaney
-* Stephen Masterman
+* Steve Masterman
 * Jason Powers
 * Greg Salmon
