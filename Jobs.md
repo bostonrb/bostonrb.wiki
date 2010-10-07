@@ -37,3 +37,28 @@ Practically Green is a rapidly-growing, funded startup helping people get a litt
 It would be ideal if you have experience with multi-server Ruby applications development and deployment, and have lived through (and enjoyed) fast-growth startup cycles before.
 
 Please email jason / practically green with your thoughts, and links to (whichever apply): applications you've built, your Github, your blog, your Twitter, your LinkedIn profile.
+
+## SaveWave
+
+SaveWave is a startup based in Waltham, MA. We're looking for Rubyists to help us build the future of digital couponing.
+
+Responsibilities:
+Design and implement Web applications using Ruby and Rails 3
+Design and implement RESTful Web Service APIs
+Database design
+
+Experience:
+Extensive experience with Ruby or other dynamic languages
+Extensive experience with web frameworks
+Experience with large scale web application deployments a plus
+Database expertise a plus
+TDD/BDD a plus
+
+Skills:
+Strong CS fundamentals
+Dynamic Languages (Ruby/Python)
+Relational Databases (MySQL preferred)
+NoSQL Databases a plus (MongoDB preferred)
+
+
+If interested, please send a copy of your resume to jobs@savewave.com
