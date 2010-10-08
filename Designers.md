@@ -10,7 +10,7 @@ Designers often focus on:
 
 ## Some excellent local designers
 
-* [[Chad Mazzola]]
+* [[Chad Mazzola]], github: [[ubuwaits|http://github.com/ubuwaits]], twitter: [[ubuwaits|http://twitter.com/ubuwaits]]
 * [[Fred Yates]]
 * [[Kyle Fiedler]]
 * [[Jason Robb]]
