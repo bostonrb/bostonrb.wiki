@@ -1,5 +1,7 @@
 Books, blog posts, and other things to study.
 
+Some of these book may be available via the [[BookSwap]], where unused technical books can find new homes. We encourage each other to share our old books with one another
+
 ## Books
 
 * [Agile Web Development with Rails](http://www.pragprog.com/titles/rails4/agile-web-development-with-rails) by David Heinemeir Hansson
@@ -23,18 +25,3 @@ Books, blog posts, and other things to study.
 
 * [An Introduction to Outside-In Development](http://rubylearning.com/blog/2010/10/05/outside-in-development/) by [[Harold Gimenez]]
 * [Team Rotations](http://robots.thoughtbot.com/post/1133585959/team-rotations) by [[Dan Croak]]
-
-## Screencasts
-
-* [RailsCasts](http://railscasts.com/) and [AsciiCasts](http://asciicasts.com/)
-* [PeepCode](http://peepcode.com/)
-* [Remy's Screencasts](http://remi.org/)
-* [Classy Web Development with Sinatra](http://www.pragprog.com/screencasts/v-aksinatra/classy-web-development-with-sinatra)
-* [Test-Driven Development](http://www.pragprog.com/screencasts/v-kbtdd/test-driven-development) by Kent Beck
-* [A Metaprogramming Spellbook](http://vimeo.com/channels/rubykaigi2010#14550567) by Paulo Perrota
-* [Vim for Rails Developers](http://www.codeulatescreencasts.com/products/vim-for-rails-developers) by [[Ben Orenstein]]
-
-## Podcasts
-
-* [Ruby5](ruby5.envylabs.com)
-* [The Ruby Show](http://5by5.tv/rubyshow)
