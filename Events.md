@@ -2,8 +2,6 @@ Upcoming events of interest to Boston Rubyists.
 
 ## October
 
-Monday, October 11th
-
 * **11th** at MIT Building E51, [Boston MySQL Meetup](http://www.meetup.com/mysqlbos/), "Rows Versus Columns: Which One Is Best For You?", 7PM
 * **12th** at [[Sermo]], "Transitioning from BackgroundRB to Resque" and "Websockets with Ruby"
 * **12th-13th** at [[thoughtbot]], ["Test-Driven Rails"](https://training.thoughtbot.com/courses/17-test-driven-rails/registrations/new) training
