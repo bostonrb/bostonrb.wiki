@@ -13,9 +13,11 @@ Designers often focus on:
 * [[Chad Mazzola]]
 * [[Fred Yates]]
 * [[Kyle Fiedler]]
+* [[Jason Robb]]
+* [[Patrick Haney]]
 * [[Phil LaPier]]
 
 ## More Info
 
 * [Sortfolio Boston](http://sortfolio.com/boston)
-* [[Dribbblers in Boston](http://dribbble.com/search/users?q=boston)
+* [Dribbblers in Boston](http://dribbble.com/search/users?q=boston)
