@@ -8,5 +8,5 @@ Boston sports fan. Hell of a nice guy.
 
 ## More Info
 
-* [[Twitter]](http://twitter.com/#!/hardbap)
-* [[Github]](http://github.com/hardbap)
+* [Twitter](http://twitter.com/#!/hardbap)
+* [Github](http://github.com/hardbap)
