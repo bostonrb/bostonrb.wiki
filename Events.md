@@ -9,7 +9,7 @@ Upcoming events of interest to Boston Rubyists.
 * **15th** at [[Bocoup]], ["Intro to jQuery Training"](http://loft.bocoup.com/intro-to-jquery-2010-10-15/)
 * **16th** at the Hilton at Logan Airport, ["jQuery Conference"](http://events.jquery.org/2010/boston/)
 * **18th** at [[thoughtbot]], [Boston Android](http://bostonandroid.org/) hackfest
-* ** 19th** at [[Backchannelmedia]], [[Hackfest]]
+* ** 19th** at [[Backchannel Media]], [[Hackfest]]
 * ** 20th** at [[Andala Cafe]], [[Open Coffee]]
 * **20th** at MIT Building E51, Room 325, [Boston Linux and Unix](http://www.blu.org/) "Hardware Hacking: Atomic Clock Building", 6:30pm
 
