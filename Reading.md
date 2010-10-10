@@ -25,3 +25,4 @@ Some of these book may be available via the [[BookSwap]], where unused technical
 
 * [An Introduction to Outside-In Development](http://rubylearning.com/blog/2010/10/05/outside-in-development/) by [[Harold Gimenez]]
 * [Team Rotations](http://robots.thoughtbot.com/post/1133585959/team-rotations) by [[Dan Croak]]
+* [Roadmap for Learning Rails](http://techiferous.com/2010/07/roadmap-for-learning-rails/) by [[Wyatt Greene]]
