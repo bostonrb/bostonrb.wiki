@@ -1,5 +1,7 @@
 Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be removed to keep the list clean. Feel free to add it back if you're still trying to fill the job.
 
+We advise that you list information about the job, not past experience of a good candidate or desired skills.
+
 ## Blueleaf
 
 [Blueleaf](http://www.blueleaf.com) is an angel-funded startup building a new way to deliver financial services online that we believe will become THE investing interface on the web. We are seeking a bright, passionate, fearless Rails developer to join our small, top-notch team and contribute across the stack.
