@@ -11,5 +11,5 @@ Upcoming events of interest to Boston Rubyists.
 
 ## November
 
-* **3rd** at [[Microsoft NERD]], ["Gamestorming"](http://www.meetup.com/uxboston/calendar/14804437/) [UX Book Club Boston](http://uxboston.com/), 7pm
+* **3rd** at [[NERD Center]], ["Gamestorming"](http://www.meetup.com/uxboston/calendar/14804437/) [UX Book Club Boston](http://uxboston.com/), 7pm
 * **11th-13th** in New Orleans, ["Rubyconf"](http://www.rubyconf.org/)
