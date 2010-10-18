@@ -2,6 +2,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 
 * [[Amy Newell]]
 * [[Andrew Rollins]]
+* [[Andrew Vargo]], [[ajvargo|http://github.com/ajvargo]], [[@ajvargo|http://twitter.com/ajvargo]]
 * [[Angus Davis]]
 * [[Ben Orenstein]], r00k
 * [[Brandon Casci]]
