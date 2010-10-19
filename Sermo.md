@@ -8,6 +8,8 @@ They've received about $37.5 million in VC funding. [Crunchbase](http://www.crun
 
 * [Map, Directions](http://maps.google.com/maps?q=215+1st+St+cambridge+%20ma+02142)
 
+Sermo is walking distance from the Kendall Square stop on the Red Line,  Lechmere on the Green Line, and the CT2 bus.
+
 ## Rubyists
 
 * [[Will Koffel]]
