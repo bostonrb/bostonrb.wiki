@@ -8,6 +8,7 @@ Upcoming events of interest to Boston Rubyists.
 * ** 19th** at [[Backchannel Media]], [[Hackfest]]
 * ** 20th** at [[Andala Cafe]], [[Open Coffee]]
 * **20th** at MIT Building E51, Room 325, [Boston Linux and Unix](http://www.blu.org/) "Hardware Hacking: Atomic Clock Building", 6:30pm
+* ** 26th** at [[RBM Technologies]], [Rails form tools & best practices workshop](http://bostonrb.org/events/201)
 
 ## November
 
