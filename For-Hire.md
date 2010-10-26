@@ -7,6 +7,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[the 47th]]
 * [[Big Room Technology]]
 * [[Bocoup]]
+* [[Cykod]]
 * [[Enlight Solutions]]
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[thoughtbot]]
