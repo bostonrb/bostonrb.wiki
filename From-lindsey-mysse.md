@@ -14,7 +14,7 @@ Thoughts on a Ruby Mentorship program (gleaned from my experience as an adult li
 
 * But having projects that inspire passion is important, also
 	- I would argue that having a place for proteges to attack subject matter they truly love is more important than working toward their skill level. If there is enough passion, the student can rise to the occasion as long as they have a tutor there to guide them through the rough patches. I can also attest to this from my personal experience with my best mentors so far in learning how to code and create circuitry. 
-	- It also provides discussion points for the student and teacher to discuss shared experience-- they are forced to communicate, therefore the teachers thinking must become clearer and the student must become more enlightened. 
+	- It also provides talking points for the student and teacher to discuss shared experience-- they are forced to communicate, therefore the teachers thinking must become clearer and the student must become more enlightened. 
 
 * the tutor can’t do all the work (and they shouldn’t do most of it)
 	- It is the students responsibility to ask questions about things they don’t understand
