@@ -21,7 +21,5 @@ Thoughts on a Ruby Mentorship program (gleaned from my experience as an adult li
 	- It is also the students responsibility to set the pace of the one on one tutoring sessions.
 	- The tutor should be very careful not to explain everything and provide immediate answers to every question. People learn by process, and the tutor should strive to guide the student to the right answer, so that they may truly know it by discovery, rather than repeat it by rote. 
 	- The student shouldn’t be scared to teach, and the mentor shouldn’t be offended when they are taught. The inexperienced eye can provide valuable insight to the tangles of thought we often find ourselves in as people who already know. 
-	- The most important lesson for a protege-- the mentor is there to guide, not explain every detail. 
-	- The mentor should keep this in mind, also. If they have access to blog posts, tutorials and/or books, they should share it rather than give every detail. 
 
 My two cents! Thanks for reading. 
