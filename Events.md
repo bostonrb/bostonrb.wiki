@@ -1,3 +1,10 @@
+## Recurring events
+
+* Hackfest at [[thoughtbot]], first Tuesday of the month
+* "Big Meeting" at [[Sermo]], second Tuesday of the month
+* Hackfest at [[Backchannel Media]], third Tuesday of the month
+* Workshop at [[RBM Technologies]], fourth Tuesday of the month
+
 Upcoming events of interest to Boston Rubyists.
 
 ## October
