@@ -18,6 +18,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Dan Croak]], croaky
 * [[Dan Pickett]]
 * [[David Berube]]
+* [[David Clark]], github: [[dmclark|http://github.com/dmclark]], twitter: [[dmclark|http://twitter.com/dmclark]]
 * [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
 * [[Dev Purkayastha]]
 * [[Emma Lindsay]]
