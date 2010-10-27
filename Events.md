@@ -1,9 +1,11 @@
 # Recurring events
 
-* Hackfest at [[thoughtbot]], first Tuesday of the month
-* "Big Meeting" at [[Sermo]], second Tuesday of the month
-* Hackfest at [[Backchannel Media]], third Tuesday of the month
-* Workshop at [[RBM Technologies]], fourth Tuesday of the month
+All skill levels are welcome all the time.
+
+* 1st Tuesday of the month - Hackfest at [[thoughtbot]] Food, wireless, & comfortable seating provided. You bring laptops, code, & the ambience
+* 2nd Tuesday of the month - "Big Meeting" at [[Sermo]] Typically two presentations followed by impromptu lightening talk(s), announcements and some adult beverages
+* 3rd Tuesday of the month - Hackfest at [[Backchannel Media]] Food, wireless, & comfortable seating provided. You bring laptops, code, & the ambience
+* 4th Tuesday of the month - Workshop at [[RBM Technologies]] Hands on, collaborative, guided learning. New topics monthly.
 
 # Upcoming events of interest to Boston Rubyists.
 
