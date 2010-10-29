@@ -12,5 +12,5 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 * [[Lindsey Mysse]]
 
 ## Suggestions for a mentoring program
-[[From Lindsey Mysse]]
-[[From Braulio Carreno]]
+* [[From Lindsey Mysse]]
+* [[From Braulio Carreno]]
