@@ -6,6 +6,7 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 * [[Dan Croak]]
 * [[Dan Pickett]]
 * [[Greg Sterndale]]
+* [[Rob Kaufman]]
 
 ## Suggestions for a mentoring program
 [[From Lindsey Mysse]]
