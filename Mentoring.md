@@ -8,8 +8,9 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 * [[Greg Sterndale]]
 * [[Rob Kaufman]]
 
-## Protoges
+## Proteges
 * [[Lindsey Mysse]]
 
 ## Suggestions for a mentoring program
 [[From Lindsey Mysse]]
+[[From Braulio Carreno]]
