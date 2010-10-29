@@ -1,4 +1,4 @@
-I agree with [[Lindsay Mysee|http://github.com/bostonrb/bostonrb/wiki/From-lindsey-mysse]], nicely written by the way.  I don't want to duplicate, so I'll add on to what Lindsay wrote. My ideas also come from my experience working in adult education.
+I agree with [[Lindsay Mysee|/From-lindsey-mysse]], nicely written by the way.  I don't want to duplicate, so I'll add on to what Lindsay wrote. My ideas also come from my experience working in adult education.
 
 * Meetings between mentor/protege: can be less than 2 per week.  In my opinion regularity is more important than frequency, but **you have to comply with the schedule**, if you don't it won't work.
 
