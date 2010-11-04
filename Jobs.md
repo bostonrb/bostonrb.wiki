@@ -18,6 +18,8 @@ Design and development experience in the following platforms, languages, and env
 * UNIX-based systems (Linux, Mac)
 * Cloud Computing (Amazon EC2)
 
+If you are passionate about this type of work, please send your resume and a cover letter to [careers@fluentmobile.com](careers@fluentmobile.com).
+
 ## Collector Revolution
 
 Collector Revolution is strictly an online company designed exclusively for buyers and sellers of Sports collectibles to list and buy sports related items.  We are looking for a Ruby developer/programmer to work with our existing program built in Ruby on Rails 2.1. Our need is to design several applications and new features that we have predetermined are necessary for our success. We are seeking a talented, fearless, passionate, creative, knowledgeable developer to create these unique, one-of-a-kind applications in order to set us apart from the competition. The candidate should be willing to explore and research our competition, which we have identified, in order to gain a broader knowledge of the applications that we are needing.
@@ -25,6 +27,8 @@ Collector Revolution is strictly an online company designed exclusively for buye
 Our current language is Ruby on Rails 2.1
 
 No recruiters or contractors please.
+
+If interested please email [Jonathan](jonathan.dalton86@gmail.com)
 
 ## Blueleaf
 
@@ -84,8 +88,4 @@ Experience and skills:
 * Relational Databases (MySQL preferred)
 * NoSQL Databases a plus (MongoDB preferred)
 
-If interested, please send a copy of your resume to jobs@savewave.com
- No newline at end of file
-
-If interested, please email jonathan at jonathan.dalton86@gmail.com
- No newline at end of file
+If interested, please send a copy of your resume to [jobs@savewave.com](jobs@savewave.com)
