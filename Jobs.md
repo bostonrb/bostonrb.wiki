@@ -8,15 +8,7 @@ Application Developer (Mobile)
 
 Fluent Mobile is a progressive, creative, cutting edge technology start-up company in downtown Boston, MA. We are a fast growing operation and are seeking talented developers who have experience in a start-up environment.  You will be working with a brilliant team of engineers, building the infrastructure to support the web-based client services software application.
 
-Design and development experience in the following platforms, languages, and environments is highly desirable.  
- 
-* Web Development (Ruby on Rails, PHP, Python, Perl)
-* Multithreaded systems
-* Relational Databases (PostgreSQL, MySQL, Oracle)
-* Search technologies (SOLR)
-* Source control systems (subversion, git)
-* UNIX-based systems (Linux, Mac)
-* Cloud Computing (Amazon EC2)
+Experience with the following is highly desirable: Ruby on Rails, PHP, Python, Perl, PostgreSQL, MySQL, Oracle, Solr, git, Unix, Amazon EC2.
 
 If you are passionate about this type of work, please send your resume and a cover letter to [careers@fluentmobile.com](careers@fluentmobile.com).
 
@@ -72,20 +64,6 @@ Please email jason / practically green with your thoughts, and links to (whichev
 
 [SaveWave](http://www.savewave.com) is a startup based in Waltham, MA. We're looking for Rubyists to help us build the future of digital couponing.
 
-Responsibilities:
-
-* Design and implement Web applications using Ruby and Rails 3
-* Design and implement RESTful Web Service APIs
-* Design and implement Web applications using Ruby 2.1 and higher 
-* Database design
-
-Experience and skills:
-
-* Extensive experience with Ruby or other dynamic languages
-* Extensive experience with Ruby 
-* Extensive experience with web frameworks
-* Strong CS fundamentals
-* Relational Databases (MySQL preferred)
-* NoSQL Databases a plus (MongoDB preferred)
+You'd design and implement Rails 3 apps and RESTful web service APIs. We'd love you to have experience with Ruby or other dynamic languages, web frameworks, MySQL, MongoDB or other NoSQL databases. Strong CS fundamentals would set you apart.
 
 If interested, please send a copy of your resume to [jobs@savewave.com](jobs@savewave.com)
