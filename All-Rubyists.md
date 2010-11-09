@@ -7,7 +7,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Ben Orenstein]], r00k
 * [[Brandon Casci]]
 * [[Braulio Carreno]]
-* [[Brian Cardarella]]
+* [[Brian Cardarella]], bcardarella
 * [[Brian Del Vecchio]], hybernaut
 * [[Brian Kaney]], bkaney
 * [[Chad Pytel]]
