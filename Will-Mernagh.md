@@ -1,6 +1,6 @@
 ![Will's face](http://www.gravatar.com/avatar/82d6a7ca60d1f459acf2abe5e3edd09a?s=100)
 
-Will is a web engineer working at [[Lockheed Martin]].
+Will is a engineer working at Lockheed Martin.
 
 ## More info
 
