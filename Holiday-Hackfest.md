@@ -12,3 +12,4 @@ December 11th-12th at [[Andala Cafe]] in Central Square, any time during the day
 ## Who's going?
 
 * [[Dan Croak]], 11am-ish to 2pm-ish both days
+* [[Will Mernagh]], 11am-ish to ??? on Sat maybe on Sunday too.
