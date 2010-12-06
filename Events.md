@@ -9,6 +9,6 @@ All skill levels are welcome all the time.
 
 # Upcoming events of interest to Boston Rubyists.
 
-## November
+## December
 
-* **11th-13th** in New Orleans, ["Rubyconf"](http://www.rubyconf.org/)
+* **11th-12th** at [[Andala Cafe]], [[Holiday Hackfest]]
