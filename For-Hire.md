@@ -21,4 +21,4 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 ## Individuals
 
-* ?
+* [[Chris Houhoulis|https://github.com/bostonrb/bostonrb/wiki/Chris-Houhoulis]]
