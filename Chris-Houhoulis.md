@@ -6,3 +6,6 @@ I like HTML, CSS (most days), Javascript/jQuery, Ruby, Rails, [[Puppy|http://www
 
 * [[My github account|https://github.com/houhoulis]]
 * [[@chrishouhoulis|https://twitter.com/chrishouhoulis]]
+
+[[http://www.gravatar.com/avatar/f392197fc123e9725f4942bde592a5ed.png]]
+
