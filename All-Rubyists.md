@@ -13,7 +13,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Chad Pytel]]
 * [[Charles Magid]]
 * [[Chris Fernandez]]
-* [[Chris Houhoulis]]
+* [[Chris Houhoulis]], [[houhoulis|https://github.com/houhoulis]], [[@chrishouhoulis|http://twitter.com/chrishouhoulis]], "houhoulis" on #boston.rb
 * [[Chris Maxwell]]
 * [[Craig Jolicoeur]]
 * [[Dan Croak]], croaky
