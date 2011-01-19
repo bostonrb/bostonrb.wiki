@@ -2,6 +2,37 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills.
 
+## Semcasting (Andover, MA)
+
+**Ruby/Rails Developer**
+
+Semcasting is looking for a software developer with experience using Ruby on Rails to develop cutting edge web applications. 
+Our proprietary assets include a patented predictive modeling technology platform and our internally compiled/developed database with over 195M individuals and 115M households.  We enhance each record with over 800 demographic attributes, consumer purchase data, voting history, and home and auto ownership data collected through publicly available sources.  Through an automated process, Semcasting delivers statistically optimized targeting solutions to advertisers who are looking to identify prospective customers with a high propensity to purchase their product or services.
+
+**Job Description:**
+
+You will develop and prototype new features and functions to our software platform, utilizing our nationwide database and predictive modeling technology.  The primary development languages are Ruby and Java.  This position will report to the CTO.
+
+**Required Skills and Knowledge:**
+
+* At least one year professional experience using Ruby on Rails.
+* Strong knowledge of Active Record, with experience accessing large databases a big plus.
+* Experience with SQL on MySQL with query performance measurement and optimization skills.
+* Proven strength using HTML, CSS, and JavaScript.
+* Strong user interface design and rapid prototyping skills is highly desirable.
+* Experience integrating and utilizing web services such as Google is a plus.
+* Experience with internet advertising platforms is a plus.
+* Java experience is a plus.
+* Windows experience preferred.
+
+**Education:**
+
+* BS in Computer Science from an accredited college or university.
+
+No recruiters or contractors please.
+
+Email employment@semcasting.com
+
 ##  Fluent Mobile
 
 Application Developer (Mobile)
