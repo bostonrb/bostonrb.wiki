@@ -31,7 +31,7 @@ You will develop and prototype new features and functions to our software platfo
 
 **No recruiters or contractors please.**
 
-Email **mailto:employment@semcasting.com**
+Email **employment@semcasting.com**
 
 ##  Fluent Mobile
 
