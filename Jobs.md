@@ -29,9 +29,9 @@ You will develop and prototype new features and functions to our software platfo
 
 * BS in Computer Science from an accredited college or university.
 
-No recruiters or contractors please.
+**No recruiters or contractors please.**
 
-Email employment@semcasting.com
+Email **mailto:employment@semcasting.com**
 
 ##  Fluent Mobile
 
