@@ -7,8 +7,8 @@ I like HTML, CSS (most days), Javascript/jQuery, Ruby, Rails, [[Puppy Linux|http
 * [[My github account|https://github.com/houhoulis]]
 * [[@chrishouhoulis|https://twitter.com/chrishouhoulis]]
 
-[[http://www.gravatar.com/avatar/f392197fc123e9725f4942bde592a5ed.png]]
+[[https://secure.gravatar.com/avatar/f392197fc123e9725f4942bde592a5ed.png]]
 
  (*) I like and use Ubuntu Linux as well, and am **not** averse to other environments.  But I've enjoyed and contributed (slightly) to Puppy Linux for three years.  I put [[links here|http://distro.ibiblio.org/pub/linux/distributions/puppylinux/puppy-5.2/release-Lucid-520.htm]] since many people ask me about the distro.  The recent Puppy releases are [[fully Ubuntu-compatible, and can use Ubuntu packages|http://www.linuxjournal.com/content/puppy-linux-50-%E2%80%9Clucid-puppy%E2%80%9D-released]].
 
-In any case, I can do my [[web development work|https://github.com/houhoulis]] in Puppy, and that's the most important thing.
+In any case, I like Puppy, but I'll do my development work in whatever environment is the best fit.
