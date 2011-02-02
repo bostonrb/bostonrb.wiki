@@ -22,7 +22,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[David Clark]], github: [[dmclark|http://github.com/dmclark]], twitter: [[dmclark|http://twitter.com/dmclark]]
 * [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
 * [[Dev Purkayastha]]
-* [[Dmitry Amelchenko]]
+* [[Dmitry Amelchenko]], github: [[dmitryame|http://github.com/dmitryame]]
 * [[Emma Lindsay]]
 * [[Evan Burchard]]
 * [[Foy Savas]]
