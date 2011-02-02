@@ -1,0 +1,1 @@
+A new (late 2010) coffee shop with a few items to eat. They specialize in flavored lattes and have quite a few seats but few together in amongst the pictures. Convenient for the East side of Kendall Square.
