@@ -6,4 +6,4 @@ Will is a engineer working at Lockheed Martin.
 
 * [Github](http://github.com/wmernagh)
 * [Twitter](http://twitter.com/im_a_muppet)
-* [Blog](http://willandorla.com)
+* [Blog](http://will.willandorla.com)
