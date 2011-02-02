@@ -14,10 +14,12 @@ Where we hang out.
 * [[Lyndell's]], wireless
 * [Diesel Cafe](http://www.diesel-cafe.com/), paid wireless
 * [[Trident Booksellers and Cafe]]
-* [[Bloc 11]] Union Square, paid wireless]]
+* [[Bloc 11]] Union Square, paid wireless
 * [[Sherman Cafe]] Union Square, first hour free
-* [[Darwin's Ltd]] 148 Mount Auburn St, free
-* [[Darwin's Ltd]] 1629 Cambridge St, free
+* [[Darwin's Ltd]] Harvard Square / 148 Mount Auburn St, free wireless
+* [[Darwin's Ltd]] Harvard Square / 1629 Cambridge St, free wireless
+* [[Voltage Coffee & Art]] Kendall Square, wireless
+* [[2nd Street Cafe]] Lechmere / East Cambridge
 
 ## Quiet spots
 
