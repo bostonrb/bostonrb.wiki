@@ -16,6 +16,8 @@ Where we hang out.
 * [[Trident Booksellers and Cafe]]
 * [[Bloc 11]] Union Square, paid wireless]]
 * [[Sherman Cafe]] Union Square, first hour free
+* [[Darwin's Ltd]] 148 Mount Auburn St, free
+* [[Darwin's Ltd]] 1629 Cambridge St, free
 
 ## Quiet spots
 
