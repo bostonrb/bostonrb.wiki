@@ -1,0 +1,1 @@
+Both locations make sandwiches to order and both include sofas or armchairs as well as plainer seating. The wi-fi password is normally available at the counter. The Cambridge St location has more seating and, unsurprisingly, it is easier to find a free seat there.
