@@ -2,6 +2,16 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills.
 
+##  Combined Jewish Philanthropies
+
+Ruby on Rails Developer
+
+We're looking for a lead developer (well, our only developer for now) to be responsible for our growing community site, JewishBoston.com.  We've had a fantastic year since our launch; we know exactly who our target users are and we've got a leg up on reaching them. 
+
+We're looking for someone talented who has real world experience with a serious web application built with Ruby on Rails and the related bits: html, css, javascript and so on. And as you will be our go-to technical person, you need to know your way around mySQL and server administration. You need to be self-sufficient, ready to run with the ball, and be passionate about making technology accessible and fun. You'll have the opportunity to help define the direction and features for future versions of JewishBoston.com.
+
+If interested, please email cover letter and resume to jobs@cjp.org
+
 ##  Fluent Mobile
 
 Application Developer (Mobile)
