@@ -10,10 +10,10 @@ As a contract provider, you benefit from very flexible schedule and location—m
 
 Ideally you’re interested in high-end, customized service business: understanding customers, identifying value, providing high-end service, providing high-quality service.  Initially you may not work directly with customers, but you absolutely must be able to handle confidential client information discreetly and professionally.  This could be an especially good opportunity if you are a programmer-for-hire and are looking to diversify.
 
-[Contact Matthew](matthew@mwkrom.com)
+[Contact Matthew](mailto:matthew@mwkrom.com)
 
 No recruiters please.
 
 ## Example
 
-John Doe would like to build a group-buying location-aware web application. Seeking freelancers or contract firms to complete the work. [Contact John via email](johndoe@example.com)
+John Doe would like to build a group-buying location-aware web application. Seeking freelancers or contract firms to complete the work. [Contact John via email](mailto:johndoe@example.com)
