@@ -2,6 +2,14 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills.
 
+## Earth Aid
+
+Earth Aid is [venture-backed](http://www.masshightech.com/stories/2011/01/31/daily40-Online-energy-tracker-Earth-Aid-raises-4M-eyes-New-England-expansion.html) by Point Judith Capital as well as strategic and angel investors who have built and scaled some of the most successful businesses today. Our work has been featured in publications such as Mashable, TechCrunch, The New York Times, The Washington Post and The Philadelphia Inquirer. We currently have offices in San Francisco and Washington, DC, and we're now consolidating our distributed dev team and HQ in Boston/Cambridge. 
+
+We are looking for people who want to work on incredibly complex problems and come up with solutions that will change the world. This is an opportunity to not only work with a dynamic group of people, but also the opportunity to build a platform that can revolutionize the way we look at energy consumption. We want the best and the brightest. People who work hard and play hard. People who want to make an impact. Why be a cog in the wheel when you can help steer the ship? 
+
+Learn more about our very competitive salaries, excellent benefits, cool culture, and small arsenal of office helicopter drones at: [[http://www.earthaidjobs.com]], and send us an e-mail at [[jobs@earthaid.net]]
+
 ##  Combined Jewish Philanthropies
 
 Ruby on Rails Developer
