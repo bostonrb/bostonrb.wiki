@@ -1,7 +1,12 @@
 For some dynamic lists, see:
 
 * [[Rubyists in Boston|https://github.com/search?type=Users&language=ruby&q=location:boston]]
-* [[Rubyists in Cambridge|https://github.com/search?type=Users&language=ruby&q=location:cambridge+ma]]
+* [[Rubyists in Cambridge|https://github.com/search?type=Users&language=ruby&q=location:cambridge%2Bma]]
+* [[Rubyists in Somerville|https://github.com/search?type=Users&language=ruby&q=location:somerville%2Bma&repo=&langOverride=&x=0&y=0&start_value=1]]
+* [[Rubyists in Salem|https://github.com/search?type=Users&language=ruby&q=location:salem%2Bma&repo=&langOverride=&x=0&y=0&start_value=1]]
+* [[Rubyists in Providence, RI|https://github.com/search?type=Users&language=ruby&q=location:providence%2Bri&repo=&langOverride=&x=0&y=0&start_value=1]]
+* [[Rubyists in Portsmouth, NH|https://github.com/search?type=Users&language=ruby&q=location:portsmouth%2Bnh&repo=&langOverride=&x=0&y=0&start_value=1]]
+* [[Rubyists in Portland, ME|https://github.com/search?type=Users&language=ruby&q=location:portland%2Bme&repo=&langOverride=&x=0&y=0&start_value=1]]
 
 Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists alphabetical. Please add your Gravatar to your page so we can put faces to names!
 
