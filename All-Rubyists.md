@@ -1,4 +1,4 @@
-For some dynamic lists, checkout:
+For some dynamic lists, see:
 
 * [[Rubyists in Boston|https://github.com/search?type=Users&language=ruby&q=location:boston]]
 * [[Rubyists in Cambridge|https://github.com/search?type=Users&language=ruby&q=location:cambridge+ma]]
