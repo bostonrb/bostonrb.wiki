@@ -1,7 +1,7 @@
 For some dynamic lists, checkout:
 
-[[Rubyists in Boston|https://github.com/search?type=Users&language=ruby&q=location:boston]]
-[[Rubyists in Cambridge|https://github.com/search?type=Users&language=ruby&q=location:cambridge+ma]]
+* [[Rubyists in Boston|https://github.com/search?type=Users&language=ruby&q=location:boston]]
+* [[Rubyists in Cambridge|https://github.com/search?type=Users&language=ruby&q=location:cambridge+ma]]
 
 Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists alphabetical. Please add your Gravatar to your page so we can put faces to names!
 
