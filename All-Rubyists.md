@@ -10,6 +10,7 @@ For some dynamic lists, see:
 
 Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists alphabetical. Please add your Gravatar to your page so we can put faces to names!
 
+* [[Adam Conrad]], acconrad
 * [[Amy Newell]]
 * [[Andrew Rollins]]
 * [[Andrew Vargo]], [[ajvargo|http://github.com/ajvargo]], [[@ajvargo|http://twitter.com/ajvargo]]
