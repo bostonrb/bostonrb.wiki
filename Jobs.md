@@ -2,6 +2,17 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills.
 
+## HealthTalker
+#### Rails Programmer Extraordinaire
+
+HealthTalker creates customized word-of-mouth (WOM) and social media marketing solutions for the pharmaceutical and biotechnology industry. We are a young but growing company looking for an exceptional Ruby on Rails Developer who embraces agile methodologies to join our team.
+
+The Rails Programmer will be responsible for the technology supporting our online programs, including rails-based websites, online communities and email delivery. The Rails Programmer will work in conjunction with program managers, designers, account executives, and our technology director to ensure that our programs launch and run smoothly and that the needs and expectations of our clients and customers are not only met, but exceeded.
+
+View the full job description here: [[http://www.healthtalker.com/aboutus/career/rails-programmer-extraordinaire/]]
+
+We look forward to hearing from you, Oh Extraordinary One!
+
 ## Earth Aid
 
 Earth Aid is newly [venture-backed](http://www.masshightech.com/stories/2011/01/31/daily40-Online-energy-tracker-Earth-Aid-raises-4M-eyes-New-England-expansion.html) by Point Judith Capital as well as strategic and angel investors who have built and scaled some of the most successful businesses today. Our work has been featured in publications such as [Mashable](http://mashable.com/2011/02/14/earth-aid-web-app/), TechCrunch, The New York Times, The Washington Post, and The Philadelphia Inquirer. We currently have offices in San Francisco and Washington, DC, and we're now consolidating our distributed dev team and HQ in Boston/Cambridge. 
