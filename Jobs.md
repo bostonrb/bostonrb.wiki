@@ -1,6 +1,14 @@
 Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be removed to keep the list clean. Feel free to add it back if you're still trying to fill the job.
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills.
+## Berkleemusic.com
+#### Write Ruby on Rails code for tomorrow’s Rock Stars!
+
+Berkleemusic.com is the online music school of Berklee College of Music, the world's premier learning lab for the music of today - and tomorrow. Berkleemusic.com has won the UPCEA best online course award an unprecedented six years in a row (2005-10). We serve thousands of students in over 80 countries around the world and pride ourselves in building creative software to help educate tomorrow's music industry leaders. 
+
+Our talented team of web developers are music performers and enthusiasts, passionate about working in an environment that's helping shape the future of music. We are looking for a talented Ruby on Rails web developer to join our award winning team. This is a unique opportunity for qualified candidates looking to work in a fun, fast-paced, laid-back community. Won't you join us at the premier music school for tomorrow's rock stars?
+
+Send us an e-mail at jobs at berkleemusic dot com
 
 ## HealthTalker
 #### Rails Programmer Extraordinaire
