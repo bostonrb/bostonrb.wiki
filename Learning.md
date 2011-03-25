@@ -5,3 +5,4 @@ People learn in different ways.
 * [[Reading]]: books, blog posts, and other things to read quietly
 * [[Training]]: free, nights, full days, all formats and skill levels
 * [[Watching]]: mostly tutorials in screencast form
+* [[Exercises]]: get your pump on
