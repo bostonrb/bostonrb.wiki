@@ -1,6 +1,7 @@
 I've been studying and working with Ruby on Rails for 3 years.  I work now as a Ruby on Rails developer at [[SavingStar, Inc.|http://savingstar.com]], a startup in Waltham.  It's great.  We're launching an e-coupon nationwide grocery savings program, tied to users' store loyalty cards, very shortly.  Mobile and web apps in beta in April 2011.
 
-I like Ruby, Rails, [[Rack|https://github.com/techiferous/rack-plastic]], [[boston.rb|http://bostonrb.org]], [[Puppy Linux|http://puppylinux.org/main/Overview%20and%20Getting%20Started.htm]](*), git, and github.  Many days I like HTML, CSS, Javascript/jQuery, RSpec, and [[Delayed Job||https://github.com/collectiveidea/delayed_job]].
+I like Ruby, Rails, [[Rack|https://github.com/techiferous/rack-plastic]], [[boston.rb|http://bostonrb.org]], [[Puppy Linux|http://puppylinux.org/main/Overview%20and%20Getting%20Started.htm]](*), git, and github.  Many days I like HTML, CSS, Javascript/jQuery, RSpec, and
+[[Delayed Job||https://github.com/collectiveidea/delayed_job]].
 
 * [[My github account|https://github.com/houhoulis]]
 * [[@chrishouhoulis|https://twitter.com/chrishouhoulis]]
