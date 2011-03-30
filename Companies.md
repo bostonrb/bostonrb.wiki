@@ -1,4 +1,4 @@
-The following companies have a presence in Boston and are working with Ruby.
+The following companies have a presence in the Boston area and are working with Ruby.
 
 Format is: Company, interesting details, office location
 
@@ -24,6 +24,7 @@ Format is: Company, interesting details, office location
 * [[oneforty]], Twitter directory, Central Square
 * [[PatientsLikeMe]]
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
+* [[Savingstar]] Inc., e-coupon grocery savings program tied to users' store loyalty cards, Waltham
 * [[Sermo]], social software for physicians, Kendall Square
 * [[Troopswap]], online marketplace for the military
 * [[WegoWise]]
