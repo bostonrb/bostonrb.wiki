@@ -95,10 +95,10 @@ It would be ideal if you have experience with multi-server Ruby applications dev
 
 Please email jason / practically green with your thoughts, and links to (whichever apply): applications you've built, your Github, your blog, your Twitter, your LinkedIn profile.
 
-## SaveWave
+## SavingStar
 
-[SaveWave](http://www.savewave.com) is a startup based in Waltham, MA. We're looking for Rubyists to help us build the future of digital couponing.
+[SavingStar](http://www.savingstar.com) is a startup based in Waltham, MA. We're looking for Rubyists to help us build the future of digital couponing.
 
 You'd design and implement Rails 3 apps and RESTful web service APIs. We'd love you to have experience with Ruby or other dynamic languages, web frameworks, MySQL, MongoDB or other NoSQL databases. Strong CS fundamentals would set you apart.
 
-If interested, please send a copy of your resume to [jobs@savewave.com](jobs@savewave.com)
+If interested, please send a copy of your resume to [jobs@savingstar.com](jobs@savingstar.com)
