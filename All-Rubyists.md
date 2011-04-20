@@ -51,7 +51,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Joel Oliveira]], jayroh
 * [[Jon Pierce]]
 * [[Jon Yurek]]
-* [[Jonathan Dance]]
+* [[Jonathan Dance]], [[wuputah|http://github.com/wuputah]]
 * [[Jonathan Hinkle]], hynkle
 * [[Josh Clayton]]
 * [[Kevin Bedell]], github: [[kevinzen|http://github.com/kevinzen]], twitter: [[kbedell|http://twitter.com/kbedell]], blog:  [[kbedell.com|http://kbedell.com]]
