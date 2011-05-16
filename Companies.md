@@ -15,6 +15,7 @@ Format is: Company, interesting details, office location
 
 ## Product companies
 
+* [[3Play Media]], video transcription
 * [[Backchannel Media]]
 * [[Backupify]], online storage
 * [[Blueleaf]]
