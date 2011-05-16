@@ -17,7 +17,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 ## Freelancers
 
-* [[Wyatt Greene]]
 * [[Mark Bates]]
 
 ## Individuals
