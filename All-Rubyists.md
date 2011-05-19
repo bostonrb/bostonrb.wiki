@@ -56,7 +56,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Josh Clayton]]
 * [[Joshua Wachs]], schwachs, twitter: [[@schwachs|http://twitter.com/schwachs]]
 * [[Kevin Bedell]], github: [[kevinzen|http://github.com/kevinzen]], twitter: [[kbedell|http://twitter.com/kbedell]], blog:  [[kbedell.com|http://kbedell.com]]
-* [[Kevin Menard]]
+* [[Kevin Menard]], github: [[nirvdrum|http://github.com/nirvdrum]], twitter: [[nirvdrum|http://twitter.com/nirvdrum]]
 * [[Kyle Bolton]],  [[kb|http://github.com/kb]], [[@kyle_bolton|http://twitter.com/kyle_bolton]]
 * [[Liana Leahy]]
 * [[Mark Bates]]
