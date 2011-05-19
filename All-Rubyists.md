@@ -72,6 +72,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Nick Quaranto]], qrush
 * [[Pascal Rettig]], cykod
 * [[Pat Shaughnessy]]
+* [[Patrick Robertson]], [[patricksrobertson|http://github.com/patricksrobertson]], [[patricksroberts|http://twitter.com/patricksroberts]]
 * [[Paul Morganthall]], fuzzymuzzle
 * [[Phil Darnowsky]], phildarnowsky
 * [[Robby Grossman]], freerobby
