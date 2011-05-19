@@ -54,6 +54,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Jonathan Dance]], [[wuputah|http://github.com/wuputah]]
 * [[Jonathan Hinkle]], hynkle
 * [[Josh Clayton]]
+* [[Joshua Wachs]], schwachs, twitter: [[@schwachs|http://twitter.com/schwachs]]
 * [[Kevin Bedell]], github: [[kevinzen|http://github.com/kevinzen]], twitter: [[kbedell|http://twitter.com/kbedell]], blog:  [[kbedell.com|http://kbedell.com]]
 * [[Kevin Menard]]
 * [[Kyle Bolton]],  [[kb|http://github.com/kb]], [[@kyle_bolton|http://twitter.com/kyle_bolton]]
