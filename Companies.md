@@ -22,6 +22,7 @@ Format is: Company, interesting details, office location
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
 * [[CS2 Technologies]], risk management software
+* [[DigitalAdvisor]], group buying, consumer electronic reviews. Harvard Square.
 * [[MyPunchBowl]], event scheduling
 * [[oneforty]], Twitter directory, Central Square
 * [[PatientsLikeMe]]
