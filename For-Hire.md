@@ -12,7 +12,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Enlight Solutions]]
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[thoughtbot]]
-* [[Velir Studios]]
+* [[Velir]]
 * [[Vermonster]]
 
 ## Freelancers
