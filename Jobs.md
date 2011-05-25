@@ -3,7 +3,7 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 We advise that you list information about the job, not past experience of a good candidate or desired skills.
 
 ## DigitalAdvisor
-#### Rails Developer Position at DigitalAdvisor in Harvard Square
+#### Rails Developer Position in Harvard Square
 
 DigitalAdvisor (our sites include digitalcamera-hq.com, and our latest baby,
 locolocal.com) is a small, funded startup (5+ years still counts, right? right?)
