@@ -1,6 +1,6 @@
 [[http://www.velir.com/i/global/logo.gif]]
 
-Velir is a .NET/RoR consultancy located in Davis Square.  We primarily develop CMS/Data visualization web applications in .NET for large non-profit foundations.  We also have developed a number of RoR applications as well.
+Velir is a web consultancy located in Davis Square.  We primarily develop for large non-profits, member associations, and higher education.  Our Ruby work is primarily in the space of higher education.
 
 More Info
 =======
