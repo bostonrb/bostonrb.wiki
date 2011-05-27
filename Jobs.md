@@ -48,19 +48,6 @@ profile (you have one, right?) to hiring@digitaladvisor.com
 
 Bonus points if you compete this little quiz: http://www.locolocal.com/superhappyquiztime
 
-## ReferralBonus
-#### CTO Co-Founder at startup changing the world of hiring!
-
-[ReferralBonus](http://referralbon.us) is a globally disruptive social networking based application that automatically matches their users' 1st degree connections on LinkedIn, Facebook, and other social networks to jobs their connections are a match for.
-
-ReferralBonus won the "Best Scratch Your Own Itch from Scratch" award at Boston StartupWeekend 2010 and was a 2010 MassChallenge semi-finalist with 39 endorsements from world-wide entrepreneurial leaders.
-
-We currently seek a co-founding CTO who will be granted a 20% options stake in ReferralBonus.
-
-Our code is about 50% complete and our UI front end is about 40% complete using outside contractors.
-
-Send us an e-mail at marsh at referralbon dot us.
-
 ## Berkleemusic.com
 #### Write Ruby on Rails code for tomorrow’s Rock Stars!
 
