@@ -11,7 +11,7 @@ Amazingly, it's possible to make a living writing Ruby code. Many [[Companies]] 
 
 ## Job Announcements At The Monthly Meeting
 
-At the monthly meeting there is always room for job announcements at the end. (usually around 9pm) Afterwards most people go out and grab drinks and this is a great opportunity to network.
+At the monthly meeting there is always room for job announcements at the end. (usually around 9pm) Afterwards most people go out for drinks and this is a great opportunity to network.
 
 ## On Posting Job Openings To The Mailing List
 
