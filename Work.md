@@ -9,6 +9,10 @@ Amazingly, it's possible to make a living writing Ruby code. Many [[Companies]] 
 
 * [[For Hire]]
 
+## Job Announcements At The Monthly Meeting
+
+At the monthly meeting there is always room for job announcements at the end. (usually around 9pm) Afterwards most people go out and grab drinks and this is a great opportunity to network.
+
 ## On Posting Job Openings To The Mailing List
 
 So you'd like to post a job to the mailing list? Outstanding! There are four simple guidelines for doing so that have emerged through discussion on the list.
