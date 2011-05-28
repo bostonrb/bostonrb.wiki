@@ -19,6 +19,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 * [[Mark Bates]]
 * [[Brian Cardarella]]
+* [[Marc Held]]
 
 ## Individuals
 
