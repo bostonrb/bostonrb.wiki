@@ -1,7 +1,5 @@
 Books, blog posts, and other things to study.
 
-Some of these book may be available via the [[BookSwap]], where unused technical books can find new homes. We encourage each other to share our old books with one another
-
 ## Books
 
 * [Agile Web Development with Rails](http://www.pragprog.com/titles/rails4/agile-web-development-with-rails) by David Heinemeir Hansson
