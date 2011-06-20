@@ -27,6 +27,7 @@ Format is: Company, interesting details, office location
 * [[oneforty]], Twitter directory, Central Square
 * [[PatientsLikeMe]]
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
+* [[ReferralBonus]], match your social network connections to awesome jobs and get paid
 * [[Savingstar]] Inc., e-coupon grocery savings program tied to users' store loyalty cards, Waltham
 * [[Sermo]], social software for physicians, Kendall Square
 * [[Troopswap]], online marketplace for the military
