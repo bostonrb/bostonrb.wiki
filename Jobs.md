@@ -1,6 +1,6 @@
 Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be removed to keep the list clean. Feel free to add it back if you're still trying to fill the job.
 
-We advise that you list information about the job, not past experience of a good candidate or desired skills.
+We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
 ## Vsnap
 #### Lead Developer Position (Boston/Fort Point Area)
