@@ -2,6 +2,15 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+## Red Hat
+#### Software Engineer
+
+The Systems Management R&D team is looking to add software engineers to the teams which are working on Candlepin (www.candlepinproject.org), Pulp (www.pulpproject.org), Foreman (www.theforeman.org), and Katello (www.katello.org).
+
+Candidates for this position must be comfortable working across various technologies including Ruby on Rails, Python & Java. Candidates will also be expected to participate in the upstream community, as well as work on the productization of these projects. The teams are using SCRUM for project management, so exposure to agile development tooling with a strong emphasis on Test Driven Development is a plus. The domain for projects listed above is Application Lifecycle Management, Configuration Management, and devops work. Previous exposure to this domain would be considered a big plus.
+
+Please see the <a href="https://careers.redhat.com/ext/detail?redhat6865">Posting</a> for more information.
+
 ## Vsnap
 #### Lead Developer Position (Boston/Fort Point Area)
 <a href="http://www.vsnap.com">Vsnap</a> is a new Boston-based startup absolutely determined to change the world by giving people a dead-simple set of tools to communicate using short, asynchronous video. The goal is to harness the power of non-verbal communication to help us feel closer and more connected to the people who matter in our lives. 
