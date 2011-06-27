@@ -11,6 +11,8 @@ Candidates for this position must be comfortable working across various technolo
 
 Please see the <a href="https://careers.redhat.com/ext/detail?redhat6865">Posting</a> for more information.
 
+Posted on 27-June-2011
+
 ## Vsnap
 #### Lead Developer Position (Boston/Fort Point Area)
 <a href="http://www.vsnap.com">Vsnap</a> is a new Boston-based startup absolutely determined to change the world by giving people a dead-simple set of tools to communicate using short, asynchronous video. The goal is to harness the power of non-verbal communication to help us feel closer and more connected to the people who matter in our lives. 
