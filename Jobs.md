@@ -3,7 +3,7 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
 ## Brightcove
-#### Senior Ruby on Rails Developer
+#### Senior Ruby on Rails Developer (on the App Cloud team)
 
 ##### BRIGHTCOVE
  
