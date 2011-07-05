@@ -2,8 +2,8 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-## Brightcove
-#### Senior Ruby on Rails Developer (on the App Cloud team)
+## Brightcove App Cloud
+#### Senior Ruby on Rails Developer
 
 ##### BRIGHTCOVE
  
@@ -11,7 +11,7 @@ We are looking for a top-notch rails developer who loves creating web applicatio
  
 Brightcove is full of professionals who love their craft. We like to try new things in an attempt to always get better. We use an agile process that ensures the features we build will delight our customers and that we’ll be home in time for dinner.
  
-Brightcove is a great place to have your code used by millions of people. In the time it takes you to read this single sentence, the Brightcove Player has been loaded over 9,000 times around the world. That’s billions per week!
+This position is on the App Cloud team.  Brightcove is a great place to have your code used by millions of people. In the time it takes you to read this single sentence, the Brightcove Player has been loaded over 9,000 times around the world. That’s billions per week!
  
 ##### YOU
  
