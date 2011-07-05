@@ -2,6 +2,42 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+## Brightcove
+#### Senior Ruby on Rails Developer
+
+##### BRIGHTCOVE
+ 
+We are looking for a top-notch rails developer who loves creating web applications from top to bottom, front to back. Ruby, Rails 3, RSpec, MongoDB, jQuery, HAML, SASS and Git are the tools you will be using. The team you will be joining is a small, self-organized group of 6 engineers.
+ 
+Brightcove is full of professionals who love their craft. We like to try new things in an attempt to always get better. We use an agile process that ensures the features we build will delight our customers and that we’ll be home in time for dinner.
+ 
+Brightcove is a great place to have your code used by millions of people. In the time it takes you to read this single sentence, the Brightcove Player has been loaded over 9,000 times around the world. That’s billions per week!
+ 
+##### YOU
+ 
+You’ll be writing code, a lot of it. This will range from crafting datamodels to building beautiful UIs. You'll review code and have your code reviewed. You'll look on with pride as your tests pass ensuring a smooth and seamless experience for our end users. Most importantly, you'll provide a fresh outlook on features,
+architecture and project direction and will actively contribute to it on an ongoing basis. Your ability to contribute to a technical discussion mirrors your ability to listen and learn from your peers.
+ 
+##### ETC.
+ 
+We use some pretty cool stuff in a lot of different ways — Rails 3, MongoDB, jQuery, EC2 and Git. Dynamic languages like Ruby and powerful frameworks like Rails are the flavor of the month. Things change, technologies come and go. You're passionate about staying up-to-date on the latest and greatest technologies and applying them appropriately to our projects. Don't worry, what you don't know you'll be comfortable learning with a little help here and there.
+ 
+It’s going to be a fun ride and would love to have you come join us!
+ 
+Location
+ 
+This position is based in Cambridge, Massachusetts, conveniently located across from the Kendall Square stop on the Red line.
+ 
+Why you want to work for Brightcove
+ 
+Brightcove Inc, the cloud content services company, provides a family of products used to publish and distribute the world's professional digital media. We've worked hard to create a company where talented, passionate people can thrive in a culture that values individual empowerment, excellence, and collaboration. Working at Brightcove Inc gives you the chance to reshape how media is published and consumed worldwide while you develop your skills, grow your career, and have fun.
+ 
+Applications
+ 
+To apply for this position, please click here:  http://jobvite.com/m?3eid6fwz
+
+Posted on July-5-2011
+
 ## Red Hat
 #### Software Engineer
 
