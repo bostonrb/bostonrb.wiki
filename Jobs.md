@@ -2,28 +2,6 @@ Post open Ruby jobs in Boston here. Jobs listed for more than 30 days will be re
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-## District Management Council
-#### Full-time Ruby on Rails Developer
-We are seeking a skilled and passionate Rails developer to help shape the future of public education.  We develop innovative web applications to meet the most pressing challenges facing public school districts today.
-
-We have one product in production, and two more in the early customer-facing stages.  Our production app is hosted on Heroku, running Rails 3, and its RCov score is 95%, with a code-to-test ratio of 1:0.9.
-
-Our ideal candidate is an intelligent, pragmatic generalist looking to solve real-world problems.  We believe firmly in mutual respect, growing and learning as a team, and apply code reviews, pair programming and TDD where appropriate.
-
-##### About Us:
-
-We are a small, fast-growing company working hard to improve public education.  We arm our members with insight and facts so they may better serve their students in the face of (sometimes) great adversity.  Although our software division is relatively new, we are part of a larger, established company; this allows us to offer the agility of a startup combined with the stability of a 7-year-old company.
-
-##### Why Join Us?
-
-Feel good. Our work improves the education of students that most rely on it.  Profitable companies that contribute to society as a whole are much more satisfying to work for than the latest Mashable fad.
-
-Do good work. We write good tests for our code (unit, functional and integration). All code is either pair-programmed or reviewed by a peer.  You'll get good feedback and learn things, but reviews are never pedantic or overbearing.
-
-Enjoy your job.  Our offices have an open floor plan, tons of natural light, and are located just a block from the Boston Common.  We work hard, but fire alarms and overtime are rare.  We have a Jura coffee machine and a fridge full of snacks.  You won't find any ideologues here; just good people looking to work hard and learn.
-
-See more and apply here: http://www.dmcouncil.org/about-dmc/careers/130
-
 ## Brightcove App Cloud
 #### Senior Ruby on Rails Developer
 
