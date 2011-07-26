@@ -183,11 +183,10 @@ Please [email us](hr@fashionplaytes.com) a resume and cover letter if you're int
 
 ## Practically Green
 
-Practically Green is a rapidly-growing, funded startup helping people get a little greener every day. We're looking for a Ruby applications developer to take the lead on our Rails3 and other Ruby applications, as well take the lead on the systems management and tuning -- fun with Linux and virtual servers!
+Practically Green is a fast-growing company, run by smart, practical people. We believe that helping people live healthier and greener is a worthwhile cause -- and an attractive business opportunity. We have a great sales team, and happy, paying customers. We believe the best way to grow is to hire really good people and give them what they need to execute.
 
-It would be ideal if you have experience with multi-server Ruby applications development and deployment, and have lived through (and enjoyed) fast-growth startup cycles before.
+We are hiring Ruby and Rails engineers, and web front-end developers. We have both contract and permanent positions. Please email [jason@practicallygreen.com](jason@practicallygreen.com) with your thoughts, and links to (whichever apply): applications you've built, your Github, your blog, your Twitter, your LinkedIn profile.
 
-Please email jason / practically green with your thoughts, and links to (whichever apply): applications you've built, your Github, your blog, your Twitter, your LinkedIn profile.
 
 ## SavingStar
 
