@@ -11,6 +11,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Digital Brook Technologies|http://digitalbrook.com]]
 * [[Enlight Solutions]]
 * [[Mojo Tech|http://www.mojotech.com]]
+* [[Terrible Labs|http://terriblelabs.com]]
 * [[thoughtbot]]
 * [[Velir]]
 * [[Vermonster]]
