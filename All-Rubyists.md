@@ -87,4 +87,4 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Tristan Dunn]]
 * [[Victor Costan]]
 * [[Will Mernagh]], github: [[wmernagh|http://github.com/wmernagh]], twitter: [[im_a_muppet|http://twitter.com/im_a_muppet]], blog:  [[will.willandorla.com|http://will.willandorla.com]]
-* [[Wyatt Greene]], techiferous
+* [[Wyatt Greene]], [[techiferous.com|http://techiferous.com]], [[@techiferous|http://twitter.com/techiferous]]
