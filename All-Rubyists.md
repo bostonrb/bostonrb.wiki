@@ -50,7 +50,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Jeremy Durham]]
 * [[Jeremy Weiskotten]], [[jeremyw|http://github.com/jeremyw]], [[@doctorzaius|http://twitter.com/doctorzaius]]
 * [[Joe Ferris]]
-* [[Joel Oliveira]], jayroh
+* [[Joel Oliveira]], [[@jayroh|http://twitter.com/jayroh]]
 * [[Jon Pierce]]
 * [[Jon Yurek]]
 * [[Jonathan Dance]], [[wuputah|http://github.com/wuputah]]
