@@ -9,6 +9,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Bocoup]]
 * [[Cykod]]
 * [[Digital Brook Technologies|http://digitalbrook.com]]
+* [[DockYard]]
 * [[Enlight Solutions]]
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[Terrible Labs]]
