@@ -10,6 +10,7 @@ Format is: Company, interesting details, office location
 * [[Digital Brook Technologies]], Ruby/Rails, project management consultancy, Groton, MA
 * [[DockYard]], Web & Mobile consultancy, Boston, MA
 * [[McKinsey & Company]], management consulting
+* [[Stirling Technologies]], Rails consultancy, Winchester Center
 * [[thoughtbot]], Rails consultancy, near Boston Common
 * [[Velir]], .NET/Rails consultancy, Davis Square
 * [[Vermonster]], Ruby/Rails (some Python and Perl) consultancy, Post Office Sq. Boston
