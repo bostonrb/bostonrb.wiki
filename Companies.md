@@ -20,6 +20,7 @@ Format is: Company, interesting details, office location
 * [[3Play Media]], video transcription
 * [[Backchannel Media]]
 * [[Backupify]], online storage
+* [[Black Duck Software]] Ohloh.net (http://www.ohloh.net)
 * [[Blueleaf]]
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
