@@ -4,6 +4,7 @@ All skill levels are welcome all the time.
 
 * 1st Tuesday - Hackfest at [[thoughtbot]] Food, wireless, & comfortable seating provided. You bring laptops, code, & the ambience
 * 2nd Tuesday - "Big Meeting" Typically two presentations followed by impromptu lightning talk(s), announcements and some adult beverages
+* 3rd Tuesday - "Tech After Dark" Hackfest at [[GaggleAMP]] (3rd floor of the CIC, 1 Broadway Cambridge, MA).  This event runs from 8pm-12am for those Rubyists who can't make meetings that end much earlier in the day.
 
 # Upcoming events of interest to Boston Rubyists.
 
