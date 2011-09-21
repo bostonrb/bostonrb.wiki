@@ -7,6 +7,7 @@ Format is: Company, interesting details, office location
 * [[The 47th]], PHP/Rails consultancy, Charlestown
 * [[Big Room Technology]]
 * [[Bocoup]], Javascript consultancy, Fort Point Channel
+* [[Boston Agile Partners]], Ruby/Rails, Agile Development, Kendal Sq, Cambridge, MA
 * [[Digital Brook Technologies]], Ruby/Rails, project management consultancy, Groton, MA
 * [[DockYard]], Web & Mobile consultancy, Boston, MA
 * [[McKinsey & Company]], management consulting
