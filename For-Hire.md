@@ -14,7 +14,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[Terrible Labs]]
 * [[thoughtbot]]
-* [[Velir]]
 * [[Vermonster]]
 
 ## Freelancers
