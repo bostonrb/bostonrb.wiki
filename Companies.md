@@ -13,7 +13,6 @@ Format is: Company, interesting details, office location
 * [[McKinsey & Company]], management consulting
 * [[Stirling Technologies]], Rails consultancy, Winchester Center
 * [[thoughtbot]], Rails consultancy, near Boston Common
-* [[Velir]], .NET/Rails consultancy, Davis Square
 * [[Vermonster]], Ruby/Rails (some Python and Perl) consultancy, Post Office Sq. Boston
 * [[Blue State Digital]], a full service new media agency, Fort Point Channel Boston
 
