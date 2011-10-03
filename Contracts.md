@@ -1,5 +1,9 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify.
 
+## MIT TechTV: Looking for a RoR development firm for ongoing maintenance and upgrades
+
+[MIT TechTV](http://techtv.mit.edu) is MIT's community UGC website and video portal. We are looking for a decent sized Ruby on Rails development firm to take over where the last group left off to do site maintenance and project upgrades.  Potential for a lot of work in the upcoming months and if all goes well a continuing contract.  Please contact Kris Brewer (brew@mit.edu) for more information.  We need the resources and commitment of a development company so please no single developers or freelance contract folk at this time.  Thanks, Kris
+
 ## MW Krom: Contract help needed: Programmer Assistant / Research Assistant (Cambridge, MA)
 
 MW Krom LLC has many opportunities for a programmer / technical designer / researcher to contribute on a contract basis (negotiated project by project).  MW Krom is a boutique custom software agency in Cambridge, MA with a successful client base.  We collaborate with our clients to define and build high-value customer-facing Web applications.  Matthew Krom is the principal.
