@@ -199,3 +199,12 @@ We are hiring Ruby and Rails engineers, and web front-end developers. We have bo
 You'd design and implement Rails 3 apps and RESTful web service APIs. We'd love you to have experience with Ruby or other dynamic languages, web frameworks, MySQL, MongoDB or other NoSQL databases. Strong CS fundamentals would set you apart.
 
 If interested, please send a copy of your resume to [jobs@savingstar.com](jobs@savingstar.com)
+
+## Bunk1
+
+We are looking for a Rails developer who is willing to be awesome.  Bunk1 is based out of New York City but the Rails team is based out of the Boston area.  By team, I mean me, so far.  Bunk1's current software handles all aspects of camp management, ranging from online enrollment to summer photos and newsletters, to back-office family, camper, and staff management.  
+
+You will be involved with building a brand new implementation of the Bunk1 software. It is a work-from-home (at least most days) job.  Knowing how to work independently is probably a pretty good skill.  Knowledge and comfort with the entire stack is great.  If you are familiar (or even attended) summer camp, that's a plus.  Even if you didn't, if you are able to "understand your audience" and have good User Experience skills, that's good too.  
+
+If you are interested, or have questions, please email [Matt](matt@bunk1.com) 
+
