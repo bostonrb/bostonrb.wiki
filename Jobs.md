@@ -206,5 +206,5 @@ We are looking for a Rails developer who is willing to be awesome.  Bunk1 is bas
 
 You will be involved with building a brand new implementation of the Bunk1 software. It is a work-from-home (at least most days) job.  Knowing how to work independently is probably a pretty good skill.  Knowledge and comfort with the entire stack is great.  If you are familiar (or even attended) summer camp, that's a plus.  Even if you didn't, if you are able to "understand your audience" and have good User Experience skills, that's good too.  
 
-If you are interested, or have questions, please email [Matt](matt@bunk1.com) 
+If you are interested, or have questions, please email [Matt](mailto:matt@bunk1.com) 
 
