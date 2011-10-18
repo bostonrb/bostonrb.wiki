@@ -6,4 +6,5 @@ Dubbed 'the TripIt.com of job search', StartWire is a venture backed start-up th
 With glowing reviews and mentions in US News & World Report, CNN, Forbes, HR Technology & ERE, StartWire is growing smartly, generating revenue, and poised to do something really big.  We also treat our employees right.  From our 'open' vacation policy, great pay, and stocked pantry, being at StartWire is a blast.
 
 contact Ian Roughley: ian.roughley@startdatelabs.com
+
 POSTED: Tuesday, Oct. 18
