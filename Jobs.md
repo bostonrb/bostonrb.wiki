@@ -94,6 +94,7 @@ We’re well on our way to building our platform, and we’re looking for people
     * Experience in Ruby and/or Rails.
     * Experience with relational database design and/or implementation.
     * Experience with search technologies such as Endeca MDEX, Apache Solr, Autonomy IDOL, etc.
+    * Knowledge of cloud hosting platforms such as Amazon Web Services, Heroku, etc.
     * Degree in Computer Science/Engineering, or equivalent.
     * Experience with full product development lifecycle; systems and database design; rapid prototyping; code versioning; testing and other best practices for software development. 
 
