@@ -26,6 +26,7 @@ Format is: Company, interesting details, office location
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
 * [[CS2 Technologies]], risk management software
+* [[H Engage]], Back Bay Boston (http://hengage.com)
 * [[MyPunchBowl]], event scheduling
 * [[oneforty]], Twitter directory, Central Square
 * [[PatientsLikeMe]]
