@@ -14,7 +14,7 @@ We're looking for programmer #2 (overall employee #4 or #5 depending on how you 
 
 What's more, the kind of game-based social engineering we're doing is going to be an important phenomenon in the years to come, so this is a chance to get in at the inception of something very big indeed. Plus you would be working closely and regularly with yours truly, though whether this is a plus or not is a matter of taste, I suppose.
 
-We work with Fortune 1000 companies and have our first few clients of 2012 lined up for delivery. I can't divulge details, but I would be shocked if summer comes and we haven't gotten substantial investment.
+We have four clients in the Fortune 1000, and have our first few clients of 2012 lined up for delivery. I can't divulge details, but I would be shocked if summer comes and we haven't gotten substantial investment.
 
 We have a freewheeling, banter-filled, slightly crazed culture, but the code is serious business. Not a line of code goes in without tests (Cucumber or RSpec, depending on the level of abstraction) and nothing deploys until they pass. Soon as we have more than one engineer, code review will also be a regular practice. Currently the app is on Rails 3.0 but by the time we hire we'll probably have upgraded to 3.1.
 
