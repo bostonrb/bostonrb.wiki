@@ -5,6 +5,25 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+## H Engage
+#### Rails Developers
+
+H Engage is about turning wellness and HR benefits--traditionally among the dullest subjects on earth--into a social, mobile game that people love to play. We are designing games to get people interested in things that are good for them long-term but don't show obvious short-term payoff (what we call the "French Fries vs. Broccoli Dilemma"). 
+
+We're looking for programmer #2 (overall employee #4 or #5 depending on how you count) to help take on the challenges of development. The company is at an early stage, so there's equity, and a chance to make the code (and the company itself) in your own image. Plenty of interesting fundamental work needs to get done, so rather than tinkering around the edges of an established product, you'll be right in the heart of the system. 
+
+What's more, the kind of game-based social engineering we're doing is going to be an important phenomenon in the years to come, so this is a chance to get in at the inception of something very big indeed. Plus you would be working closely and regularly with yours truly, though whether this is a plus or not is a matter of taste, I suppose.
+
+We work with Fortune 1000 companies and have our first few clients of 2012 lined up for delivery. I can't divulge details, but I would be shocked if summer comes and we haven't gotten substantial investment.
+
+We have a freewheeling, banter-filled, slightly crazed culture, but the code is serious business. Not a line of code goes in without tests (Cucumber or RSpec, depending on the level of abstraction) and nothing deploys until they pass. Soon as we have more than one engineer, code review will also be a regular practice. Currently the app is on Rails 3.0 but by the time we hire we'll probably have upgraded to 3.1.
+
+So if you are an experienced Rails developer who wants to get in on something you can tell your grandkids about, please get in touch at phil@hengage.com. Tell me a little about yourself, and attach/include links to anything that you think would help to get a sense of your skills and interests.
+
+Thanks and stay healthy!
+
+Posted: November 21, 2011
+
 ## MyEnergy
 #### VP Engineering, Rails Engineers, Data Engineers, Designers 
 
