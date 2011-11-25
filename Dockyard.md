@@ -1,4 +1,5 @@
 Boston based web and mobile consultancy.
 
-* http://dockyard.com
+* [website](http://dockyard.com)
+* [blog](http://reefpoints.dockyard.com)
 * [Github](http://github.com/dockyard)
