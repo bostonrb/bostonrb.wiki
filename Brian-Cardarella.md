@@ -1,4 +1,4 @@
-Brian Cardarella is a freelance developer based in Boston, MA.
+Brian Cardarella is the Principal developer for [[DockYard]]
 
 * [[Github|https://github.com/bcardarella]]
 * [[Blog|http://bcardarella.com]]
