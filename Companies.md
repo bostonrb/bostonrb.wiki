@@ -8,6 +8,7 @@ Format is: Company, interesting details, office location
 * [[Big Room Technology]]
 * [[Bocoup]], Javascript consultancy, Fort Point Channel
 * [[Boston Agile Partners]], Ruby/Rails, Agile Development, Kendal Sq, Cambridge, MA
+* [[Cykod]], Ruby/Rails & Javascript/Node consulting, Fort Point
 * [[Digital Brook Technologies]], Ruby/Rails, project management consultancy, Groton, MA
 * [[DockYard]], Web & Mobile consultancy, Boston, MA
 * [[McKinsey & Company]], management consulting
@@ -26,6 +27,7 @@ Format is: Company, interesting details, office location
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
 * [[CS2 Technologies]], risk management software
+* [[Fundraise.com]], online fundraising
 * [[H Engage]], Back Bay Boston (http://hengage.com)
 * [[MyPunchBowl]], event scheduling
 * [[oneforty]], Twitter directory, Central Square
