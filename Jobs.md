@@ -5,6 +5,35 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+## RUBY ON RAILS DEVELOPER at TEIKAMETRICS
+
+We are a well funded early stage company founded by Harvard alumni seeking a talented and passionate Ruby Developer to enhance and improve our e-commerce analytics platform.
+
+You will help build exciting new features using the latest web technologies and will play an active role in designing and implementing an exciting product. The ideal candidate combines strong Ruby programming skills and experience building complex web applications using HTML, AJAX, JavaScript, and CSS.
+
+REQUIREMENTS:
+3+ years of complex web application development with a personal portfolio of examples of your work.
+Proven ability to work well in a team environment.
+A passion for creating excellent user interfaces & complex web applications.
+
+**SKILLS:**
+
+* ROR
+* GitHub, MySQL, Capistrano
+* Experience with working in a LAMP environment.
+* Experience working with XML.
+* Knowledge of JavaScript, AJAX, and jQuery.
+* Knowledge of HTML, CSS and Web standards preferred.
+
+**PERSONAL CHARACTERISTICS:**
+
+* Creative thinker who thrives on collaboration in a team environment.
+* Highly motivated, self-starter.
+* Detail-oriented.
+* Willingness to learn new software, ideas, and processes.
+
+####To apply: Send resume to info@teikametrics.com
+
 ## H Engage
 #### Rails Developers
 
