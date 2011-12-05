@@ -1,5 +1,15 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify.
 
+## RoR E-Commerce Web Developer Needed (Boston, MA)
+
+I am looking for an experienced web developer to help me develop an e-commerce auction website with credit card processing capability using Ruby on Rails, Braintree Payment System, etc. The initial project is expected to take about 20 hours, but could become a larger project afterward.
+
+I am flexible on work locations, but physical meeting in Boston area on weekly basis is required. So please no outsourcers, recuiters.
+
+Applicant needs to have strong proficiency in Ruby on Rails, HTML, CSS, MySQL, Apache and JavaScript, and had experiences developing e-commerce websites with credit card processing capability using RoR.
+
+If you are interested, please contact [Tim](mailto:timtyang@gmail.com).
+
 ## MW Krom: Contract help needed: Programmer Assistant / Research Assistant (Cambridge, MA)
 
 MW Krom LLC has many opportunities for a programmer / technical designer / researcher to contribute on a contract basis (negotiated project by project).  MW Krom is a boutique custom software agency in Cambridge, MA with a successful client base.  We collaborate with our clients to define and build high-value customer-facing Web applications.  Matthew Krom is the principal.
