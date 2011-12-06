@@ -27,3 +27,4 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 * [[Michael Durrant|https://github.com/bostonrb/bostonrb/wiki/Michael-Durrant]]
 * [[Chris Houhoulis]]
+* [[Liana Leahy]]
