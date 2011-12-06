@@ -1,4 +1,4 @@
-Liana Leahy is looking for a full time position in the Boston area.  Check out the blog and updated resume at http://liana.org and email at liana@liana.org     
+As of December 2011, Liana Leahy is looking for a full time position in the Boston area.  Check out the blog and updated resume at http://liana.org and email at liana@liana.org     
 
 Liana is a graduate of [Smith College](http://www.smith.edu/) in Computer Science and Theatre. Since moving to Boston, her work at the [Berkman Center at Harvard Law School](http://cyber.law.harvard.edu/) in late 2006 introduced her to ruby on rails and includes founding the [Berkman Gender and Technology Committee](http://blogs.law.harvard.edu/lianaleahy/resume/women-in-technology/), organizing a [Ruby on Rails Workshop for Women](http://blogs.law.harvard.edu/genderandtech/ruby-on-rails-workshop-for-women/) as well as gathering tech geeks for a newbie friendly, monthly [Open Source Code Crunch](http://blogs.law.harvard.edu/genderandtech/open-source-code-crunch/) promoting mixed gender collaboration. 
 
