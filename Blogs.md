@@ -1,6 +1,7 @@
 Sorted alphabetically
 
 * [Brian Cardarella](http://bcardarella.com)
+* [Dan Seaver](http://danseaver.com)
 * [Enlight Solutions](http://www.enlightsolutions.com) by Dan Pickett
 * [Giant Robots Smashing into other Giant Robots](http://robots.thoughtbot.com/) by Thoughtbot
 * [ReefPoints](http://reefpoints.dockyard.com/) by DockYard
