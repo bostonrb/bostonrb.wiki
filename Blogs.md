@@ -6,3 +6,4 @@ Sorted alphabetically
 * [Giant Robots Smashing into other Giant Robots](http://robots.thoughtbot.com/) by Thoughtbot
 * [ReefPoints](http://reefpoints.dockyard.com/) by DockYard
 * [techiferous](http://techiferous.com) by Wyatt Greene
+* [zerosum dirtnap](http://blog.zerosum.org) by Nick Plante
