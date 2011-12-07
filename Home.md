@@ -11,3 +11,4 @@ We have an active [email list](http://groups.google.com/group/boston-rubygroup) 
 * [[People]]: the fine folk who make up this community
 * [[Places]]: great coffee shops to code at, offices of Ruby companies, etc.
 * [[Work]]: jobs, contract work, people for hire
+* [[Blogs]]: Boston blogs covering Ruby topics
