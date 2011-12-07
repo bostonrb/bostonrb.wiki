@@ -1,4 +1,4 @@
-Sorted alphabetically.
+Sorted alphabetically
 
 * [Brian Cardarella](http://bcardarella.com)
 * [Enlight Solutions](http://www.enlightsolutions.com) by Dan Pickett
