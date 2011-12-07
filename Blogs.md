@@ -2,3 +2,4 @@ Sorted alphabetically.
 
 * [Brian Cardarella](http://bcardarella.com)
 * [DockYard ReefPoints](http://reefpoints.dockyard.com/)
+* [thoughtbot's Giant Robots Smashing into other Giant Robots](http://robots.thoughtbot.com/)
