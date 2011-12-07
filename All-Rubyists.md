@@ -17,7 +17,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Angus Davis]]
 * [[Ben Orenstein]], r00k
 * [[Brandon Casci]]
-* [[Braulio Carreno]]
+* [[Braulio Carreno]], bcarreno
 * [[Brian Cardarella]], [[bcardarella|http://bcardarella.com]], [[@bcardarella|https://twitter.com/bcardarella]]
 * [[Brian Del Vecchio]], hybernaut
 * [[Brian Kaney]], bkaney
