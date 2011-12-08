@@ -10,3 +10,9 @@ Sorted alphabetically
 * [ReefPoints](http://reefpoints.dockyard.com/) by DockYard
 * [techiferous](http://techiferous.com) by Wyatt Greene
 * [zerosum dirtnap](http://blog.zerosum.org) by Nick Plante
+
+
+---
+List of feeds in machine readable form: http://www.blogbridge.com/rl/291/Boston+Ruby.opml
+
+_Note:_ the format of the list is OPML, which is accepted by many blog readers for import.
