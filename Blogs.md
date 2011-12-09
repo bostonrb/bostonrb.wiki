@@ -1,6 +1,7 @@
 Sorted alphabetically
 
 * [ActBlueTech](http://blog.actbluetech.com/)
+* [Alex Rothenberg](http://www.alexrothenberg.com)
 * [Brian Cardarella](http://bcardarella.com)
 * [Ceriously](http://www.cerebris.com/blog/) by Cerebris
 * [Dan Seaver](http://danseaver.com)
