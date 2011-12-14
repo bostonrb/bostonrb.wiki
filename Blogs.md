@@ -9,6 +9,7 @@ Sorted alphabetically
 * [Giant Robots Smashing into other Giant Robots](http://robots.thoughtbot.com/) by Thoughtbot
 * [Object Oriented Pragmatism](http://blog.winfieldpeterson.com/) by Winfield Peterson
 * [Pat Shaughnessy](http://patshaughnessy.net)
+* [Prioritized.net](http://prioritized.net) by Derek Prior
 * [ReefPoints](http://reefpoints.dockyard.com/) by DockYard
 * [techiferous](http://techiferous.com) by Wyatt Greene
 * [zerosum dirtnap](http://blog.zerosum.org) by Nick Plante
