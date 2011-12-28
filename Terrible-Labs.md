@@ -1,4 +1,4 @@
-![Terrible Labs](http://terriblelabs.com/images/logo.png)
+![Terrible Labs](http://terriblelabs.com/images/logo1.png)
 
 ## We build terribly awesome web & mobile apps with Ruby on Rails and Node.js.
 
