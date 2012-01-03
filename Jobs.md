@@ -5,6 +5,35 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+## 1 year paid internship or programmers to learn to hack biology
+
+Date: Jan 3rd, 2012
+
+Ginkgo BioWorks is a young company out of MIT with the mission of
+making biology easier to engineer. We engineer organisms to address
+fundamental challenges the world is facing today. We aren't trying to
+study biology, we are trying to build it - constructing, editing, and
+redesigning the living world. Our bioengineers make use of an in-house
+pipeline of synthetic biology technologies to design and build new
+organisms.
+
+You will be working closely with our biological engineers to write the
+code that provides the backbone for our synthetic biology pipeline.
+Work may include programming to control robotic DNA construction,
+automate measurement processes, design genes and genomes, or manage
+our process workflow for building organisms. It will depend what's
+most important once you start - this is a fast moving field and we're
+a young company. You don't need previous biology experience: Ginkgo is
+a great environment for amazing programmers to learn to hack biology.
+
+Ginkgo's programming languages of choice are Ruby, Javascript, Python,
+or DNA, but you must be someone who loves writing elegant code in any
+language. Most importantly, you should be passionate about engineering
+biology. 1 year internship applicants must be able to start within 6
+months. Interested? Please email cover letter and resume to
+dnahackers@ginkgobioworks.com.
+
+
 ## TripCraft - ROR Developer / Architect
 
 **THE JOB**
