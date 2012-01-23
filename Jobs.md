@@ -5,6 +5,39 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# CTO, Mid-Level, and Junior Ruby on Rails Software Engineers at Abroad101 - Boston, MA
+
+Abroad101 is an exciting start-up with exponential growth across every metric, co-founded by Tufts, MIT, and Harvard graduates. Abroad101 runs the world’s leading study abroad review website and provides study abroad offices with world-class evaluation software. Since its launch with Tufts in August 2008, Abroad101 has partnered with over 250 academic institutions all over the country and the world. We are currently based at theMasschallenge (55 Northern Ave, Boston, MA 02210), where we were a 2010 winner, and we will be moving to an office close to the Park St T Station by the end of May.
+ 
+_With our exponential growth and strong revenue, we seek addition strong technical talent to continue to maintain our competitive edge!_
+
+**This opportunity is super challenging:** we are building a new technology system now from the ground up to support a website already generating hundreds of thousands of dollars in revenue and tens of thousands of monthly active users (growing exponentially).
+
+**This opportunity is a great career move:** we are hiring a totally new engineering team, from the CTO down.
+This is a learning opportunity: we are utilizing all new technology, systems, and techniques (latest Ruby on Rails, everything in the cloud, etc)
+
+**This is a unique financial opportunity:** not only is our traffic growing exponentially but our revenue is as well. We are open to giving generous stock option grants, as if our company were much younger, since we are building the technology team from scratch. We have received and turned down acquisition offers, raised money three times, and are excited to continue to use capital to grow faster than we would be able to organically.
+
+Also:
+* Greenfield migration from PHP (Drupal) over to Ruby on Rails; will be challenging
+* Work with an amazing leadership team, including investors, advisors, and board members such as Steve Kaufer (CEO, TripAdvisor), Nick Shanny (Co-founder, TripAdvisor), Aron Ain (CEO, Kronos)
+* Great benefits and pay
+* Great work location easily walkable from red, green, and orange lines on MBTA
+* Opportunity to work with: Ruby 1.9.2 on Rails 3.2; Javascript, jQuery, MySQL; Amazon Web Services, Heroku, Github, Pivotal Tracker; Resque, Reds, Memcached, Rspec; HTML5 and CSS3
+* Work with a really fun, dynamic, energetic, and friendly team!
+ 
+## Desired Skills & Experience
+
+In addition to the below technical and psychological skills, we are looking for a **dynamic team player with executive-level communication and self-motivation skills**; we are looking for someone **who, like us, wants to absolutely change the world** through his or her work on Abroad101 and after.
+* Strong programming skills – 2 - 10+ years experience (or you've got what it takes even without the experience)
+* Ruby on Rails experience - 0+ years for Junior Position, 2+ for Mid-Level, 4+ for CTO
+* Comfort with HTML, CSS, Javascript, MySQL, and basic Cloud and local sysadmin functions
+* You will run through walls to get things done quickly and destroy obstacles when faced with technical challenges
+* An understanding that coding is an art as well as a science, and a strong desire to improve your craft
+* Knowledge of HTML5 and CSS3
+
+Interested? Please email cover letter and resume to marsh@abroad101.com.
+
 ## 1 year paid internship or programmers to learn to hack biology
 
 Date: Jan 3rd, 2012
