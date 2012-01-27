@@ -167,29 +167,3 @@ Berkleemusic.com is the online music school of Berklee College of Music, the wor
 **Contact:** jobs@berkleemusic.com
 
 Posted: 11/15/2011
-
-# Gively
-### Software Engineer
-
-Gively is helping businesses help charities.  We’re creating a scalable, flexible cloud-based platform for charitable giving campaigns.  And we need your help.
-
-Gively is an early-stage angel-funded company based in Cambridge, MA.  We're looking for creative, innovative, smart and passionate problem solvers to join our team.  Selected candidates will be offered a competitive combination of salary, benefits, and stock options.
-
-We’re well on our way to building our platform, and we’re looking for people who love building software.  You’ll be involved in every part of the development, design, testing, and deployment of Gively as we go live.
-
-* **Requirements:**
-    * Strong computer science fundamentals.
-    * Ability to pick-up new programming languages and technologies.
-    * Working knowledge of web presentation technologies, including HTML, CSS and/or JavaScript.
-    * Proficiency with UNIX, Linux and/or Mac OS X.
-    * Strong written and oral communication skills.
-* **Brownie points for:**
-    * Experience in Ruby and/or Rails.
-    * Experience with relational database design and/or implementation.
-    * Experience with search technologies such as Endeca MDEX, Apache Solr, Autonomy IDOL, etc.
-    * Knowledge of cloud hosting platforms such as Amazon Web Services, Heroku, etc.
-    * Degree in Computer Science/Engineering, or equivalent.
-    * Experience with full product development lifecycle; systems and database design; rapid prototyping; code versioning; testing and other best practices for software development. 
-
-*Contact:* Israel Keys - [ikeys@gively.com](mailto:ikeys@gively.com) - please provide a resume and mention that you found this via boston.rb<br/>
-*Posted:* October 25, 2011
