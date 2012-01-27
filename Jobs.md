@@ -5,9 +5,9 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-# CTO, Mid-Level, and Junior Ruby on Rails Software Engineers at Abroad101 - Boston, MA
+# CTO, Mid-Level, and Junior Ruby on Rails Software Engineers at Abroad101
 
-Abroad101 is an exciting start-up with exponential growth across every metric, co-founded by Tufts, MIT, and Harvard graduates. Abroad101 runs the world’s leading study abroad review website and provides study abroad offices with world-class evaluation software. Since its launch with Tufts in August 2008, Abroad101 has partnered with over 250 academic institutions all over the country and the world. We are currently based at theMasschallenge (55 Northern Ave, Boston, MA 02210), where we were a 2010 winner, and we will be moving to an office close to the Park St T Station by the end of May.
+Abroad101, located in Boston MA, is an exciting start-up with exponential growth across every metric, co-founded by Tufts, MIT, and Harvard graduates. Abroad101 runs the world’s leading study abroad review website and provides study abroad offices with world-class evaluation software. Since its launch with Tufts in August 2008, Abroad101 has partnered with over 250 academic institutions all over the country and the world. We are currently based at theMasschallenge (55 Northern Ave, Boston, MA 02210), where we were a 2010 winner, and we will be moving to an office close to the Park St T Station by the end of May.
  
 _With our exponential growth and strong revenue, we seek addition strong technical talent to continue to maintain our competitive edge!_
 
@@ -38,7 +38,7 @@ In addition to the below technical and psychological skills, we are looking for 
 
 Interested? Please email cover letter and resume to marsh@abroad101.com.
 
-## 1 year paid internship or programmers to learn to hack biology
+# 1 year paid internship or programmers to learn to hack biology
 
 Date: Jan 3rd, 2012
 
@@ -67,7 +67,7 @@ months. Interested? Please email cover letter and resume to
 dnahackers@ginkgobioworks.com.
 
 
-## TripCraft - ROR Developer / Architect
+# TripCraft - ROR Developer / Architect
 
 **THE JOB**
 
@@ -94,7 +94,7 @@ We also have several significant travel partners that resell our platform and se
 Posted on December 21, 2011
 
 
-## RUBY ON RAILS DEVELOPER at TEIKAMETRICS
+# RUBY ON RAILS DEVELOPER at TEIKAMETRICS
 
 We are a well funded early stage company founded by Harvard alumni seeking a talented and passionate Ruby Developer to enhance and improve our e-commerce analytics platform.
 
@@ -123,7 +123,7 @@ A passion for creating excellent user interfaces & complex web applications.
 
 ####To apply: Send resume to info@teikametrics.com
 
-## MyEnergy
+# MyEnergy
 #### VP Engineering, Rails Engineers, Data Engineers, Designers 
 
 ##### MyEnergy Jobs
@@ -145,7 +145,7 @@ We've just opened up our new HQ in [a sunny two story loft by Faneuil Hall](http
 Posted: November 15th
 
 
-## Berklee College
+# Berklee College
 #### RoR web developer / musician's dream job 
 
 ##### BerkleeMusic.com
@@ -168,7 +168,7 @@ Berkleemusic.com is the online music school of Berklee College of Music, the wor
 
 Posted: 11/15/2011
 
-## Gively
+# Gively
 ### Software Engineer
 
 Gively is helping businesses help charities.  We’re creating a scalable, flexible cloud-based platform for charitable giving campaigns.  And we need your help.
