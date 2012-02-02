@@ -37,6 +37,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Denis Haskin]], github: [[dwhsix|http://github.com/dwhsix]], twitter: [[dwhsix|http://twitter.com/dwhsix]]
 * [[Dev Purkayastha]]
 * [[Dmitry Amelchenko]], github: [[dmitryame|http://github.com/dmitryame]]
+* [[Don Cote]], github: [[doncote|http://github.com/doncote]], twitter: [[donaldcote|http://twitter.com/donaldcote]]
 * [[Emma Lindsay]]
 * [[Evan Burchard]]
 * [[Foy Savas]]
