@@ -7,7 +7,7 @@ Jeremy Weiskotten is a partner and Rails developer at [[Terrible Labs]]. He also
 * [Swish](https://github.com/jeremyw/swish), a Ruby wrapper for the Dribbble API
 * [Twackit](http://twackit.com)
 
-In the past, Jeremy was a lead Rails developer at [[Blueleaf]] and [[PatientsLikeMe]] and CTO at [[ReferralBonus]].
+In the past, Jeremy was a lead Rails developer at [[Blueleaf]] and [[PatientsLikeMe]].
 
 * Email: jeremy at terriblelabs.com
 * GitHub: [jeremyw](http://www.github.com/jeremyw)
