@@ -63,7 +63,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Liana Leahy]]
 * [[Mark Bates]]
 * [[Matt Conway]], [[wr0ngway|http://github.com/wr0ngway]], [[mattconway|http://twitter.com/mattconway]]
-* [[Matt Griffin]]
+* [[Matt Griffin]], [[GH: betamatt|http://github.com/betamatt]], [[Tw: betamatt|http://twitter.com/betamatt]]
 * [[Matt Mongeau]]
 * [[Matthias Schmidt]]
 * [[Michael Macasek]]
