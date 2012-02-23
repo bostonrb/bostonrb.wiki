@@ -7,7 +7,7 @@ Sorted alphabetically
 * [Dan Seaver](http://danseaver.com)
 * [Enlight Solutions](http://www.enlightsolutions.com) by Dan Pickett
 * [Giant Robots Smashing into other Giant Robots](http://robots.thoughtbot.com/) by Thoughtbot
-* [MetaBates](http://www.metabates.com/) by Mark Bates
+* [Meta Bates](http://www.metabates.com/) by Mark Bates
 * [Object Oriented Pragmatism](http://blog.winfieldpeterson.com/) by Winfield Peterson
 * [Pat Shaughnessy](http://patshaughnessy.net)
 * [Prioritized.net](http://prioritized.net) by Derek Prior
