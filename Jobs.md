@@ -5,6 +5,44 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Ruby Software Engineers with Linux/Unix, Java or Python at Tracelytics in Boston [3/2/12]
+
+Tracelytics provides a performance analysis and diagnostic service for web applications. Our technology traces requests as they travel through each component of an app’s web infrastructure, resulting in intelligent, actionable insights that help pinpoint performance bottlenecks. Our platform: Python, Javascript, C/C++, Ruby, Amazon EC2, LInux, Debian, RedHat, Cassandra, MySQL, SQLAlchemy, jQuery, RabbitMQ, HBase/Hadoop, Thrift, Protovis, d3, etc. 
+
+- Founded in June 2010 with funding from Google Ventures, Flybridge, Battery, etc.
+- Recent very significant Series A round received
+- Current team of 6, will be 10 by Fall 2012 (90% of team will be engineering focused)
+- Extremely cool new office space 2 blocks from South Station 
+- Generating revenue for 9 months 
+- Clients include some of the largest web application platform co's in the world 
+- Really fun and laid-back team, flat organization, seriously generous equity & comp 
+
+More info: 
+
+http://bit.ly/aM9WwB 
+http://blip.tv/providence-geeks/tracelytics-at-the-september-2010-providence-geeks-4200523 
+http://techcrunch.com/2011/11/03/web-app-performance-solution-tracelytics-raises-600k-from-google-ventures-battery-flybridge/
+
+## Systems Software Eng: We’re looking for engineers to help shepherd trace data from instrumentation running on customer machines all the way into our hybrid NoSQL/SQL datastore. Collecting, aggregating, and analyzing data from distributed web systems in real time is at our core. In this role, you’d help develop new, lightweight instrumentation, and scale our data processing pipeline from hundreds of thousands of events per second to millions. Most of our work happens in Python and C/C++, but experience in Java and Ruby is a huge bonus.
+
+# Job Responsibilities:
+
+Engineer efficient and scalable solutions for high-throughput low-latency processing
+Develop and improve our instrumentation library, server extensions, and programming language modules
+Maintain build processes for OS and language packages
+Improve automation and monitoring in operations processes
+
+## App and Data Eng: It's not just a pylons app: from the custom sharding service that makes huge queries run at web speed to the async workers, we're always finding ways to provide better insight and lower latency. We're looking for engineers to work on the slice of the stack that directly powers the app. You'll write code that plows through our customers' data, finding novel insights and providing efficient solutions to needle-in-haystack problems.
+
+# Job Responsibilities:
+
+Engineer new application features and the data-processing to support them
+Develop and maintain tracing instrumentation
+Write maintainable code with tests to prove it
+
+If you're interested, please email me at ***jen@tracelytics.com***
+
+
 # Rails Dev for Bunk1.com
 
 Bunk1 is a SaaS Summer Camp Management suite of tools.  The RoR "team" (which currently consists of 1.5 people) is building the next generation of that suite from the ground up (http://rollcall.bunk1.com).  Bunk1 is based in NYC but the RoR team is based in the Boston area and is a work-from-home position.  We're interested in people who are extremely self-motivated and have the ability to empathize with customers.  This is not a sales position but we are a small company and having strong communication skills is a must (particularly given the working-from-home thing).  You should be ambitious, willing to fail fast, able to check ego at the door, cool, able to learn new things quickly, and very smart.  Who will go with me?
