@@ -138,33 +138,3 @@ A few year back we began working on the travel industry's first mobile commerce 
 We also have several significant travel partners that resell our platform and services, which provides us with access to over 100,000 hotel customers worldwide. For a sample of our work, please visit the iTunes store and download the free Mandarin Oriental Hotels "MO Hotels" iPhone app.
 
 Posted on December 21, 2011
-
-
-# RUBY ON RAILS DEVELOPER at TEIKAMETRICS
-
-We are a well funded early stage company founded by Harvard alumni seeking a talented and passionate Ruby Developer to enhance and improve our e-commerce analytics platform.
-
-You will help build exciting new features using the latest web technologies and will play an active role in designing and implementing an exciting product. The ideal candidate combines strong Ruby programming skills and experience building complex web applications using HTML, AJAX, JavaScript, and CSS.
-
-REQUIREMENTS:
-3+ years of complex web application development with a personal portfolio of examples of your work.
-Proven ability to work well in a team environment.
-A passion for creating excellent user interfaces & complex web applications.
-
-**SKILLS:**
-
-* ROR
-* GitHub, MySQL, Capistrano
-* Experience with working in a LAMP environment.
-* Experience working with XML.
-* Knowledge of JavaScript, AJAX, and jQuery.
-* Knowledge of HTML, CSS and Web standards preferred.
-
-**PERSONAL CHARACTERISTICS:**
-
-* Creative thinker who thrives on collaboration in a team environment.
-* Highly motivated, self-starter.
-* Detail-oriented.
-* Willingness to learn new software, ideas, and processes.
-
-####To apply: Send resume to info@teikametrics.com
