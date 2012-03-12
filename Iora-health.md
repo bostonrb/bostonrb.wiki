@@ -22,6 +22,7 @@ The Iora model of health care changes everything – payment, staffing, processe
 
 * [Map, Directions](http://maps.google.com/maps?q=1+broadway+cambridge+ma&hnear=1+Broadway,+Cambridge,+Massachusetts+02142&gl=us&t=m&z=16)
 * [Homepage](http://iorahealth.com)
+* [Intensive Code Unit](http://icu.iorahealth.com) (our blog)
 * [Github](http://github.com/Iorahealth)
 
 ## Boston Rubyists
