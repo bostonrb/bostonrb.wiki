@@ -111,30 +111,3 @@ language. Most importantly, you should be passionate about engineering
 biology. 1 year internship applicants must be able to start within 6
 months. Interested? Please email cover letter and resume to
 dnahackers@ginkgobioworks.com.
-
-
-# TripCraft - ROR Developer / Architect
-
-**THE JOB**
-
-Looking for an experienced Ruby/Rails developer to lead the design and coding of a cloud based platform used to deliver worldwide mobile solutions.  We provide travel companies with mobile apps (native & browser) powered by cloud servers that handle content, marketing, and other business needs. The apps are all (native) iPhone and iPad right now, but we will be producing (native) Android and Blackberry, along with a browser version soon. 
-
-The cloud platform is built with Linux, MySql, Ruby/Rails, HTML, uses XML for data exchange, and is hosted with Amazon / Engine Yard.  There is a browser based “dashboard” that customers use to manage content, produce marketing campaigns, communicate with mobile devices, and track mobile usage.  The platform exchanges data with apps and other servers all over the world, so must be high performance and scalable.
-
-You need to be a top-down thinker and developer to ensure the platform is extensible, reusable, and scalable as we continue to grow.  You also need to be a great communicator and team player as you bridge the gap between cool designs, challenging requirements, and a growing code base.  You need to be a hands on developer that can write code while keeping an eye on performance and architecture, and be very familiar with XML protocols and techniques as they are a cornerstone of our platform capabilities.   The platform itself has been in development for over a year, but we need someone who is strong with Linux, Ruby, Rails, MySQL, and XML to take over technical design and development.  We will also be hiring other developers and you will play a key role in finding and building the right team.  So if you are looking to get in on the ground floor of an exciting opportunity with lots of upside, give us a shout.
-
-We are looking for permanent candidates, but will consider contractor-to-perm in situations where either party wants to test the waters first.   Our work environment is fast, fun, and casual.  We believe in creating a friendly, flexible work situation that lets people be creative and productive, and allow a lot of work-at-home time.  But you must be able to come into the office a few times a week to ensure things are moving in the right direction.
-
-If any of this sounds interesting or you want to find out more, feel free to eMail:  Mike.Murray@TripCraft.com or visit our web site for more info.
-
-**ABOUT US**
-
-TripCraft is a team of travel and technology veterans that have developed some of the industry's most innovative products.  
-
-A few year back we began working on the travel industry's first mobile commerce (mCommerce) platform to allow travel brands to easily deploy mobile solutions for employees and customers.  We currently provide several hotel and hospitality companies with a private label mobile solution that enables guests and property staff to easily book rooms, access on-property services, and explore local attractions. 
-
-  Our approach to mobile has been to build a technical platform that supports any mobile strategy or business need, and NOT to get bogged down in ongoing debates over which device or approach (native vs. web) is better.  Our impartial philosophy combined with great design, engineering, and industry expertise, uniquely positions us as a leader in mobile travel.   
-
-We also have several significant travel partners that resell our platform and services, which provides us with access to over 100,000 hotel customers worldwide. For a sample of our work, please visit the iTunes store and download the free Mandarin Oriental Hotels "MO Hotels" iPhone app.
-
-Posted on December 21, 2011
