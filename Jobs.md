@@ -5,6 +5,20 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Experienced Ruby developer at Iora Health [03/12/2012]
+
+For more info about Iora, check out our wiki page: [[Iora Health]].
+
+We are currently looking for an experienced Rubyist who is comfortable with JavaScript frameworks to join our top-notch engineering team.  This is an opportunity to get involved while our company is still small and have a large impact on our codebase.  Our expectations are:
+
+* You’re a software development generalist who manages all sorts of technical tasks with efficiency, precision, and correctness. You’ve been building web services and applications for years, and you know how they work, how to keep them running, and how to make them scale. Whatever needs to happen, you’ve done it before or you can learn and develop a new solution quickly.  
+* Great design is important to us, so you have some design sense and the ability to communicate and work with designers. The layout is 1px off? - you notice and fix it.
+You communicate well in written and spoken English, with both technical and not-so-technical people. You can manage and mentor other developers.
+* You are fun to hang out with and collaborate well with others.  We are essentially an ego-less shop where everyone owns all the code. 
+* Must be self-directed, confident, and able to work in a fast-paced startup environment.  You stay on an even keel during severe course corrections while maintaining a sense of humor. 
+
+If you feel confident you can get things done, we're happy to hear from you!  Catch one of Iora's tech team at a meeting or drop us a line at [careers@iorahealth.com](careers@iorahealth.com).
+
 # Ruby Software Engineers with Linux/Unix, Java or Python at Tracelytics at our new Headquarters in Downtown Boston [3/2/12]
 
 Tracelytics provides a performance analysis and diagnostic service for web applications. Our technology traces requests as they travel through each component of an app’s web infrastructure, resulting in intelligent, actionable insights that help pinpoint performance bottlenecks. Our platform: Python, Javascript, C/C++, Ruby, Amazon EC2, LInux, Debian, RedHat, Cassandra, MySQL, SQLAlchemy, jQuery, RabbitMQ, HBase/Hadoop, Thrift, Protovis, d3, etc. 
