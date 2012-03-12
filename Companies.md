@@ -30,6 +30,7 @@ Format is: Company, interesting details, office location
 * [[CS2 Technologies]], risk management software
 * [[Fundraise.com]], online fundraising
 * [[H Engage]], Back Bay Boston (http://hengage.com)
+* [[Iora Health]], Kendall Square (http://iorahealth.com)
 * [[MyPunchBowl]], event scheduling
 * [[PatientsLikeMe]]
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
