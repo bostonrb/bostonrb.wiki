@@ -168,24 +168,3 @@ A passion for creating excellent user interfaces & complex web applications.
 * Willingness to learn new software, ideas, and processes.
 
 ####To apply: Send resume to info@teikametrics.com
-
-# MyEnergy
-#### VP Engineering, Rails Engineers, Data Engineers, Designers 
-
-##### MyEnergy Jobs
-We're building the consumer side of the universal energy internet on Rails, and we're looking for talented Rubyists to bring it to life. Working atop datasets never before accessed and assembled in the same place, you'll build experiences and interactions that make a difference here at home and the world over.
-
-[MyEnergy](http://www.myenergy.com), formerly Earth Aid, was recently named to Fast Company's Top 10 Most Innovative Companies in Energy. We're venture-backed, with strong strategic partners and investors committed to our vision of building the people's energy internet. We've been called "[the killer app for energy efficiency](http://bit.ly/dZBy7q)" and our work has been featured in publications such as [Mashable](http://on.mash.to/hqyZqF), TechCrunch, [The New York Times](http://nyti.ms/ayzLHb), The Washington Post, and The Philadelphia Inquirer.
-
-We're currently hiring for:
-
-* a [VP Engineering](https://www.myenergy.com/careers/vp_engineering) to lead us in tripling our team
-* [Rails Engineers](https://www.myenergy.com/careers/rails_engineer) to take ownership of new front and backend functionality
-* [Data Engineers](https://www.myenergy.com/careers/data_engineer) to embark upon ambitious projects leveraging machine learning and AI
-* and [UI Designers](https://www.myenergy.com/careers/ui_designer) to make it all look astounding. 
-
-We've just opened up our new HQ in [a sunny two story loft by Faneuil Hall](https://www.myenergy.com/contact), and we offer very competitive salaries, excellent benefits, a fun company culture, and a small arsenal of office helicopter drones. If you might like to join us, send us an email to introduce yourself.
-
-**Contact:** jobs@myenergy.com
-
-Posted: November 15th
