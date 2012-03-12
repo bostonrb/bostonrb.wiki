@@ -31,7 +31,6 @@ Format is: Company, interesting details, office location
 * [[Fundraise.com]], online fundraising
 * [[H Engage]], Back Bay Boston (http://hengage.com)
 * [[MyPunchBowl]], event scheduling
-* [[oneforty]], Twitter directory, Central Square
 * [[PatientsLikeMe]]
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
 * [[ReferralBonus]], match your social network connections to awesome jobs and get paid
