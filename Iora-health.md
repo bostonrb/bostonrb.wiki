@@ -26,7 +26,7 @@ The Iora model of health care changes everything – payment, staffing, processe
 
 ## Boston Rubyists
 
-* [[James McElinhey]]
+* [[James McElhiney]]
 * [[John Norman]]
 * [[Will Mernagh]]
 * [[Patrick Robertson]]
