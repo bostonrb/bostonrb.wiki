@@ -5,7 +5,7 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-# Experienced Ruby developer at Iora Health [03/12/2012]
+# Experienced Ruby Developer at Iora Health [03/12/2012]
 
 For more info about Iora, check out our wiki page: [[Iora Health]].
 
