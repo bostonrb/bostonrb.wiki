@@ -41,12 +41,3 @@ Job Responsibilities:
 - Write maintainable code with tests to prove it
 
 # If you're interested, please email me at ***jen@tracelytics.com***
-
-
-# Rails Dev for Bunk1.com
-
-Bunk1 is a SaaS Summer Camp Management suite of tools.  The RoR "team" (which currently consists of 1.5 people) is building the next generation of that suite from the ground up (http://rollcall.bunk1.com).  Bunk1 is based in NYC but the RoR team is based in the Boston area and is a work-from-home position.  We're interested in people who are extremely self-motivated and have the ability to empathize with customers.  This is not a sales position but we are a small company and having strong communication skills is a must (particularly given the working-from-home thing).  You should be ambitious, willing to fail fast, able to check ego at the door, cool, able to learn new things quickly, and very smart.  Who will go with me?
-
-If you went to summer camp or know anyone who did that certainly helps but isn't required.  If you know how to play tether ball or 4-square, double bonus.
-
-If you're interested, please email me at ***matt@bunk1.com***
