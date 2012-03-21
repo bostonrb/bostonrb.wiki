@@ -42,6 +42,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Evan Burchard]]
 * [[Foy Savas]]
 * [[Gabriel Horner]] [[cldwalker|http://github.com/cldwalker]], [[@cldwalker|http://twitter.com/cldwalker]]
+* [[Gary Pinkham]], [[gpinkham|https://github.com/gpinkham]]
 * [[Greg Sterndale]], sternicus
 * [[Gregory Brown]]
 * [[Harold Giménez]]
