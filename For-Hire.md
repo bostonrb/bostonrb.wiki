@@ -20,7 +20,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 ## Freelancers
 
 * [[Mark Bates]]
-* [[Brian Cardarella]]
 * [[Wyatt Greene]]
 * [[Marc Held]]
 
