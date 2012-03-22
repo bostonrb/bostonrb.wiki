@@ -2,7 +2,7 @@ Where we hang out.
 
 ## Regular events
 
-* Monthly meetings at [[Sermo]]
+* Monthly meetings at [[Microsoft NERD]]
 * Monthly hackfests at [[thoughtbot]]
 
 ## Coffee shops
