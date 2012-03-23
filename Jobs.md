@@ -5,6 +5,30 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Rails Developer at StorytellingMachines [3/23/2012]
+
+We're about storytelling, user experience, and breaking the rules of video. You see, videos are awesome, but they're incredibly hard to make, and they provide a limited user experience. We're going to change all that (except for the "videos are awesome" part… that's kind of our thing).
+
+We work our magic with HTML5, video clips, photos, audio, text-to-speech engines, canvases, and css3 transforms, and it's all glued together with JavaScript and Rails. Our team is smart, fun, and gets s**t done. With offices in Kendall Square, we're right in the middle of the Cambridge startup scene, and we're working with some of the biggest name-brands on earth (ever hear of a little company called <%= secret_company_codename %>?). We have a strong design focus, so you can be sure that every line of code you write will be used and loved by, thousands--well, millions--of people.
+
+So, imagine the most awesome startup ever. Now double it! Now take that and subtract one. What you are now imaging is us, and we need you to fill in that minus one. What? Still not convinced? Ah, I know, you're convinced, but you want to know what 2x - 1 (where x is the most awesome startup ever) is really all about? Check out the jobs below and get in touch if you're interested.
+
+FULL TIME:
+
+* Do you know Ruby on Rails? Or maybe you did some experimenting in college?
+* Have you played with JavaScript/CoffeeScript, jQuery, CSS/Sass, or any of the sexy new HTML5 features?
+* Do you have a desire to work at a small startup with delusions of grandeur?
+* <%= alcoholic_beverage_of_choice %>?
+
+INTERN:
+
+* Do you have experience in web development?
+* Are you a solid programmer with a thirst for learning the latest tech?
+* Do the words "early startup" scare you in a good way?
+* <%= age>=21 ? alcoholic_beverage_of_choice : diet_coke_sadface %>?
+
+---> Drop us a note at info@storytellingmachines.com and tell us a little about yourself!
+
 # Experienced Ruby Developer at Iora Health [03/12/2012]
 
 For more info about Iora, check out our wiki page: [[Iora Health]].
