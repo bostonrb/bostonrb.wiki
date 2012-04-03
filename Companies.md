@@ -27,6 +27,7 @@ Format is: Company, interesting details, office location
 * [[Blueleaf]]
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
+* [[Constant Contact]], email marketing, Local Deals (Rails, jruby) 
 * [[CS2 Technologies]], risk management software
 * [[Fundraise.com]], online fundraising
 * [[H Engage]], Back Bay Boston (http://hengage.com)
