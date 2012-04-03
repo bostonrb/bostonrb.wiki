@@ -5,5 +5,3 @@ Their product is a cross platform mobile video messaging app  (http://www.getrav
 ## More Info
 
 ## Rubyists
-
-* [[sghael]]
