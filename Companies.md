@@ -34,6 +34,7 @@ Format is: Company, interesting details, office location
 * [[Iora Health]], Kendall Square (http://iorahealth.com)
 * [[MyPunchBowl]], event scheduling
 * [[PatientsLikeMe]]
+* [[Ravid]], mobile video messaging (http://www.getravid.com)
 * [[RBM Technologies]], private Retail Merchandising support company, Kendall Square
 * [[ReferralBonus]], match your social network connections to awesome jobs and get paid
 * [[Savingstar]] Inc., e-coupon grocery savings program tied to users' store loyalty cards, Waltham
