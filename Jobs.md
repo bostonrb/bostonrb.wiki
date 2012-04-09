@@ -5,6 +5,20 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Rails Developer for Cloud Analytics at Nokia [4/9/2012]
+
+We are looking for a talented software engineer with solid business understanding and experience across several languages and toolsets to help us create and manage key internal financial and operational tools. Our organization hosts and manages all the services offered by Nokia Location & Commerce (eg, Nokia Maps), and we need to scale our infrastructure to meet the demands of hundreds of millions of users. We need to automate and scale the financial and operational analyses we use to monitor and manage our service offering and the underlying delivery platform.
+
+As a Cloud Analytics senior engineer/developer, you will be responsible for the following items:
+
+- Work closely with Project Managers and Analytics Managers to help define business and operational requirements, and translate these requirements to high-quality, enterprise tools and applications
+- Own the end-to-end software lifecycle (develop & document, test, deploy, maintain) for client-server applications
+- Create dashboards, GUIs, or automated reporting to interface with developed applications and underlying data analysis
+- Manage development project schedules
+- Identify appropriate tools, languages, interfaces to meet project schedules, budgets, and requirements
+
+Apply at http://bit.ly/wNBHN7  - questions?  sanji.fernando [at] nokia.com
+
 # Rails Developer at StorytellingMachines [3/23/2012]
 
 We're about storytelling, user experience, and breaking the rules of video. You see, videos are awesome, but they're incredibly hard to make, and they provide a limited user experience. We're going to change all that (except for the "videos are awesome" part… that's kind of our thing).
