@@ -5,6 +5,14 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Software Engineer at Pubget [4/10/2012]
+
+Pubget is out to accelerate science. Our job is to help researchers get the PDFs they need instantly so they can save time and find cures. We're the second largest search engine for science behind Google Scholar and want to be number one.
+
+We're generalists, so only thing we look for are smart people who get things done. Our ideal developer loves software, has side projects that they can't wait to show off and is looking for a place where their contributions will make the world better.
+
+Learn more at http://pubget.com/jobs.
+
 # Rails Developer for Cloud Analytics at Nokia [4/9/2012]
 
 We are looking for a talented software engineer with solid business understanding and experience across several languages and toolsets to help us create and manage key internal financial and operational tools. Our organization hosts and manages all the services offered by Nokia Location & Commerce (eg, Nokia Maps), and we need to scale our infrastructure to meet the demands of hundreds of millions of users. We need to automate and scale the financial and operational analyses we use to monitor and manage our service offering and the underlying delivery platform.
