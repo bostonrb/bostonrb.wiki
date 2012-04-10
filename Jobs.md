@@ -11,7 +11,7 @@ Pubget is out to accelerate science. Our job is to help researchers get the PDFs
 
 We're generalists, so only thing we look for are smart people who get things done. Our ideal developer loves software, has side projects that they can't wait to show off and is looking for a place where their contributions will make the world better.
 
-Learn more at http://pubget.com/jobs.
+Learn more at [http://pubget.com/jobs](http://pubget.com/jobs).
 
 # Rails Developer for Cloud Analytics at Nokia [4/9/2012]
 
