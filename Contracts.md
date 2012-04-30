@@ -1,5 +1,15 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify.
 
+## Immediate Start: Front-End UI Contract Developer (around Boston, MA)
+
+I run a [go-to-market consulting company](www.explorics.com) and one of my clients is building a new website to launch a service into the market. The back-end of this service is all built out, but we need to put in place a simple front-end. We are working in an agile fashion with a lot of communication and a small team.
+
+I need someone to come on as a contractor for at least a month - likely a few months - to build our UI and work with the team on launching this service. I'm looking for an experienced front-end developer who works in Ruby or a similar language and has a decent eye for building enterprise web apps.
+
+This client is funded, and I also have other clients with development needs, so there is a chance that this could grow into a steady stream of work.
+
+Please contact [Brian](mailto:bg@explorics.com) if you are interested - and feel free to pass this info onto any friends who may be a good fit.
+
 ## RoR E-Commerce Web Developer Needed (Boston, MA)
 
 I am looking for an experienced web developer to help me develop an e-commerce auction website with credit card processing capability using Ruby on Rails, Braintree Payment System, etc. The initial project is expected to take about 20 hours, but could become a larger project afterward.
