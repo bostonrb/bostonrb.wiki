@@ -1,18 +1,5 @@
 Amazingly, it's possible to make a living writing Ruby code. Many [[Companies]] locally prove it every day.
 
-## Seeking Developers and Designers
-
-* [[Contracts]]: people and organizations seeking to hire Boston Rubyists on a contract basis
-* [[Jobs]]: open Ruby positions at Boston companies
-
-## Available For Hire
-
-* [[For Hire]]
-
-## Job Announcements At The Monthly Meeting
-
-At the monthly meeting there is always room for job announcements at the end. (usually around 9pm) Afterwards most people go out for drinks and this is a great opportunity to network.
-
 ## On Posting Job Openings To The Mailing List
 
 So you'd like to post a job to the mailing list? Outstanding! There are four simple guidelines for doing so that have emerged through discussion on the list.
@@ -26,3 +13,16 @@ So you'd like to post a job to the mailing list? Outstanding! There are four sim
 4. **Don't flood the list.** If you don't get applications right away, don't immediately re-post. If you've got a lot of openings, don't post them continually: consider posting a digest of several openings less frequently.
 
 [If you need help writing a good job posting.](http://www.enlightsolutions.com/articles/tag/hiring/)
+
+## Seeking Developers and Designers
+
+* [[Contracts]]: people and organizations seeking to hire Boston Rubyists on a contract basis
+* [[Jobs]]: open Ruby positions at Boston companies
+
+## Available For Hire
+
+* [[For Hire]]
+
+## Job Announcements At The Monthly Meeting
+
+At the monthly meeting there is always room for job announcements at the end. (usually around 9pm) Afterwards most people go out for drinks and this is a great opportunity to network.
