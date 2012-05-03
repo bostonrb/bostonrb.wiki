@@ -5,6 +5,28 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Software Engineer and Startup Enthusiast at Firecracker Inc [5/3/2012]
+
+Firecracker Inc. is a Boston-based startup looking to expand our development team. We're in the online learning space and our premier product uses spaced learning algorithms to help medical students study for the medical boards. We're enjoying 400% year over year growth and currently have 10% of the med school market but we're at an inflection point and want to fill out our feature set and expand into adjacent verticals. 
+
+We'd love to chat with anyone who is intrigued by what we're up to and is impassioned by:
+
+* Disruptive Innovation
+* Machine Learning/AI
+* Large data sets
+* Rspec/TDD
+* Git/Github
+* Rails/Sinatra
+* Service Oriented Architecture
+
+It's a really exciting time at Firecracker and we have a blast doing what we do. If you think you're a great fit for us and are interested in hearing more about what we do please contact:
+
+Nick Mertaugh, MD
+CTO & Co-founder
+Firecracker Inc.
+703.966.3598
+nick@firecracker.me
+
 # Software Engineer at Pubget [4/10/2012]
 
 Pubget is out to accelerate science. Our job is to help researchers get the PDFs they need instantly so they can save time and find cures. We're the second largest search engine for science behind Google Scholar and want to be number one.
