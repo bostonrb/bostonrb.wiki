@@ -5,7 +5,7 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-# Software Engineer and Startup Enthusiast at Firecracker Inc [5/3/2012]
+# Software Engineer and Startup Enthusiast at Firecracker Inc. [5/3/2012]
 
 Firecracker Inc. is a Boston-based startup looking to expand our development team. We're in the online learning space and our premier product uses spaced learning algorithms to help medical students study for the medical boards. We're enjoying 400% year over year growth and currently have 10% of the med school market but we're at an inflection point and want to fill out our feature set and expand into adjacent verticals. 
 
