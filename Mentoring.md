@@ -7,6 +7,7 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 * [[Dan Pickett]]
 * [[Greg Sterndale]]
 * [[Rob Kaufman]]
+* [[Daniel Choi]]
 
 ## Proteges
 * [[David Clark]]
