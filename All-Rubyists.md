@@ -26,6 +26,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Chris Fernandez]]
 * [[Chris Houhoulis|https://github.com/bostonrb/bostonrb/wiki/Chris-Houhoulis]], [[houhoulis|https://github.com/houhoulis]], [[@chrishouhoulis|http://twitter.com/chrishouhoulis]], "houhoulis" on #boston.rb
 * [[Chris Maxwell]]
+* [[Chris Rhoden]], [[chrisrhoden|http://github.com/chrisrhoden]] [[@chrisrhoden|http://twitter.com/chrisrhoden]] "chrisrhoden"
 * [[Craig Jolicoeur]]
 * [[Dan Croak]], [[croaky|http://github.com/croaky]] [[@croaky|http://twitter.com/croaky]]
 * [[Dan Pickett]]
