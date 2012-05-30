@@ -5,6 +5,32 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Senior Software Engineer @ ByteLight [5/30/2012]
+
+ByteLight is looking for an experienced and self-motivated software engineer to join our team as a founding member. We are a funded, early stage startup, working out of Dogpatch Labs (Cambridge, MA) creating a revolutionary indoor GPS platform. While the majority of our work is in software, we aren’t afraid of blowing some light bulbs up. Bring your safety glasses.
+
+Candidates must have the experience and skills necessary to design and build a product platform from the ground up including server architecture, REST APIs, back office applications, automated testing, deployment procedures, and supporting a stable platform while evolving it.
+
+What we're looking for :
+
+•  Strong in Ruby, Rails and front-end technologies 
+   (HTML, CSS, JS)
+•  A generalist that can work full stack: from database 
+   to front end
+•  Modern software engineering tools and disciplines 
+   such as version control, TDD & continuous integration 
+   and agile process
+•  Mature with lots of passion for creating great software
+•  A great work ethic and the ability to consistently 
+   deliver high quality work
+•  A need to be challenged, wear lots of hats, and create 
+   something great
+
+Our team is cranking away building an awesome new platform for indoor location.  We're based in the heart of the local start-up scene at DogPatch Labs in Kendall Square.  
+
+If you want to join us, drop us a line at info@bytelight.com.  
+
+
 # Software Engineer and Startup Enthusiast at Firecracker Inc. [5/3/2012]
 
 Firecracker Inc. is a Boston-based startup looking to expand our development team. We're in the online learning space and our premier product uses spaced learning algorithms to help medical students study for the medical boards. We're enjoying 400% year over year growth and currently have 10% of the med school market but we're at an inflection point and want to fill out our feature set and expand into adjacent verticals. 
