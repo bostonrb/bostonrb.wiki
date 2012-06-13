@@ -5,6 +5,21 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Litmus is growing! [6/13/2012]
+
+We're looking for a new full-time Rails developer to join our team, working on our customer facing application.
+
+Litmus is a web-based subscription service for email marketers. It allows them to test their email newsletter designs across a wide range of email clients (Gmail, Outlook, etc.) and devices (iPhone, BlackBerry, etc.). We also run a hugely popular Email Analytics tool that tracks the response to an email campaign. We are self-funded, profitable and growing quickly.
+
+You'll be responsible for:
+
+  * Planning, building and launching features and products
+  * Working alongside our other developers
+  * Working closely with our designers to craft beautiful and well thought out user experiences
+  * Taking a personal interest in the growth and success of Litmus and the team
+
+Interested? Learn more at http://litmus.com/careers or apply at http://jobs.litmus.com/apply/SZPCNo/Ruby-Developer.html
+
 # Senior Software Engineer @ ByteLight [5/30/2012]
 
 ByteLight is looking for an experienced and self-motivated software engineer to join our team as a founding member. We are a funded, early stage startup, working out of Dogpatch Labs (Cambridge, MA) creating a revolutionary indoor GPS platform. While the majority of our work is in software, we aren’t afraid of blowing some light bulbs up. Bring your safety glasses.
