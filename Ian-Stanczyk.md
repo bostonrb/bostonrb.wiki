@@ -4,7 +4,7 @@ ping me via ian.stanczyk@gmail.com
 
 my baby: [onthebar](http://www.getonthebar.com)
 
-[twitter](http://www.twitter.com/istanb4u)
-[github](https://github.com/istan)
-[linkedIn](http://www.linkedin.com/pub/ian-stanczyk/3/13a/572)
-[personal](http://www.istanczyk.com)
+* [twitter](http://www.twitter.com/istanb4u)
+* [github](https://github.com/istan)
+* [linkedIn](http://www.linkedin.com/pub/ian-stanczyk/3/13a/572)
+* [personal](http://www.istanczyk.com)
