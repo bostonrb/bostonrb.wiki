@@ -82,6 +82,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Patrick Robertson]], [[patricksrobertson|http://github.com/patricksrobertson]], [[patricksroberts|http://twitter.com/patricksroberts]]
 * [[Paul Morganthall]], fuzzymuzzle
 * [[Phil Darnowsky]], phildarnowsky
+* [[Philipp Hanes]], [[philipp|http://github.com/philipp]], [[@3p|http://twitter.com/3p]]
 * [[Robby Grossman]], freerobby
 * [[Robert Sanchez]]
 * [[Ron Newman]]
