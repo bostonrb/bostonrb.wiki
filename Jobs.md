@@ -5,6 +5,26 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# WegoWise is hiring! [7/09/2012]
+
+We're continuing to grow at WegoWise and looking for some great Rails devs to join our team.
+
+Why might you be interested? We:
+
+* are a well-funded, progressive company leading the energy analytics field
+* have a very developer-friendly environment
+* have a nice office with an excellent location in downtown Boston
+* believe that code can be beautiful
+* have a flexible work schedule
+* actively work to avoid code debt, follow best practices, and test everything
+* like staying active in the community and building open source tools
+* provide competitive salary and great benefits
+
+For more info see http://wegowise.com/careers/developer
+
+Send resumes and direct questions to: devobs@wegowise.com
+
+
 # Litmus is growing! [6/13/2012]
 
 We're looking for a new full-time Rails developer to join our team, working on our customer facing application.
