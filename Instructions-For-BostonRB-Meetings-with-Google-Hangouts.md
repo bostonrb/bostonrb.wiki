@@ -67,7 +67,7 @@ Unmute only to ask a question during the Q&A when we call on the groups 1 by
 
 
 ## <a id="RemoteSpeaker"></a>For Remote Speakers
-Follow the instructions for [setup][setup] and [joining the hangout][join]
+Follow the instructions for [setup](#Setup) and [joining the hangout](#Join)
 
 1. When you first join the hangout, mute your microphone.
 1. Unmute your microphone when you start your presentation.
