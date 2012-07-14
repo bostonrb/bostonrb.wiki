@@ -1,0 +1,162 @@
+# BostonRB Meetings on Google Hangouts
+[Boston Ruby](http://bostonrb.org) holds monthly meetings on the 2nd Tuesday
+of every month.  The meetings are also live-streamed using [Google Hangouts]
+(http://www.google.com/tools/dlpage/res/talkvideo/hangouts/) for those who
+are not able to get to the meeting in person.
+
+Google Hangouts also allows other groups to join the hangout, either as
+speakers or active participants, participating in the Q&A.  This has allowed
+Boston Ruby to invite Ruby Groups from Vermont, New Hampshire, and New York
+to participate.  We hope to continue reaching out to other groups in the New
+England area and further abroad.
+
+These instructions tell you how to join the Boston Ruby meetings via Google
+Hangout either a [viewer](#Watch), [remote user group](#RemoteGroup),
+[remote speaker](#RemoteSpeaker), or to [setup](#Run) the hangout.
+
+Only a maximum of 9 people can "join" the hangout as active participants, so
+we reserve those spots for speakers and user groups.  There is no limit to
+the number of people can watch the live stream of the event.
+
+
+## <a id="Watch"></a>Watching The Live Stream
+The meetings are streamed live on youtube.  Follow [@bostonRB]
+(https://twitter.com/bostonrb) the night of the hangout for the URL of the
+live stream.  The address will be sent out 10-15 minutes before the start of
+the meeting. Click on the link.
+
+That's it, just sit back and enjoy the show.
+
+You can send questions to the [Boston Ruby IRC channel]
+(irc://irc.freenode.net/boston.rb) and someone will try to ask them during
+the Q&A
+
+*If the live feed drops out during the presentation check the [@bostonRB]
+(https://twitter.com/bostonrb) for an updated URL or status information*
+
+
+## <a id="RemoteGroup"></a>Remote Groups
+If you are a remote user group that is interested in joining the hangout we
+welcome you.  Contact us at the Boston Ruby [mailing list]
+(https://groups.google.com/forum/?fromgroups#!forum/boston-rubygroup)
+
+*We will try and accomodate any remote user group, but there is a maximum
+of 9 computers that can actively participate in the hangout.*
+
+
+### <a id="Setup"></a>Setup Google Hangouts
+1. Setup a Google+ account
+Go to [http://plus.google.com](http://plus.google.com) to set up an account
+2. Install [required plugins]
+(http://www.google.com/tools/dlpage/res/talkvideo/hangouts/)
+
+
+### <a id="Join"></a>Join Hangout
+The Google Hangout for the presentation will be hosted by Boston Ruby.
+10-15 minutes  before the presentation is scheduled to begin, you will
+receive an email from Boston Ruby with the URL for the hangout.
+
+1. Click on the link in the email to join the Hangout.
+2. There are icons in the upper right corner that show the status of the
+camera and microphone
+
+**Please mute your microphone when you initially join the hangout!!!**
+
+Unmute only to ask a question during the Q&A when we call on the groups 1 by
+1 during Q&A.
+
+
+## <a id="RemoteSpeaker"></a>For Remote Speakers
+Follow the instructions for [setup][setup] and [joining the hangout][join]
+
+1. When you first join the hangout, mute your microphone.
+1. Unmute your microphone when you start your presentation.
+
+See the instructions below for how to show what is on your screen.
+
+### Showing What is On Your Screen
+**Please Make sure your font sizes are large enough to be viewed by people
+at the event and on the live stream.  We recommend a minimum size of *TBD*
+for text.**
+
+When you are giving a presentation, you may need to switch between the
+camera capture and showing what is on your screen, e.g. to show code,
+present slides, or show the output of a program.
+
+Once you have joined the hangout, at the top of the Hangout browser window,
+there will be a menu bar with a “Screenshare” option.
+
+Pressing “Screenshare” will pop up a menu prompting what window you want to
+capture, e.g. your slide deck, IDE/editor, etc.  When you select a window it
+will be displayed in the foreground and its output will be transmitted to
+the hangout.
+
+To switch back to the camera feed, go back to the hangout browser and
+deselect “Screenshare”.  Note that you can toggle between “Screenshare” and
+camera mode at any time.
+
+**We strongly recommend that you do a Google Hangout practice run to
+familiarize yourself with the tool and to check for font size and
+readability.  Contact the event organizer for details and we will be happy
+to work with you**
+
+
+## <a id="Run"></a>Running the Hangout
+These instructions are for the people setting up and running the hangout.
+For a Boston Ruby meeting there are 3 roles that need to be staffed:
+[Director](#Director), [Status Updates](#StatusUpdates), and
+[IRC Monitor](#IrcMonitor)
+
+### <a id="Director"></a>Director Role
+1. Create an email distribution list of **Everyone** who will be in the
+hangout, including the local speakers and the [Status Updates]
+(#StatusUpdates) role.
+**This is critical if the Hangout drops out for some reason and you have to
+get another hangout set up quickly.**
+2. Log in to [Google+](https://plus.google.com)
+2. On the upper right side of the screen, click on the "Start a Hangout""
+button
+3. Give the Hangout a name
+4. If the Hangout will be live-streamed, select "Enable Hangouts on Air"
+5. Copy the URL from the hangout window that pops up and email that to the
+distribution list for the meeting.
+6. As groups join the meeting make sure their microphones are initially
+muted.  Mute them by hovering over their picture until a microphone icon
+appears and click it so it is muted.  You will be prompted to confirm that
+you want to mute them.
+7. During the hangout, select the feed that will be displayed in the live
+stream based on what is happening in the hangout.  That could be the
+speakers slides, the camera on the speaker, the camera on the audience or
+remote group.
+8. If the Hangout drops out ask the speaker to stop the presentation, start
+a new hangout as quickly as possible and send out the new URL to the
+distribution list and then ask the speaker to continue the presentation.
+
+***Google Hangouts will time out if there is no activity.  To prevent the
+session from dropping out keep the mouse moving periodically.  This is not
+typically a problem with a local speaker but you will change the selected
+feed from time to time, but can be a problem with a remote speaker.***
+
+### <a id="StatusUpdates"></a>Status Update Role
+1. Tweet the URL of the live feed from the [@bostonRB]
+(https://twitter.com/bostonrb)
+2. Periodically tweet status updates from the meeting about who is speaking,
+break times, etc.
+3. If the feed drops out, tweet the URL of the new live feed.
+
+
+### <a id="IrcMonitor"></a>IRC Monitor Role
+1. Monitor the [Boston Ruby IRC channel](irc://irc.freenode.net/boston.rb)
+for questions from remote viewers/groups and ask them during the Q&A.
+
+
+##Helpful Links
+Hangouts Help - [http://support.google.com/plus/bin/topic.py?topic=1257349]
+(http://support.google.com/plus/bin/topic.py?topic=1257349)
+
+Screenshare Help -
+[http://support.google.com/plus/bin/answer.py?hl=en&answer=1660627]
+(http://support.google.com/plus/bin/answer.py?hl=en&answer=1660627)
+
+Learn more about hangouts - [http://www.google.com/+/learnmore/hangouts/]
+(http://www.google.com/+/learnmore/hangouts/)
