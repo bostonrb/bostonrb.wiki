@@ -26,7 +26,7 @@ Requirements:
 
 * Experience developing with Amazon MWS, Amazon Web Services, or eCommerce Marketplace APIs a plus.
 
-Please email us your GitHub account with personal projects or public contributions with resume and cover letter to info@teikametrics.com for immediate consideration.
+Please email us your GitHub account with personal projects or public contributions with resume and cover letter to jobs@teikametrics.com for immediate consideration.
 
 
 # WegoWise is hiring! [7/09/2012]
