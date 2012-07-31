@@ -5,6 +5,30 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Ruby on Rails Developer at Teikametrics
+We are a well-funded early stage company seeking a talented and passionate Ruby Developer to enhance and improve our e-commerce analytics platform. Our team is based in Boston, MA.
+
+You will help build new features using the latest web technologies and will play an active role in designing and implementing an exciting product. Working in our development team, you will play a role in the planning, execution and success of client engagements as well as internal development projects.
+
+Our software is written in Ruby using the Ruby on Rails framework. You will be expected to learn new technologies quickly and thrive in a fast paced environment, working both in a team environment as well as individually. Strong technical and coding skills are essential for this job.
+
+Requirements:
+
+* Extensive experience with web development.
+
+* Ruby/Rails: 3 – 5 years experience developing applications using Ruby on Rails.
+
+* Database: Experience with MySQL and/or Postgres or equivalent, as well as Mongo, Couch or other non-relational databases.
+
+* Javascript: jQuery & CoffeeScript, as well as other popular frameworks and tools.
+
+* Fluency with a variety of cloud-based services such as Amazon Web Services and RackSpace.
+
+* Experience developing with Amazon MWS, Amazon Web Services, or eCommerce Marketplace APIs a plus.
+
+Please email us your GitHub account with personal projects or public contributions with resume and cover letter to info@teikametrics.com for immediate consideration.
+
+
 # WegoWise is hiring! [7/09/2012]
 
 We're continuing to grow at WegoWise and looking for some great Rails devs to join our team.
