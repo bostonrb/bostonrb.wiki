@@ -10,7 +10,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Cykod]]
 * [[Digital Brook Technologies|http://digitalbrook.com]]
 * [[DockYard]]
-* [[LaunchWare|http://www.launchware.com]]
+* [[LaunchWare]]
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[Panoptic Development|http://panopticdev.com]]
 * [[Terrible Labs]]
