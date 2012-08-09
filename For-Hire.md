@@ -25,5 +25,3 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Ian Stanczyk]]
 
 ## Individuals
-
-* [[Chris Houhoulis]]
