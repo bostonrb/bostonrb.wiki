@@ -40,6 +40,7 @@ Format is: Company, interesting details, office location
 * [[ReferralBonus]], match your social network connections to awesome jobs and get paid
 * [[Savingstar]] Inc., e-coupon grocery savings program tied to users' store loyalty cards, Waltham
 * [[Sermo]], social software for physicians, Kendall Square
+* [[Shareaholic]], reading, sharing and discovery used by over 100K websites, Central Square
 * [[Troopswap]], online marketplace for the military
 * [[WegoWise]]
 * [[Where.com]], location-based mobile, North End
