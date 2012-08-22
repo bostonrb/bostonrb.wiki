@@ -5,12 +5,22 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-# Ruby on Rails Developer at Teikametrics
-We are a well-funded early stage company seeking a talented and passionate Ruby Developer to enhance and improve our e-commerce analytics platform. Our team is based in Boston, MA.
+# Small Team Ruby on Rails Talent at Teikametrics
+
+**_Do you want to work in a small team building a product used by some of the largest e-commerce retailers?_**
+
+**_Are you interested in changing the world of e-commerce and helping retailers become more competitive as they are challenged by dynamic shifts in supply and demand?_**
+
+**_We help manage millions of dollars of revenue per day and dynamically optimize over 5 million prices daily for large e-commerce stores including publicly traded retailers._**
+
+In this position, you’ll be one of the first hires outside of the founding team and will work directly with the CEO and CTO. If you’re interested in joining a successful team and playing a role where your skills will directly impact our growth – this may be the challenge for you.
+
+We are highly profitable and well funded. You will be paid a competitive salary with an opportunity to align interests with the performance of the company.
 
 You will help build new features using the latest web technologies and will play an active role in designing and implementing an exciting product. Working in our development team, you will play a role in the planning, execution and success of client engagements as well as internal development projects.
 
 Our software is written in Ruby using the Ruby on Rails framework. You will be expected to learn new technologies quickly and thrive in a fast paced environment, working both in a team environment as well as individually. Strong technical and coding skills are essential for this job.
+
 
 Requirements:
 
@@ -25,6 +35,16 @@ Requirements:
 * Fluency with a variety of cloud-based services such as Amazon Web Services and RackSpace.
 
 * Experience developing with Amazon MWS, Amazon Web Services, or eCommerce Marketplace APIs a plus.
+
+Benefits:
+
+* Small team environment – you will make a difference!
+
+* Great salary with stock options.
+
+* Health care benefits.
+
+* 28 days paid vacation (On top of public holidays).
 
 Please email us your GitHub account with personal projects or public contributions with resume and cover letter to jobs@teikametrics.com for immediate consideration.
 
