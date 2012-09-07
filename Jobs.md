@@ -5,6 +5,46 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Senior Front End Developer Needed for Rails Project [9/7/2012]
+
+## **about achvr**
+
+achvr gives you a tool to discover, track, and share everything you want to do, and talk about all the amazing things you’ve done. achvr is an innovative and competitive social media application that leverages existing social networks to connect people based on their interests and goals. The more things you do, the more points you rack up, and the more robust your profile becomes. 
+
+As you share these goals, achvr becomes more intelligent about who you are as an individual. Our system then builds recommendations and creates connections between you, your friends, and content partners (advertisers). We connect you with activities and brands that are specifically relevant to your interests, helping you do all the awesome things you want to do!
+
+## **job description**
+
+achvr is seeking a senior web developer to lead front end development of our web and mobile applications. The ideal candidate has at least 5 years of experience, is capable of developing in the technologies listed below, and should have a strong background in UI development and architecture. As the senior web developer, you’ll report directly to the chief technology officer and will be responsible for establishing achvr's creative vision for user experience on all platforms.
+
+This is an opportunity to get in on the ground floor of an amazing project with huge upside potential. We’re building our product using the latest technologies and we want our Senior Web Developer to be as excited about it as we are. We’re more likely to give you a highfive than a handshake, and we celebrate our little wins . . . a lot. We’re located in downtown Boston at Workbar across from South Station. There’s beer on tap, highfives in the queue, and it’s easy to get to. What else could possibly want?
+
+## **responsibilities**
+* Driving the front-end design and development of achvr’s web and mobile applications
+* Integrating front-end with the business logic, and driving requirements needed from the back-end
+* Evaluating and implementing solutions for front-end development
+* Automating browser compatibility testing
+* Identifying and fixing client-side performance bottlenecks
+* Integrating with social network APIs
+
+## **requirements**
+* JavaScript / CoffeeScript
+* jQuery
+* Twitter Bootstrap
+* CSS / SASS
+* ERB / Haml
+
+## **bonuses**
+* iOS / Android development experience
+* Data visualization experience
+* A/B testing experience
+* Backbone.js / Ember.js
+* Formtastic
+* ActiveAdmin
+* Adobe Creative Suite
+
+To apply, send resume and GitHub username to jobs@achvrs.com.
+
 # Rails Developers needed at H Engage [9/4/2012]
 
 ### THE PROBLEM
