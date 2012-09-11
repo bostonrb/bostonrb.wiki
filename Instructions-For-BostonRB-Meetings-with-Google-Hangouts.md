@@ -135,22 +135,23 @@ the camera that is being used for the hangout.
 muted.  Mute them by hovering over their picture until a microphone icon
 appears and click it so it is muted.  You will be prompted to confirm that
 you want to mute them.
+6. ***Google Hangouts will time out if there is no activity.  To prevent the
+session from dropping out keep the mouse moving periodically.  This is not
+typically a problem with a local speaker since you will change the selected
+feed from time to time, but can be a problem with a remote speaker.***
 7. During the hangout, select the feed that will be displayed in the live
-stream based on what is happening in the hangout.  That could be the
-speakers slides, the camera on the speaker, the camera on the audience or
-remote group.  
-**If the meeting is held at Brightcove, this must be done from
-the computer that started the hangout, i.e. the one that is VPN'd in.**
+stream based on what is happening in the hangout. Select the main feed by 
+clicking on the desired feed along the bottom of the window.  For example, 
+you may want to switch between the feed with the speaker's slides and the 
+feed with the camera on the speaker podium, or switch to a remote group feed
+to field a question.
+**Selecting the main feed must be done from the computer that started the hangout.
+If you are at Brightcove that means the one that is VPN'd into Brightcove.**   
 8. If the Hangout drops out ask the speaker to stop the presentation.  To re-establish
 the hangout, first try to click on the link that you emailed out to the remote groups 
 when you initially started the session  If that does not work, start
 a new hangout as quickly as possible and send out the new URL to the
 distribution list and then ask the speaker to continue the presentation.
-
-***Google Hangouts will time out if there is no activity.  To prevent the
-session from dropping out keep the mouse moving periodically.  This is not
-typically a problem with a local speaker but you will change the selected
-feed from time to time, but can be a problem with a remote speaker.***
 
 ### <a id="StatusUpdates"></a>Status Update Role
 1. Tweet the URL of the live feed from the [@bostonRB]
