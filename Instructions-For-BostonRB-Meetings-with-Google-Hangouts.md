@@ -107,12 +107,18 @@ For a Boston Ruby meeting there are 3 roles that need to be staffed:
 [Director](#Director), [Status Updates](#StatusUpdates), and
 [IRC Monitor](#IrcMonitor)
 
+
 ### <a id="Director"></a>Director Role
+**If the meeting is being help at Brightcove, do the following steps from 
+the computer that is VPN'd into the Brightcove computer that controls the 
+microphones.** Tim (or someone else from Brightcove) will provide
+a computer and get you VPN'd in.  
+
 1. Create an email distribution list of **Everyone** who will be in the
 hangout, including the local speakers and the [Status Updates]
 (#StatusUpdates) role.
 **This is critical if the Hangout drops out for some reason and you have to
-get another hangout set up quickly.**
+get another hangout set up quickly.** 
 2. Log in to [Google+](https://plus.google.com)
 2. On the upper right side of the screen, click on the "Start a Hangout""
 button
@@ -120,6 +126,11 @@ button
 4. If the Hangout will be live-streamed, select "Enable Hangouts on Air"
 5. Copy the URL from the hangout window that pops up and email that to the
 distribution list for the meeting.
+6. If there is another computer and webcam available, have the 2nd computer join
+the hangout and use point the webcam at the speaker's podium.  Remember to mute the
+microphone.  To switch the computer to use the webcam instead of the built-in camera
+select the "Gear" icon on the top right to go to the Settings.  There you can change
+the camera that is being used for the hangout. 
 6. As groups join the meeting make sure their microphones are initially
 muted.  Mute them by hovering over their picture until a microphone icon
 appears and click it so it is muted.  You will be prompted to confirm that
@@ -127,8 +138,12 @@ you want to mute them.
 7. During the hangout, select the feed that will be displayed in the live
 stream based on what is happening in the hangout.  That could be the
 speakers slides, the camera on the speaker, the camera on the audience or
-remote group.
-8. If the Hangout drops out ask the speaker to stop the presentation, start
+remote group.  
+**If the meeting is held at Brightcove, this must be done from
+the computer that started the hangout, i.e. the one that is VPN'd in.**
+8. If the Hangout drops out ask the speaker to stop the presentation.  To re-establish
+the hangout, first try to click on the link that you emailed out to the remote groups 
+when you initially started the session  If that does not work, start
 a new hangout as quickly as possible and send out the new URL to the
 distribution list and then ask the speaker to continue the presentation.
 
