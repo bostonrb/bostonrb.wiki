@@ -25,6 +25,7 @@ Format is: Company, interesting details, office location
 * [[Backupify]], online storage
 * [[Black Duck Software]] - Ohloh.net (http://www.ohloh.net)
 * [[Blueleaf]]
+* [[Brightcove]]
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
 * [[Constant Contact]], email marketing, Local Deals (Rails, jruby) 
