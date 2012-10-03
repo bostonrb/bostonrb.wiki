@@ -5,6 +5,12 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Rails Developer for web marketplace startup [10/3/12]
+
+We’re building an AirBnb/Expedia-style marketplace for catering. We're a fully funded, high growth, start-up. Located just off the Boston Common. Small enough to have no bureaucracy, but far enough along to offer a full salary and equity.
+
+We're looking for a seasoned professional with Rails experience, who loves lean development and shipping code. Rails 3, jQuery, and Bootstrap. Interested? Email us at hackers@ezcater.com.
+
 # Senior Front End Developer Needed for Rails Project [9/7/2012]
 
 ## **about achvr**
