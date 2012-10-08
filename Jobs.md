@@ -51,48 +51,6 @@ This is an opportunity to get in on the ground floor of an amazing project with 
 
 To apply, send resume and GitHub username to jobs@achvrs.com.
 
-# Rails Developers needed at H Engage [9/4/2012]
-
-### THE PROBLEM
-
-HR communications is stuck in the past. They often do have important things to say--information that employees need to make good decisions about things that matter. 
-
-But HR's idea of a really forward-thinking communications strategy is to put up an intranet site that looks like something off of Geocities circa 1996. Seriously, you should see some of the "portals" we've seen. Actually, you shouldn't: nobody needs a migraine that badly.
-
-HR wastes money and time, employees miss out on things that they'd wish they'd known about.
-
-
-
-### WHAT WE'RE DOING ABOUT IT
-
-We're making it possible for HR departments to make people care about what they ought to. With our tools, clients can set up a scavenger-hunt type game that employees can play by SMS, over e-mail, or from our website. Or we can reach them in a timely way via SMS or their personal email accounts. In any case, we're helping to bridge the gap by meeting employees on their own terms, not on HR's.
-
-
-
-### WHY YOU MIGHT LIKE TO WORK FOR US
-
-Your new co-workers are smart, fun and nice (except for that Phil character). We work hard but there's always time for a belly laugh.
-
-We're at an early enough stage that there's no bureaucracy and almost no hierarchy, but at a late enough stage that we can afford to pay you in actual American dollars.
-
-We have a pleasant, sunny office on Newbury Street (yes that Newbury Street), convenient to the T and plenty of good restaurants and bars.
-
-What tools do you need to get the job done? Just let us know.
-
-
-
-### WHO WE'RE LOOKING FOR
-
-No rockstars, ninjas, cowboys, Jedi, lumberjacks, whalers, or zeppelin commanders need apply.
-
-But if:
-  * you are a seasoned professional with considerable Rails experience
-  * you practice BDD but have reservations about Cucumber
-  * you have a sense of when to take out technical debt and when to pay it off
-  * you'd rather base decisions on measurement than on a gut feeling
-
-then we want to hear from you! Please send a resume and code samples/links to Github to phil@hengage.com.
-
 
 # Small Team Ruby on Rails Talent at Teikametrics
 
