@@ -7,7 +7,7 @@ We advise that you list information about the job, not past experience of a good
 
 # Fix the food system with Rails, Bootstrap, jQuery, and Backbone.js
 
-## About Us
+## About the Opportunity
 Be a founding member of the technical team of a funded, Boston-area startup that is using web-scale technology to fix our food system by digitizing the last mile between suppliers and restaurants. Influence the full stack & architectural approaches. Work with the market to rapidly develop prototypes then make them production-ready and scalable. Current stack is Rails 3, Bootstrap, jQuery, Backbone.js, Postgres, and Heroku, but better alternatives will be considered. Our offices are in Copley Square, our site is www.qlogix.com, and we're building a developer-friendly culture that rewards innovation.
 
 ## About You
