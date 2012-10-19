@@ -5,6 +5,16 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Fix the food system with Rails, Bootstrap, jQuery, and Backbone.js
+
+## About Us
+Be a founding member of the technical team of a funded, Boston-area startup that is using web-scale technology to fix our food system by digitizing the last mile between suppliers and restaurants. Influence the full stack & architectural approaches. Work with the market to rapidly develop prototypes then make them production-ready and scalable. Current stack is Rails 3, Bootstrap, jQuery, Backbone.js, Postgres, and Heroku, but better alternatives will be considered. Our offices are in Copley Square, our site is www.qlogix.com, and we're building a developer-friendly culture that rewards innovation.
+
+## About You
+You have the creativity, skills, and temperament to be one of a few technical leads working closely together to invent a better food system. You listen to customers and give them things they didn't know were possible. You work up and down the stack from UX design & implementation to back-end scalability and security. You make the right architectural choices and minimize technical debt without getting distracted by things not on the critical path.  You figure things out quickly and develop creative solutions to hard problems.
+
+If this sounds like you, contact us at jobs@qlogix.com.
+
 # Rails Developer for web marketplace startup [10/3/12]
 
 We’re building an AirBnb/Expedia-style marketplace for catering. We're a fully funded, high growth, start-up. Located just off the Boston Common. Small enough to have no bureaucracy, but far enough along to offer a full salary and equity.
