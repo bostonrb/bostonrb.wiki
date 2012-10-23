@@ -5,6 +5,27 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Sharpen your Rails and Operations skills (DevOp) while reducing consumer energy usage [10/23/2012]
+
+## What we're looking for
+We're building the consumer side of the universal energy internet on Rails, and we're looking for multiskilled engineers that are equally comfortable getting their metaphorical fingers deep in the code, their virtual fingers floating in the cloud, and their physical fingers dirty in a laptop upgrade. You'll collaborate with all members of our development and product staff in building consumer facing web infrastructure, publishers and consumers of web APIs, and evolving a fast changing development environment. Working atop datasets never before accessed and assembled in the same place, you'll build experiences and interactions that make a difference here at home and the world over. We're looking for folks who are versatile and comfortable on all sides of a sophisticated web application, who aren't fazed by the difficult and who envision and execute on concepts never before possible.  You'll be working alongside talented and experienced Rails and large-scale web operations colleagues.
+
+## Problems You'll Tackle
+* Data Collection: Integrate data feeds from thousands of sources into simple, clear models that support visualization of energy usage on a national scale.
+* Scaling and Deployment: Build and refine a fast changing balance of SAAS, IAAS, and local resources in support of a portfolio of high capacity consumer and business applications and services.
+* Development: Like to code? Over half of our staff contributes to our code base, and you'll have a range of interesting opportunities to show your chops.
+* Energy Efficiency: Build a product that can have an impact on climate change & the future of energy.
+* User Growth: Create a clear and impactful signup experience that drives us toward many millions of users.
+
+## Technology you like
+* You can (and have) configured an AWS server in your sleep.
+* You've got a practical working understanding of deploying a Rails stack - bonus if you're a Heroku wiz.
+* Bash for breakfast, Linux for lunch, Databases for dinner.
+* Macs are one of your favorite workstation choices.
+* You ride the rails, Ruby style.
+
+[For more information, or to apply](https://www.myenergy.com/careers/devops_engineer), or drop us a note at jobs@myenergy.com.
+
 # Fix the food system with Rails, Bootstrap, jQuery, and Backbone.js [10/19/2012]
 
 ## About the Opportunity
