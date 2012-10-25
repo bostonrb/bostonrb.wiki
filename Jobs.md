@@ -5,7 +5,7 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-Rails / Big Data Role(s)  [10/25/12]
+# Rails / Big Data Role(s)  [10/25/12]
 
 As my LinkedIn Profile says, I work with clients that I'd like to work for. 
 
