@@ -5,6 +5,37 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+Rails / Big Data Role(s)  [10/25/12]
+
+As my LinkedIn Profile says, I work with clients that I'd like to work for. 
+
+If the company does not have a clear value proposition that leads me to say, "They can sell that product/service and be successful", I will work with them.
+
+If I think the company idea is silly and has no chance of working. I will not work with them.
+
+It is that simple. I tend to be successful placing engineers in on teams they like with smart people where they stay for quite a while.
+
+This client is VERY successful. I have placed 18 engineers there since 2009 and only 1 was not a fit and left. They others really like it.
+
+That have multiple Ruby on Rails needs:
+From JRish - Can be right out of college
+To
+Architect level - to mid $100's. Bonus. Equity.
+
+They have a very complex RoR interface with access to Big Data / Analytics so this is a very good spot to spend a few years in your career as these skills will be in demand for many years to come.
+
+If you'd like to hear more about the company and role let me know. I'd like to explain the client and the work they are doing.
+
+If you are happy at present but know a Rubyist that may be looking, I will happily pay you $1000 if you lead me in the right direction.
+
+Thx!
+
+Brent Byers
+bbyers@resourcetp.com
+http://www.linkedin.com/in/brentbyers
+
+
+
 # Sharpen your Rails and Operations skills (DevOp) while reducing consumer energy usage [10/23/2012]
 
 ## What we're looking for
