@@ -5,7 +5,7 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-# Ruby / Cloud QA Engineer at Sonian - Entry Level welcome [10/30/12]
+# Ruby / Cloud QA Engineer at Sonian - Experienced or Entry Level Welcome [10/30/12]
 
 We’re looking for two software developers to test our complex and highly distributed cloud-based web application. Sonian provides a data archiving service with a rich UI experience for search and analytics. We support thousands of customers and petabytes of data, running on hundreds of instances in multiple public clouds such as Amazon EC2, Rackspace Openstack, IBM Smartcloud.
 
