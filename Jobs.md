@@ -5,6 +5,12 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Ruby / Cloud QA Engineer at Sonian - Entry Level welcome [10/30/12]
+
+We’re looking for two software developers to test our complex and highly distributed cloud-based web application. Sonian provides a data archiving service with a rich UI experience for search and analytics. We support thousands of customers and petabytes of data, running on hundreds of instances in multiple public clouds such as Amazon EC2, Rackspace Openstack, IBM Smartcloud.
+
+Working closely with front and backend developers, in an Agile-friendly, test-driven development environment, you'll join a team developing tests in our automation framework to cover all major areas including functional, performance, load/stress, and regression. Experienced Ruby or QA engineer? You'll find the work interesting and challenging. Just getting started with Ruby and web development? Don't hesitate to apply - you'll get experience at all layers of our application - deepen your Ruby/Rails/CSS/HTML/javascript/Cucumber skills, beef up your Linux skills, and benefit from working with one of the fastest growing and talented engineering teams in the area. We pay well, have unlimited vacation, provide you with a MacBook Pro, and have a hardware refresh policy that will replace it. Please send a ping and/or your resume to jobs@sonian.net. Use subject line “Cloud Quality Engineer”. 
+
 # Rails / Big Data Role(s)  [10/25/12]
 
 As my LinkedIn Profile says, I work with clients that I'd like to work for. 
