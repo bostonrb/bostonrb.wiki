@@ -5,6 +5,28 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Full-time and Part-time Software Engineers at Panoptic Development [12/06/12]
+
+Panoptic Development is a high-end consulting firm specializing in web/mobile apps and dynamic languages.  We're looking for both a full-time and a part-time (20 hours a week) software engineer.
+
+Both of these jobs primarily involve Ruby development, but also include development in other modern, dynamic programming languages (Python, JavaScript).
+
+We're passionate about writing great software, we keep up-to-date on the latest development methodologies, and we don't micro-manage.  We always write tests for our code and automate as much of the deployment process as possible.
+
+Major perks include:
+* highly competitive pay
+* lots of autonomy in work schedule and location
+* opportunity to work directly with users on big software projects
+* chance to work top-level talent and state-of-the-art technology
+
+We're based in Providence, RI, about an hour from Boston.  Working fully remotely is totally fine for highly qualified candidates.
+
+If you're a talented generalist, like to work directly with customers and users, want to become a better engineer, and want make good money while you're at it, please look at the detailed job descriptions on our website!
+
+Full-time position: http://panopticdev.com/careers/#senior-engineer
+
+Part-time position: http://panopticdev.com/careers/#contract-dev
+
 # Ruby / Cloud QA Engineer at Sonian - Experienced or Entry Level Welcome [10/30/12]
 
 We’re looking for two software developers to test our complex and highly distributed cloud-based web application. Sonian provides a data archiving service with a rich UI experience for search and analytics. We support thousands of customers and petabytes of data, running on hundreds of instances in multiple public clouds such as Amazon EC2, Rackspace Openstack, IBM Smartcloud.
