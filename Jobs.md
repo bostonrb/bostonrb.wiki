@@ -5,6 +5,12 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Rails Developer for web marketplace startup [12/13/12]
+
+Come join the only national player in a $15B market. We're growing 15% month-over-month (and not just since last month, either). In September we raised 2X the funds we were looking for. And, we're on a short path to profitability. We're backed by one of ZipCar's earliest investors, an early Yahoo Shopping exec, Launchpad Ventures, and others.
+
+The engineering team is a small team within a 30-person company. The office is on Bromfield Street, directly off Boston Common, halfway between Silvertone (best mac ‘n’ cheese in the city of Boston) and Sam LaGrassa's (best corned beef and pastrami anywhere). Sounds appealing? Please shoot Briscoe your resume, at jobs@ezcater.com, plus a note about why you’re interested. Thanks!
+
 # Full-time and Part-time Software Engineers at Panoptic Development [12/06/12]
 
 Panoptic Development is a high-end consulting firm specializing in web/mobile apps and dynamic languages.  We're looking for both a full-time and a part-time (20 hours a week) software engineer.
@@ -94,12 +100,6 @@ Be a founding member of the technical team of a funded, Boston-area startup that
 You have the creativity, skills, and temperament to be one of a few technical leads working closely together to invent a better food system. You listen to customers and give them things they didn't know were possible. You work up and down the stack from UX design & implementation to back-end scalability and security. You make the right architectural choices and minimize technical debt without getting distracted by things not on the critical path.  You figure things out quickly and develop creative solutions to hard problems.
 
 If this sounds like you, contact us at jobs@qlogix.com.
-
-# Rails Developer for web marketplace startup [10/3/12]
-
-We’re building an AirBnb/Expedia-style marketplace for catering. We're a fully funded, high growth, start-up. Located just off the Boston Common. Small enough to have no bureaucracy, but far enough along to offer a full salary and equity.
-
-We're looking for a seasoned professional with Rails experience, who loves lean development and shipping code. Rails 3, jQuery, and Bootstrap. Interested? Email us at hackers@ezcater.com.
 
 # Senior Front End Developer Needed for Rails Project [9/7/2012]
 
