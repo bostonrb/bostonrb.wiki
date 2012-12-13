@@ -7,9 +7,13 @@ We advise that you list information about the job, not past experience of a good
 
 # Rails Developer - Rails/jQuery/Bootstrap/Sass [12/13/12]
 
-Come join the only national player in a $15B market. We're growing 15% month-over-month (and not just since last month, either). In September we raised 2X the funds we were looking for. And, we're on a short path to profitability. We're backed by one of ZipCar's earliest investors, an early Yahoo Shopping exec, Launchpad Ventures, and others.
+Come join the only national player in a $15B market. We're growing 15% month-over-month (and not just since last month, either). In September we raised 2X the funds we were looking for. And, we're on a short path to profitability. We're backed by one of ZipCar's earliest investors, an early Yahoo Shopping exec, Launchpad Ventures, and others. Our Executive Chair was the CEO of CheapFlights.com, which has generated over $3B in ticket sales for its travel partners.
 
-The engineering team is a small team within a 30-person company. The office is on Bromfield Street, directly off Boston Common, halfway between Silvertone (best mac ‘n’ cheese in the city of Boston) and Sam LaGrassa's (best corned beef and pastrami anywhere). Sounds appealing? Please shoot Briscoe your resume, at jobs@ezcater.com, plus a note about why you’re interested. Thanks!
+The engineering team is a small team within a 30-person company. You'll work directly with our technical co-founder, Briscoe Rodgers - a CMU grad whose credits include 5 computer game titles (published by Ubi Soft, Looking Glass, Virgin Interactive, and the like) and 3 web/Internet start-ups. You'll build the "Expedia for business catering": a nationwide marketplace for ordering food for groups, from tens of thousands of restaurants nationwide. Our technology stack is Rails 3.2, jQuery, Bootstrap, Sass, GitHub, etc. We release early and often. Your code will be used by real people performing real work.
+
+Please be damned good at what you do. In return, you’ll get interesting technical problems, medical insurance, a good salary, early-stage equity, unlimited vacation, no set hours, and lots of cupcakes. The office is on Bromfield Street, directly off Boston Common, halfway between Silvertone (best mac ‘n’ cheese in the city of Boston) and Sam LaGrassa's (best corned beef and pastrami anywhere).
+
+Sounds appealing? Please shoot Briscoe your resume, at jobs@ezcater.com, plus a note about why you’re interested. Thanks!
 
 # Full-time and Part-time Software Engineers at Panoptic Development [12/06/12]
 
