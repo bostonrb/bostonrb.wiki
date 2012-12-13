@@ -5,7 +5,7 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
-# Rails Developer [12/13/12]
+# Rails Developer - jQuery, Bootstrap, Sass [12/13/12]
 
 Come join the only national player in a $15B market. We're growing 15% month-over-month (and not just since last month, either). In September we raised 2X the funds we were looking for. And, we're on a short path to profitability. We're backed by one of ZipCar's earliest investors, an early Yahoo Shopping exec, Launchpad Ventures, and others.
 
