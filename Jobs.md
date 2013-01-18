@@ -5,6 +5,34 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Senior Rails Developer at Fashion Project [1/18/13]
+
+We are looking for a smart, passionate, and pragmatic full-stack web developer. You'll have the opportunity to join the ground floor of a small company with a huge vision. Your contributions will be significant, meaningful, and rewarding.
+
+**Technical Challenges:**
+
+* Building a highly scalable and reliable website capable of withstanding large surges of traffic
+* Developing a back office system to track donations received, process individual items through various stages, and fulfill orders quickly
+* Building an advanced recommendation engine capable of working with one-off items that provides customers with a personalized experience
+* Designing an interactive, consumer-oriented website that makes browsing large amounts of products fast and fun
+* Using advanced metrics, A/B testing, and continuous deployment to quickly test and validate new ideas
+
+**Skills & Requirements:**
+
+Smart, passionate, and pragmatic full-stack web developer. Has mastered more than one technology stack and is comfortable with the idea of mastering several more. Excited by difficult problems and takes pride in solving them in elegant ways. Possesses strong software engineering fundamentals, familiar with design patterns, and gets uncomfortable at the sight of unrefactored code. Knows the web inside and out and capable of debugging problems down to the request.
+
+Intrinsically motivated, capable of taking the lead on projects, and able to work with minimal direction. Leaves ego at home, always open to criticism and comfortable with providing it to others. Has exceptional communication skills and is pleasant to work with.
+
+Our stack is Ruby on Rails, PostgreSQL, Redis, Backbone.js, Solr, and Heroku.
+
+**What Makes Us Different?**
+
+We like to think we're different (doesn't everyone?) from the sea of startups out there with great ideas. We have a passion for giving back, and our business is focused on enabling others to give back to the causes they care about. We're growing fast and the potential market is huge. If you're excited about joining an early-stage company that is both about making money and contributing directly to great causes, we'd love to meet you!
+
+Fashion Project is based in Boston, Massachusetts, in the heart of downtown. We offer competitive salaries and equity, a super-smart, enthusiastic team (that you'll be a part of!), and a work environment that feeds off of the creative energy of individuals.
+
+To apply, send your resume, including links to projects you've worked on, to jobs@fashionproject.com.
+
 # Rails Developer - Rails/jQuery/Bootstrap/Sass [12/13/12]
 
 Come join the only national player in a $15B market. We're growing 15% month-over-month (and not just since last month, either). In September we raised 2X the funds we were looking for. And, we're on a short path to profitability. We're backed by one of ZipCar's earliest investors, an early Yahoo Shopping exec, Launchpad Ventures, and others. Our Executive Chair was the CEO of CheapFlights.com, which has generated over $3B in ticket sales for its travel partners.
