@@ -1,1 +1,0 @@
-email: smtucker@prettycoolsolutions.com, twitter: susanmcmtucker
