@@ -5,6 +5,45 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# Full-time Rails engineer at H Engage [2/15/13]
+
+**The problem:**
+
+Companies spend over $1 trillion a year on HR programs, yet most people hate them.  We work with companies like Yahoo! and Michelin to help people take advantage of all their benefits and lead better lives. 
+
+**What we're doing about it:**
+
+We're helping people love HR by turning programs into a social, game like, and mobile enabled experience. We experiment with data-driven approaches to using technologies to drive real-world behaviors.  
+
+**Why you might like to work with us:**
+
+Your new co-workers are smart, fun and nice.
+
+There are still well under 10 people in the company, and we all work for (and with) each other.
+
+We work hard but also believe in laughter, beer and naps. And we practice what we believe in.
+
+We're at an early enough stage that there's no bureaucracy and almost no hierarchy, but at a late enough stage that we can afford to pay you in actual American dollars.
+
+We have a pleasant, sunny office on Newbury Street, convenient to the T and plenty of good restaurants and bars.
+
+What tools do you need to get the job done? Just say the word.
+
+**Who we're looking for:**
+
+No rockstars, ninjas, cowboys, Jedi, lumberjacks, whalers, or zeppelin commanders need apply.
+
+But if:
+  * you are a seasoned professional with considerable Rails experience
+  * you practice BDD but have reservations about Cucumber
+  * you're competent or better at each and every level of the stack
+  * you have a sense of when to take out technical debt and when to pay it off
+  * you'd rather base decisions on measurement than on a gut feeling
+
+then we want to hear from you! 
+
+Please send a resume and code samples/links to Github to phil@hengage.com.
+
 # Senior Rails Developer at Fashion Project [1/18/13]
 
 We are looking for a smart, passionate, and pragmatic full-stack web developer. You'll have the opportunity to join the ground floor of a small company with a huge vision. Your contributions will be significant, meaningful, and rewarding.
