@@ -5,6 +5,33 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Lead Rails Engineer with CTO Potential - at Location, Inc. [2/15/13]**
+
+We are a fun and exciting Internet-based Big Data company. In order to meet an ever-increasing public demand, we are looking to hire a Lead Engineer with outstanding Ruby on Rails experience. This is an exceptional opportunity for an aspiring CTO to build an engineering team, and to lead the technology development of a small and growing, _profitable_, venture-backed company. 
+
+**What You’ll Be Doing:**
+* Leading the technical development of real estate and map-based information products 
+* Solving challenging problems working with massive datasets that include crime statistics, schools, lifestyles, neighborhoods and more 
+* Working in an Agile, TDD environment writing code you can be proud of 
+* Keeping existing products up-to-date with the latest technologies, architectures, and standards 
+* Helping build a nimble engineering team with potential path to CTO   
+* Collaborating with PhD Geographers and Statisticians to create new, disruptive products  
+
+**What’s In it For You?**
+* Major opportunity to build your own team with potential path to CTO position
+* Casual fun working environment, solving some of the most exhilarating Big Data problems in the industry, alongside a team that’s as passionate as you are about this stuff!
+* Competitive salary, stock options for you to participate in company success, and great benefits (401(k), 100% medical coverage, 11 paid holidays) 
+* Great work/life balance, with 40-45 hour work weeks the norm!
+* Long-term stability with a venture backed start up that is already profitable and growing
+* Investors include the Founders of MapQuest and CoreLogic
+
+**Interested?**
+Tell us about yourself and why you would like to work with us! Email careers@locationinc.com, and include a link to your website / portfolio / GitHub / LinkedIn. Priority consideration will be given to candidates who can work from our offices in Worcester, MA. Relocation offered for the right out-of-area candidate.
+
+**Company Description**
+Location, Inc. is a small, high-end geospatial analysis Company born of university research, specializing in location-based decision-making tools:  analytics, information and data.  We license geospatial risk analytics and SaaS products for a host of business to business applications, and run NeighborhoodScout.com, the largest neighborhood search engine in the world, and “the most trusted source for choosing a neighborhood,” according to Money® Magazine.
+
+
 # Full-time Rails engineer at H Engage [2/15/13]
 
 **The problem:**
