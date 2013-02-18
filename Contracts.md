@@ -1,5 +1,9 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify.
 
+## Ruby on Rails developer needed to vet an ongoing project ##
+
+Last year, I outsourced a RoR/PostgreSQL application development project that stalled after falling behind schedule with unresolved bugs. The original programmer (located overseas) is still under contract but working for other clients until further notice. We need help from someone experienced to set up a new test environment, look over the source, tell us what went wrong/needs improvement, and get this project back on the right track. Please [e-mail me](mailto:jhai@hailabs.com) for details if interested. Thanks!
+
 ## Immediate Start: Front-End UI Contract Developer (around Boston, MA)
 
 I run a [go-to-market consulting company](www.explorics.com) and one of my clients is building a new website to launch a service into the market. The back-end of this service is all built out, but we need to put in place a simple front-end. We are working in an agile fashion with a lot of communication and a small team.
