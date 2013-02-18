@@ -1,6 +1,6 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify.
 
-## Ruby on Rails developer needed to vet an ongoing project ##
+## Ruby on Rails developer needed to vet an ongoing project (Lexington, MA)
 
 Last year, I outsourced a RoR/PostgreSQL application development project that stalled after falling behind schedule with unresolved bugs. The original programmer (located overseas) is still under contract but working for other clients until further notice. We need help from someone experienced to set up a new test environment, look over the source, tell us what went wrong/needs improvement, and get this project back on the right track. Please [e-mail me](mailto:jhai@hailabs.com) for details if interested. Thanks!
 
