@@ -5,6 +5,20 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Senior Rails Engineer– Employee #2, at CareerNumbers.com [2/18/13]**
+
+Solve some interesting design and implementation problems while you further your career in Rails programming and startups as part of a small, dynamic team that loves agile development and new technologies.  We're an early-stage funded startup, building an exciting new crowd-sourced service that will provide valuable intelligence for people to manage and track their careers.  We’re using data and analytics to provide transparency and empower professionals with career insights.
+
+**The Position**
+Your responsibilities would be to join the company as a founding member of the development team, and help us develop the architecture and new features for CareerNumbers.com as well as our integrations with 3rd-party systems. We’ve recently launched our pilot with great success and plan to quickly upgrade and grow the service in some very important ways.  The roller coaster has taken off, and we’re looking for someone who can help us keep it on the tracks.
+
+For you this means a chance to get in on the ground floor of a fast-growing product and an incredible team that works hard and knows how to have fun!
+
+A more detailed description of the position is posted on our web site at http://www.careernumbers.com/
+
+**Contact:**
+Please include your resume or online profile, including a description of projects you've done.  A code sample is requested.  Reply to jobs@careernumbers.com.
+
 # **Lead Rails Engineer with CTO Potential - at Location, Inc. [2/15/13]**
 
 We are a fun and exciting Internet-based Big Data company. In order to meet an ever-increasing public demand, we are looking to hire a Lead Engineer with outstanding Ruby on Rails experience. This is an exceptional opportunity for an aspiring CTO to build an engineering team, and to lead the technology development of a small and growing, _profitable_, venture-backed company. 
