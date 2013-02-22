@@ -27,6 +27,12 @@ We are willing to take on and train the right candidate who might be
 lacking a particular technical skill or specific language experience,
 if they meet our must-have requirements.
 
+To apply: 
+
+Send a cover letter and resume to jobs@ubicare.com
+
 About UbiCare 
 
 UbiCare is an award-winning electronic communication solutions company. Its customizable, timely and targeted products feature automated email newsletters, e-campaigns, e-surveys, text messaging, social media postings, websites and mobile engagement. Real-time reports, trend analysis and an easy-to-use management tool make it easy to track ROI and make iterative changes as needs evolve.
+
+
