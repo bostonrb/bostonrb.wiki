@@ -23,5 +23,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Wyatt Greene]]
 * [[Marc Held]]
 * [[Ian Stanczyk]]
+* [[Wes Reitzfeld]]
 
 ## Individuals
