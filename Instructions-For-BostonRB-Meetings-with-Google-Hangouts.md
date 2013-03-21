@@ -51,7 +51,12 @@ button
 3. Give the Hangout a name, e.g. "April 2012 Meetup""
 4. Select "Enable Hangouts on Air" so that the hangout will be live streamed
 5. Copy the URL from the hangout window that pops up and email that to the
-distribution list collected in step 1.
+distribution list collected in step 1.  This is the URL that speakers and remote groups 
+use to actively join the hangout.
+5. Click the "Embed" link at the top to get the URL of the live stream.  Email this to **just** 
+the [Status Updates](#StatusUpdates) role.  This is the URL that will be tweeted out for 
+people who are just watching the live stream. 
+   * **Don't mix these two URLs up or you will have people joining the hangout as participants**
 6. If there is another computer and webcam available, have the 2nd computer join
 the hangout and point the webcam at the speaker's podium.  Remember to mute the
 microphone.  To switch the computer to use the webcam instead of the built-in camera
@@ -63,7 +68,7 @@ that is tweeted out from the BostonRB account
 muted.  Mute them by hovering over their picture until a microphone icon
 appears and click it so it is muted.  You will be prompted to confirm that
 you want to mute them.
-**Remind local speakers to mute their microphones and turn off their sound.  Failing to do 
+   * **Remind local speakers to mute their microphones and turn off their sound.  Failing to do 
 this can cause feedback problems.**   
 7. During the hangout, select the feed that will be displayed in the live
 stream based on what is happening in the hangout. Select the main feed by 
@@ -71,17 +76,17 @@ clicking on the desired feed along the bottom of the window.  For example,
 you may want to switch between the feed with the speaker's slides and the 
 feed with the camera on the speaker podium, or switch to a remote group feed
 to field a question.
-**Selecting the main feed must be done from the computer that started the hangout.
+   * **Selecting the main feed must be done from the computer that started the hangout.
 If you are at Brightcove that means the one that is VPN'd into Brightcove.**   
 8. If the Hangout drops out ask the speaker to stop the presentation.  To re-establish
 the hangout, first try to click on the link that you emailed out to the remote groups 
 when you initially started the session  If that does not work, start
 a new hangout as quickly as possible and send out the new URL to the
 distribution list and then ask the speaker to continue the presentation.
-6. ***Google Hangouts will time out if there is no activity.  To prevent the
+6. ***Google Hangouts will time out if there is no activity.***  To prevent the
 session from dropping out keep the mouse moving periodically.  This is not
 typically a problem with a local speaker since you will change the selected
-feed from time to time, but can be a problem with a remote speaker.***
+feed from time to time, but can be a problem with a remote speaker.
 
 ### <a id="StatusUpdates"></a>Status Update Role
 This role is usually filled by one of the Boston Ruby organizers
