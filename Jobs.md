@@ -5,6 +5,14 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Ruby on Rails Developer (Cambridge, MA) [4/25/2013]**
+Our company is currently undergoing a period growth; as a result we need to hire a ROR developer as soon as possible.  We are a well-funded small firm that operates in the telecommunications industry, developing novel deployment solutions (very niche).
+We are looking for a self-motivated, highly skilled developer that has an entrepreneurial mindset. The candidate must be able to familiarize themselves with our codebase somewhat quickly and hit the ground running as we are a (dare I say it) “fast pace” working environment. The hire for this position will have the opportunity to be a primary decision maker in regards to technology selection and implementation. If you are passionate about the position you could transition to the development team lead and really make your mark.
+
+This is a contract to permanent position; please respond to demitriousj@gmail.com with a cover letter and a copy of your resume.
+Principals only, staffing agencies need not inquire. 
+
+
 # **Senior Rails Engineer– Employee #2, at CareerNumbers.com [2/18/13]**
 
 Solve some interesting design and implementation problems while you further your career in Rails programming and startups as part of a small, dynamic team that loves agile development and new technologies.  We're an early-stage funded startup, building an exciting new crowd-sourced service that will provide valuable intelligence for people to manage and track their careers.  We’re using data and analytics to provide transparency and empower professionals with career insights.
