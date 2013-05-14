@@ -10,6 +10,7 @@ We advise that you list information about the job, not past experience of a good
 eMuze, LLC is a media technology company headquartered in Boston, MA recently launched its eMuze Connect platform (www.emuze.com), which provides a destination for individuals to discover and share the latest content from their favorite artists and entertainers. eMuze simplifies the search for new content through the power of social media, collecting all of the music, videos, photos and statuses in one place. eMuze empowers the fans, curators and trendsetters with the ability to break artists and entertainers they're passionate about. eMuze also runs the Verge Campus Tour, an all-inclusive National Collegiate Music Tour which recently hit 27 colleges nationwide with headliners Kendrick Lamar & Steve Aoki and CMDY.com, an online comedy-focused discovery platform
 
 DESCRIPTION
+
 Want to build new features and improve existing products that are innovative and new? Want to solve unique, large-scale, high complex technical problems? If you work for us, you will be able to make an impact immediately.
  
 eMuze is seeking Ruby on Rails Developers to join our development team in a hard working and creative environment in Boston. You can help build the next-generation of systems for eMuze’s products and platform, create web applications and be a part of a team that’s working to help people connect with each other around a common interest and goal.
