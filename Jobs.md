@@ -15,20 +15,20 @@ Want to build new features and improve existing products that are innovative and
 eMuze is seeking Ruby on Rails Developers to join our development team in a hard working and creative environment in Boston. You can help build the next-generation of systems for eMuze’s products and platform, create web applications and be a part of a team that’s working to help people connect with each other around a common interest and goal.
 
 Responsibilities include:
-•	Develop production-ready web software based on a Ruby on Rails stack
-•	Implement web interfaces using HTML, CSS and JavaScript
-•	Build interactive analytics reporting tools
+*	Develop production-ready web software based on a Ruby on Rails stack
+*	Implement web interfaces using HTML, CSS and JavaScript
+*	Build interactive analytics reporting tools
 
 QUALIFICATIONS
-•	Comfortable developing for our software stack, which consists of Ruby/Ruby on Rails, PostgreSQL, MongoDB, Heroku, Resque, Redis, Git, Rspec, Javascript, and Backbone.js 
-•	A passion for clean, test driven and well documented code. 
-•	2-5 years experience with web application development preferred.
-•	Experience with start-up companies or a start-up environment is a plus
-•	Skill with CSS, HTML 5, JavaScript and AJAX is preferred
-•	Experience with MySQL and database design is also preferred
-•	Ability to adapt and learn new languages
-•	A degree in computer science or equivalent program is preferred but not required
-•	Experience with developing for iOS and Android platforms a plus.
+*	Comfortable developing for our software stack, which consists of Ruby/Ruby on Rails, PostgreSQL, MongoDB, Heroku, Resque, Redis, Git, Rspec, Javascript, and Backbone.js 
+*	A passion for clean, test driven and well documented code. 
+*	2-5 years experience with web application development preferred.
+*	Experience with start-up companies or a start-up environment is a plus
+*	Skill with CSS, HTML 5, JavaScript and AJAX is preferred
+*	Experience with MySQL and database design is also preferred
+*	Ability to adapt and learn new languages
+*	A degree in computer science or equivalent program is preferred but not required
+*	Experience with developing for iOS and Android platforms a plus.
 
 
 # **Ruby on Rails Developer (Cambridge, MA) [4/25/2013]**
