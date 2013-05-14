@@ -5,6 +5,32 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Senior RoR Developer (Boston, MA) [5/14/13]**
+
+eMuze, LLC is a media technology company headquartered in Boston, MA recently launched its eMuze Connect platform (www.emuze.com), which provides a destination for individuals to discover and share the latest content from their favorite artists and entertainers. eMuze simplifies the search for new content through the power of social media, collecting all of the music, videos, photos and statuses in one place. eMuze empowers the fans, curators and trendsetters with the ability to break artists and entertainers they're passionate about. eMuze also runs the Verge Campus Tour, an all-inclusive National Collegiate Music Tour which recently hit 27 colleges nationwide with headliners Kendrick Lamar & Steve Aoki and CMDY.com, an online comedy-focused discovery platform
+
+DESCRIPTION
+Want to build new features and improve existing products that are innovative and new? Want to solve unique, large-scale, high complex technical problems? If you work for us, you will be able to make an impact immediately.
+ 
+eMuze is seeking Ruby on Rails Developers to join our development team in a hard working and creative environment in Boston. You can help build the next-generation of systems for eMuze’s products and platform, create web applications and be a part of a team that’s working to help people connect with each other around a common interest and goal.
+
+Responsibilities include:
+•	Develop production-ready web software based on a Ruby on Rails stack
+•	Implement web interfaces using HTML, CSS and JavaScript
+•	Build interactive analytics reporting tools
+
+QUALIFICATIONS
+•	Comfortable developing for our software stack, which consists of Ruby/Ruby on Rails, PostgreSQL, MongoDB, Heroku, Resque, Redis, Git, Rspec, Javascript, and Backbone.js 
+•	A passion for clean, test driven and well documented code. 
+•	2-5 years experience with web application development preferred.
+•	Experience with start-up companies or a start-up environment is a plus
+•	Skill with CSS, HTML 5, JavaScript and AJAX is preferred
+•	Experience with MySQL and database design is also preferred
+•	Ability to adapt and learn new languages
+•	A degree in computer science or equivalent program is preferred but not required
+•	Experience with developing for iOS and Android platforms a plus.
+
+
 # **Ruby on Rails Developer (Cambridge, MA) [4/25/2013]**
 Our company is currently undergoing a period growth; as a result we need to hire a ROR developer as soon as possible.  We are a well-funded small firm that operates in the telecommunications industry, developing novel deployment solutions (very niche).
 We are looking for a self-motivated, highly skilled developer that has an entrepreneurial mindset. The candidate must be able to familiarize themselves with our codebase somewhat quickly and hit the ground running as we are a (dare I say it) “fast pace” working environment. The hire for this position will have the opportunity to be a primary decision maker in regards to technology selection and implementation. If you are passionate about the position you could transition to the development team lead and really make your mark.
