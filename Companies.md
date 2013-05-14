@@ -30,6 +30,7 @@ Format is: Company, interesting details, office location
 * [[Carbonrally]], social energy saving game
 * [[Constant Contact]], email marketing, Local Deals (Rails, jruby) 
 * [[CS2 Technologies]], risk management software
+* [[emuze]], social media aggregator and content discovery platform (http://www.emuze.com)
 * [[Fundraise.com]], online fundraising
 * [[H Engage]], Back Bay Boston (http://hengage.com)
 * [[Iora Health]], Kendall Square (http://iorahealth.com)
