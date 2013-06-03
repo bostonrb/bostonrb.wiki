@@ -5,6 +5,35 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Full-time Rails Developer at Openbay.com (Cambridge, MA) [06/03/13]**
+
+Enjoy writing software? Software that takes the pain out of having your auto serviced? EXCELLENT. Join us at Openbay.com. We're an online marketplace that connects vehicle owners to service providers (mechanics, shops, etc) through real time quotes, payments, and messaging. Vehicle owners love us because it's easier and cheaper to get their car serviced; we take the guesswork out of choosing the right shop. Provders love us because they gain more customers while spending less on advertizing.
+
+Still interested? On the fence? Questions? Is working for a starup risky? What will I be doing? Who will I be working with? Should I quit my job right now and join them (probably)? LET'S TALK (adam@openbay.com).
+
+You'll be our second developer hire. You'll be working with me. For me? With me. We'll work together. Oh the beautiful things we shall build! When we're finished vehicles will practiclly fix themselves! Openbay already has real customers, real mechanics/providers, and real transactions containing real money. Mmmm, smell that? That's the delicious smell of commerce! 
+
+Don't worry, you won't have to be amazing... though if you are... that's okay too. Awesome would be okay as well. Honestly though, we really just need a reasonable and competant developer. We don't need heroics, we need simple working software that does what it says on the tin (hint: the tin reads: "simple working software"). Besides, since you'll be our second developer your opinions will matter. Well, mostly.
+
+**Not excited enough?** BOOM: Hipchat, Pivotal Tracker, Heroku, Linode, Semaphore, Code Climate, New Relic, Github.
+
+Maybe you're the type of person who loves lists? BOOM:
+
+  * Write stable server and client-side code
+  * Add new features, scale existing code, fix bugs
+  * Work in a small team with an iterative development process
+  * Experience in several areas of a typical Rails stack (Redis, Git, Postgres, Capistrano, etc)
+  * Confident writing clean JavaScript, HTML & CSS
+  * Ability to solve problems and make pragmatic engineering decisions
+
+Perhaps you like traditional job postings? BOOM:
+
+  http://jobs.webinnovatorsgroup.com/job/ruby-developer-cambridge-ma-openbay-c0be27eca4
+
+We'll pay you an actual salary with actual dollars... we are funded by some pretty great folks (shhhhh!). 
+
+Want to be awesome? Want to work with awesome? Want to build awesome? Want? Awesome? Hit me: (adam@openbay.com)
+
 # **Senior RoR Developer (Boston, MA) [5/14/13]**
 
 eMuze, LLC is a media technology company headquartered in Boston, MA recently launched its eMuze Connect platform (www.emuze.com), which provides a destination for individuals to discover and share the latest content from their favorite artists and entertainers. eMuze simplifies the search for new content through the power of social media, collecting all of the music, videos, photos and statuses in one place. eMuze empowers the fans, curators and trendsetters with the ability to break artists and entertainers they're passionate about. eMuze also runs the Verge Campus Tour, an all-inclusive National Collegiate Music Tour which recently hit 27 colleges nationwide with headliners Kendrick Lamar & Steve Aoki and CMDY.com, an online comedy-focused discovery platform
