@@ -25,5 +25,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Marc Held]]
 * [[Ian Stanczyk]]
 * [[Wes Reitzfeld]]
+* [[Brian Diesel]]
 
 ## Individuals
