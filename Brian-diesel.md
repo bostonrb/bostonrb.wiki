@@ -1,0 +1,1 @@
+Brian is a full stack developer, working with Ruby on Rails, Javascript and iOS working in Boston. Please contact me at bri@ndiesel.net
