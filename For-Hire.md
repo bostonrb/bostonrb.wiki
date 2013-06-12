@@ -29,4 +29,4 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 ## Individuals
 
-*[[Bradley Sheehan]]
+* [[Bradley Sheehan]]
