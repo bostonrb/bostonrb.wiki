@@ -1,4 +1,4 @@
-The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify.
+The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify. Please make sure to DATE the listing.
 
 ## Ruby on Rails developer needed to vet an ongoing project (Lexington, MA)
 
