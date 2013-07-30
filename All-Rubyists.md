@@ -87,6 +87,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Robert Sanchez]]
 * [[Ron Newman]]
 * [[Ryan Angilly]]
+* [[Scott Schulthess]], [[@scottschulthess|http://twitter.com/scottschulthess]]
 * [[Sean Hussey]]
 * [[Susan McM. Tucker]], [[susanmcmtucker|http://twitter.com/susanmcmtucker]]
 * [[Tom Cocca]]
