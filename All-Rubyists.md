@@ -47,6 +47,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Greg Sterndale]], sternicus
 * [[Gregory Brown]]
 * [[Harold Giménez]]
+* [[James Chevalier]], [[JamesChevalier|https://github.com/JamesChevalier]], [[@JamesChevalier|http://twitter.com/JamesChevalier]]
 * [[James McElhiney]], bitwelder
 * [[Jason Haruska]]
 * [[Jason Morrison]], jayunit
