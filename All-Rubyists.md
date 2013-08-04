@@ -67,6 +67,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Kevin Menard]], github: [[nirvdrum|http://github.com/nirvdrum]], twitter: [[nirvdrum|http://twitter.com/nirvdrum]]
 * [[Kyle Bolton]],  [[kb|http://github.com/kb]], [[@kyle_bolton|http://twitter.com/kyle_bolton]]
 * [[Liana Leahy]]
+* [[Margaret Scott]], [[GitHub|https://github.com/eudaimonious]], [[@eudaimonious|http://twitter.com/eudaimonious]]
 * [[Mark Bates]]
 * [[Matt Conway]], [[wr0ngway|http://github.com/wr0ngway]], [[mattconway|http://twitter.com/mattconway]]
 * [[Matt Griffin]], [[GH: betamatt|http://github.com/betamatt]], [[Tw: betamatt|http://twitter.com/betamatt]]
