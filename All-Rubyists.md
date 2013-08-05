@@ -83,7 +83,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Pascal Rettig]], cykod
 * [[Pat Shaughnessy]]
 * [[Patrick Robertson]], [[patricksrobertson|http://github.com/patricksrobertson]], [[patricksroberts|http://twitter.com/patricksroberts]]
-* [[Paul Morganthall]], fuzzymuzzle
+* [[Paul Morganthall]], [Twitter](https://twitter.com/slothbear), [GitHub](https://github.com/slothbear), [blog](http://morganthall.com/)
 * [[Phil Darnowsky]], phildarnowsky
 * [[Philipp Hanes]], [[philipp|http://github.com/philipp]], [[@3p|http://twitter.com/3p]]
 * [[Robby Grossman]], freerobby
