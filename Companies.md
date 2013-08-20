@@ -21,6 +21,7 @@ Format is: Company, interesting details, office location
 ## Product companies
 
 * [[3Play Media]], video transcription
+* [[Advanced Energy Economy]], Business association working to make energy secure, clean, and affordable (http://www.aee.net)
 * [[Backchannel Media]]
 * [[Backupify]], online storage
 * [[Black Duck Software]] - Ohloh.net (http://www.ohloh.net)
