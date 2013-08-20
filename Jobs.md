@@ -5,6 +5,21 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Full-Time Rails Developer at Advanced Energy Economy (Boston, MA) [08/20/13]**
+
+### About Us
+
+Join Advanced Energy Economy (AEE) as we work to make the global energy system more secure, clean, and affordable. Just as the Internet economy transformed society in unexpected ways, the advanced energy economy has the potential to create dramatic new opportunities for economic growth in the U.S. and around the world. In working to create a better business climate for advanced energy, you will have an unprecedented opportunity to work on the cutting edge of energy policy. We are looking for the best and the brightest to join our team.
+
+### Description
+We are looking for a Ruby on Rails developer to join our small but growing development team. You’ll work on a variety of web projects, from implementing interactive front-ends to designing and building back-end solutions. Working closely with our Director of Engineering, you will lead our dev team to make critical advanced energy industry data accessible and actionable for our members and/or the public. We believe this work has the potential to transform our organization and the entire advanced energy industry. 
+
+  * Codebase - Our codebase is all new and super clean. To date we have been working with the best developers from thoughtbot (http://thoughtbot.com) to augment our team.
+  * Recent Project - PUC Portal: http://pucportal.aee.net - Public Utility Commissions (PUCs) around the country regulate over $100 billion of energy investments each year. To clarify the complex, high-stakes world of state energy regulation, the PUC Portal gives users insight into the key players and energy infrastructure in each state, as well as how states compare to one another.
+  * In Development - National Energy Regulation Tracker - We are building an application that, for the first time, will allow an industry stakeholder or the public to follow and participate in the regulatory process.
+
+Interested? See additional details here: http://careers.joelonsoftware.com/jobs/38637/ruby-on-rails-developer-advanced-energy-economy
+
 # **Full-Time Rails Developer at The District Management Council (Boston, MA) [07/02/13]**
 
 ### About Us
