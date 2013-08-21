@@ -1,0 +1,19 @@
+Salary: $100K to $120K, 7% bonus, Full Benefits, Stock Grants
+Contact: email:  James.Thornton@ADP.com   /   phone:  502-310-1447
+
+Location:
+198 Broadway
+Cambridge, Massachusetts 02139
+
+Position Summary:
+Autotegrity Inc., a very successful and fast growing Internet marketing company in Cambridge (Kendall Square), seeks an exceptional Senior Ruby On Rails Software Engineer to be a key contributor to our experienced technical team. This is an exceptional opportunity for someone to move from a traditional enterprise software development to a much more dynamic and startup oriented environment.
+
+You will be an integral part of a fast-growing, entrepreneurial company, and you'll have the influence and tools available to rapidly grow our business. We are looking for someone with an entrepreneurial mindset who takes pride in coming up with fresh ideas, executing on them and iterating based on results. 
+
+The role is ideal for someone who enjoys working in a highly dynamic environment. You will use your technical skills to develop technologies that have a measurable impact on our revenue and profits. If you have been patiently developing your skills for the last few years, looking to apply them in a fast-paced, dynamic, data-smart start up environment, this job is for you.
+  
+In this position you will have the opportunity to:
+- Own our web infrastructure. This includes a complete live cycle: designing, developing, QA’ing, maintaining, deploying and operating the software.
+- Sharpen your skills in Ruby On Rails technologies as well as MySQL database development.
+- Broaden your horizons by becoming more of a business oriented person. Decisions you make have immediate impact to our bottom line. You would have to learn to analyze the financial impact of your work and adjust accordingly.
+- Work directly with business stake holders and develop functionality based on their feedback.
