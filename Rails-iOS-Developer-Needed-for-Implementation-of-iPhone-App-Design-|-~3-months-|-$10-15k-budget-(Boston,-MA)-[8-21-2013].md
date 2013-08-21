@@ -1,0 +1,15 @@
+Company Background:  Our company is called RightSide Technologies.  We just founded this summer out of the Harvard iLab, where we have seed funding.  Our mission is to help people manage their day-to-day health and wellness.  We do it by using thoughtfully designed technology, great customer service, and the latest in behavioral sciences research.  Our name is a reference to when the little devil whispering in your left ear tries to get you to give into temptation, we help the little angel on your Right Side help you make the right choice. Our founding team has backgrounds in human-centered design, computer science, management consulting, public health, and the behavioral sciences.  We have a top-notch advisory board of successful entrepreneurs, product designers, and behavioral science PhDs.
+
+Scope of Work: We have a set of wireframes and specs (designed with the help of professional brand and UI/UX consultants) for an iPhone app that need to be implemented in iOS.  We also have an existing codebase for a prototype version of the app in Ruby on Rails (back-end) and jQuery mobile (front-end) that can be used as a starting point.  We want the back end to remain in Ruby on Rails for the new iOS version as we will be integrating the iOS version with additional desktop-web features.  The product itself is fairly simple technically, but needs the UI/UX to be executed really well.  The app helps health coaches better support their patients/clients while they're not in the provider's office.
+
+Timeline: We foresee about 15 weeks of work starting the week of September 9 and ending late December.
+
+Our level of engagement:  We've been doing design and development ourselves, but need to outsource this piece of the work because we will be in school.  We will be very engaged.  We're designers and developers ourselves, so we know how to be good clients.  We may also be contributing to the code ourselves while you are.  
+
+You: We would strongly prefer to work with someone who can make progress at least weekly and preferably near-daily.  We also prefer someone who can work steadily over time, rather than in fits and starts.  We need someone who can hit small, frequent deadlines.
+
+Deliverables: We would like to have a conversation with you rather than set out an inflexible pre-defined timeline, but our initial thought is to have check-ins once or twice a week to make sure things are going according to plan and that implementation is on course with design intent.  We think checking in frequently will prevent unnecessary rework and adjust for changing needs (our needs change kind of frequently because we're a startup).
+
+Changes of Scope:  If there are particularly nasty implementation challenge that we did not foresee, let us know and we will be flexible enough to scale back to meet the agreed-upon budget and timeline. If we want to tack on additional features, we will add on to the budget on a feature-by-feature basis.
+
+Contact [Doug](mailto:doug.raicek@gmail.com) if you're interested.
