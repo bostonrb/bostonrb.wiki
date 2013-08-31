@@ -27,6 +27,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Wes Reitzfeld]]
 * [[Brian Diesel]]
 * [[Mike Munroe]]
+* [[Nick Mertaugh]]
 
 ## Individuals
 
