@@ -1,14 +1,8 @@
-I'm employed at [[interlinkONE, Inc.|http://iflymobi.com/learn-more/]] as a web developer.  We use Rails and Backbone in our iFlyMobi app, where people can create live, mobile-optimized websites.
+I'm employed as a Rails engineer at [[RBM Technologies|http://rbmtechnologies.com/]], in Kendall Square.  It's a great environment for increasing your Ruby skills, and for getting to use your full potential & unique strengths to help your coworkers.  We have about a dozen Rails engineers, and are hiring.
 
-Besides Ruby and Rails, I like
+(Get in touch -- we're hiring for a couple different roles, from junior to senior developer.)
 
-* [[Rack|https://github.com/techiferous/rack-plastic]]
-* [[MongoDB|http://mongodb.org/display/DOCS/Home]]
-* [[Backbone.js|http://backbonejs.org/]]
-* [[jQuery|http://api.jquery.com/]]
-* HTML
-* CSS
-* RSpec and Test::Unit
+Besides Ruby and Rails, I like [[Rack|https://github.com/techiferous/rack-plastic]], HTML5 / jQuery*, MiniTest, improving app performance, and clean code branches.
 
 In addition, I enjoy
 
