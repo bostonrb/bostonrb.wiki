@@ -5,6 +5,31 @@ Jobs listed for more than 30 days will be removed to keep the list clean. Feel f
 
 We advise that you list information about the job, not past experience of a good candidate or desired skills. In addition, help us out by including the date you are posting the job.
 
+# **Ruby/Rails Engineer @ clypd (Boston, MA) [09/19/13]**
+
+Who we are, what we do
+We are bringing digital advertising to the TV experience. People are consuming TV in all sorts of cool new ways: Roku, TiVo, tablets, mobile. We are bringing digital advertising into this new world. Ads that people actually want to see. Ads that make a difference.
+ 
+###The Opportunity
+
+We are looking for amazing engineers that want to make a profound difference at an early stage company. Engineers that want to learn the latest stuff and apply it to some really interesting problems. Ad Tech is as bleeding edge as it gets. You need to get a lot of processing done in a short period of time. The quicker and smarter your technology is, the more money you make. Systems need to be wicked scalable to handle billions of requests per month. These are really fun problems to solve.
+ 
+###What stuff we think you will do
+
+You will be learning all aspects of the system and contributing to them. You will work with the rest of the engineering and product teams using Agile methodologies. You will use Continuous Integration and Test techniques to build rock solid code. You are going to love working here.
+
+###Stuff we hope that you have done
+Achieved at least a Bachelor in Computer Science / EE / Computer Engineering, developed scalable systems using Ruby/Rails, Javascript and used NoSQL databases. We hope that you have worked at small companies or startups and are as passionate about making awesome products as we are.
+
+No recruiters, please. Boston region applicants, please.
+
+Give us a shout! We want to talk to you! Sorry, no recruiters please.
+Please send resume to jobs [at] clypd.com
+
+Clypd is an Equal Opportunity Employer (EOE). Qualified applicants are considered for employment without regard to age, race, color, religion, sex, national origin, sexual orientation, disability, or veteran status.
+
+
+
 # **Full-Time Rails Developer at Advanced Energy Economy (Boston, MA) [08/20/13]**
 
 ### About Us
