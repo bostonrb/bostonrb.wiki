@@ -21,7 +21,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 ## Freelancers
 
 * [[Mark Bates]]
-* [[Wyatt Greene]]
 * [[Marc Held]]
 * [[Ian Stanczyk]]
 * [[Wes Reitzfeld]]
