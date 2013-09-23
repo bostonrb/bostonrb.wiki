@@ -50,4 +50,4 @@ Format is: Company, interesting details, office location
 * [[Where.com]], location-based mobile, North End
 * [[Wowize]]
 * [[Yesware]], email for salespeople (http://yesware.com), South Station
-* [[The District Management Council]], Public school district consulting, Back Bay
+* [The District Management Council](http://www.dmcouncil.org), Public school district consulting, Downtown Boston
