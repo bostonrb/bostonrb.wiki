@@ -9,3 +9,4 @@ Mark Bates is the founder and chief architect of the Boston, MA based consulting
 * [Blog](http://www.metabates.com)
 * [WorkingWithRails](http://workingwithrails.com/person/1721-mark-bates)
 * [Book](http://books.markbates.com)
+* [MetaCasts.tv](http://www.metacasts.tv)
