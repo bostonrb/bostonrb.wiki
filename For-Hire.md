@@ -27,6 +27,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Brian Diesel]]
 * [[Mike Munroe]]
 * [[Nick Mertaugh]]
+* [[Tobias Macey]]
 
 ## Individuals
 
