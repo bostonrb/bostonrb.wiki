@@ -40,6 +40,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Dmitry Amelchenko]], github: [[dmitryame|http://github.com/dmitryame]]
 * [[Don Cote]], github: [[doncote|http://github.com/doncote]], twitter: [[donaldcote|http://twitter.com/donaldcote]]
 * [[Emma Lindsay]]
+* [[Eric Kelly]], github: [heroiceric](https://github.com/heroiceric), twitter: [@heroiceric](https://twitter.com/heroiceric)
 * [[Evan Burchard]]
 * [[Foy Savas]]
 * [[Gabriel Horner]] [[cldwalker|http://github.com/cldwalker]], [[@cldwalker|http://twitter.com/cldwalker]]
