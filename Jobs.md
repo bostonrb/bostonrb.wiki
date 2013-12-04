@@ -1,9 +1,8 @@
-# ## # Software Developer
-# ## # Position: Software Developer
-# ## # Classification: Full-time (40 hours per week)
-# ## # Location: Boston, MA
+# Position: Software Developer
+Classification: Full-time (40 hours per week)
+Location: Boston, MA
 
-# ## # Apply by December 31, 2103
+Apply by December 31, 2103
 
 Unitio, a nonprofit organization, seeks a software developer for immediate employment. This person will be a key member of the product team and will be responsible for developing and maintaining both internal and public facing applications and databases that support the needs of the organization. 
 
