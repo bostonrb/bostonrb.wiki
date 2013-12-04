@@ -1,8 +1,7 @@
-# Position: Software Developer
-Classification: Full-time (40 hours per week)
-Location: Boston, MA
-
-Apply by December 31, 2103
+### Software Developer
+Classification: Full-time (40 hours per week)<br>
+Location: Boston, MA<br/>
+Apply by December 31, 2013
 
 Unitio, a nonprofit organization, seeks a software developer for immediate employment. This person will be a key member of the product team and will be responsible for developing and maintaining both internal and public facing applications and databases that support the needs of the organization. 
 
@@ -12,13 +11,13 @@ Minimum qualifications: The position requires 2-4 yrs. of experience with Ruby o
 
 Preferred qualifications: A bachelor’s degree, experience with Heroku, SaaS, system validation and HIPAA requirements, Social network, Electronic Medical Record, or clinical research development. 
 	
-This is an excellent opportunity to join an emerging organization, which is slated to grow significantly in the next 24-36 months.Essential to success the candidate must be a self-starter; able to work independently and as part of a team within a high-paced entrepreneurial environment; proven attention to detail and perform work with a high level of accuracy and care. 
+This is an excellent opportunity to join an emerging organization, which is slated to grow significantly in the next 24-36 months. Essential to success the candidate must be a self-starter; able to work independently and as part of a team within a high-paced entrepreneurial environment; proven attention to detail and perform work with a high level of accuracy and care. 
 	
-The position is a full-time (40 hours per week) and is based near the financial district, Boston Mass.  Valid driver’s license is required.
+The position is a full-time (40 hours per week) and is based near the financial district in Boston, MA.  Valid driver’s license is required.
 
 Unitio, Inc. is an innovative, nonprofit company dedicated to improving the lives of people touched by chronic disease. We have developed a new research and development model that accelerates progress, connects key stakeholders, and links patient outcomes to research data in logical ways; a new model that strives to bring drugs and devices to market more efficiently, and coordinates patients, clinicians, researchers, and industry.
  
-Please send resume and cover letter to jobs@t1dexchange.org, or mail to Unitio, Inc. 11 Avenue De Lafayette 5th floor Boston, Mass. 02111 Attn: Human Resources
+Please send resume and cover letter to jobs@t1dexchange.org, or mail to Unitio, Inc. 11 Avenue De Lafayette 5th floor Boston, MA. 02111 Attn: Human Resources
 
 
 10/29/2013
