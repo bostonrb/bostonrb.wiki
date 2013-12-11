@@ -10,9 +10,10 @@ Not sure about a startup? Well, we have real customers, real products, real mone
 
 We like simple. We keep things simple and functioning. And so you don't have to be superflagilistic. Not a super hero. Be Comptetent. Be Reasonably judicious. All around nice person is good too.
 
-And of course you're fluent in Ruby on Rails. And some of this: MySQL, Javascript or Coffeescript, CSS, HAML/ERB, Linux, NGiNX, cloud hosting
+And of course be fluent in Ruby on Rails. And some of this: MySQL, Javascript or Coffeescript, CSS, HAML/ERB, Linux, NGiNX, cloud hosting.
 
 Competetive Salary. Benefits. Options.
 
+Check out cohealo.com
 Write to me: kchokshi@cohealo.com
-Check out coheal.com
+
