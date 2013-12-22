@@ -1,5 +1,10 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify. Please make sure to DATE the listing.
 
+
+## RoR multi-vendor e-commerce web app (Cambridge, MA)
+
+Looking for a RoR expert to help me build a multi vendor e commerce site.  Using spree or any other method.  This is a small project and should not consume much time.  Knowledge of WebRTC, JavaScript would be super helpful in this project.  Free free to contact me [e-mail] (m.gisan@live.com).  No recruiters please.  This is a perfect project for students who are looking to make some extra cash.
+
 ## Ruby on Rails developer needed to vet an ongoing project (Lexington, MA)
 
 Last year, I outsourced a RoR/PostgreSQL application development project that stalled after falling behind schedule with unresolved bugs. The original programmer (located overseas) is still under contract but working for other clients until further notice. We need help from someone experienced to set up a new test environment, look over the source, tell us what went wrong/needs improvement, and get this project back on the right track. Please [e-mail me](mailto:jhai@hailabs.com) for details if interested. Thanks!
