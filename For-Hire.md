@@ -29,6 +29,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Nick Mertaugh]]
 * [[Tobias Macey]]
 * [[Mike Leone|http://mikeleone.com]]
+
 ## Individuals
 
 * [[Bradley Sheehan]]
