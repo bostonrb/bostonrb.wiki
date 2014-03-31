@@ -1,3 +1,19 @@
+# **Rails Engineering positions at MeYou Health (Boston, MA) [[2014-03-31](https://xkcd.com/1179/)]**
+
+Fellow Rubyists! [MeYou Health is hiring](http://meyouhealth.com/jobs) for multiple Rails engineering positions this year, as we take on designing and building behavioral health products.
+
+We are a well-being improvement company located in Boston’s South End. You would be working on a variety of web and mobile-based products, including Well-Being Tracker, [Daily Challenge](http://dailychallenge.com/), [Walkadoo](http://walkadoo.com), Alleyoop, and Quitnet. Our portfolio of products is sold to large self-insured employers, health plans, and health systems to improve the well-being of large groups of people in simple yet measurable ways. If you want to use your skills and talents to make people healthy, this job is for you.
+
+MeYou Health is a wholly owned subsidiary of Healthways (Nasdaq: HWAY). This means that we can combine the flexibility, culture, and agility of a start-up with the security, benefits, and compensation of a larger company.
+
+We are looking for a Rails Engineer to help us increase bandwidth on the product team. We want to deliver more features, faster, and at a continued high rate of quality. This year we are launching with customers and as we add customers, they add demands. We need you to help us scale.
+
+You will be responsible for working on a high performance team building out solutions for well-being improvement across potentially many products, modalities, and customers.
+
+We care deeply about working together to write excellent code, and to help each other become better Rubyists and developers in general. If you have any questions about us or the positions, don't hesitate to [email me](mailto:antares.meketa@meyouhealth.com) directly.
+
+[Check out the positions](http://meyouhealth.com/jobs) and let us know what you think! Thank you!
+
 # **Software Engineer @ Practically Green (Boston, MA) [02/26/14]**
 
 Practically Green is a tech startup based in downtown Boston near Chinatown. We recently raised a [$3M Series A](http://www.practicallygreen.com/press_releases/10). Our mission is to inspire people to live healthier and more sustainably by using interactive technology to make it simpler, faster and way more fun. Our product is an enterprise, private label SaaS mobile and web platform and a library of employee engagement programs that build awareness, drive behavior change and deliver results tied to sustainability and responsibility goals. Our clients are global companies, including MGM Resorts, Unilever, eBay, Sony Pictures, CA Technologies and Merck Millipore who use it to power their own employee engagement initiatives.
