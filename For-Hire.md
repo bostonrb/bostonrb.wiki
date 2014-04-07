@@ -35,4 +35,3 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 * [[Bradley Sheehan]]
 * [[Margaret Scott]]
-* [[David Frey]]
