@@ -12,8 +12,6 @@ So you'd like to post a job to the mailing list? Outstanding! There are four sim
 
 4. **Don't flood the list.** If you don't get applications right away, don't immediately re-post. If you've got a lot of openings, don't post them continually: consider posting a digest of several openings less frequently.
 
-[If you need help writing a good job posting.](http://www.enlightsolutions.com/articles/tag/hiring/)
-
 ## Seeking Developers and Designers
 
 * [[Contracts]]: people and organizations seeking to hire Boston Rubyists on a contract basis
