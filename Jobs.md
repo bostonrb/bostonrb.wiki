@@ -8,7 +8,7 @@ Public schools across America are using our software and services to increase th
 
 Although our software division is relatively new, we are part of a larger, established company; this allows us to enjoy the agility of a startup combined with the stability of a ten-year-old company. 
 
-**About the position**
+**About the Position**
 
 We apply management, leadership and technological solutions to solve the toughest challenges in public education. As a Ruby on Rails Developer with DMC, you will be working on web-based applications that help school districts improve their resource allocation and operational efficiency. You will be responsible for interesting data modeling and algorithmic scheduling challenges that need creative thinking and coding. We believe firmly in mutual respect, professional growth, and learning as a team.
 
