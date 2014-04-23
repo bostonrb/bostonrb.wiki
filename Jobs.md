@@ -1,3 +1,59 @@
+
+# **Full-Time Rails Developer at The District Management Council (Boston, MA) [04/23/14]**
+
+**About Us**
+
+The District Management Council is seeking skilled and passionate experienced Rails developers to help us shape the future of public education. 
+
+Public schools across America are using our software and services to increase the effectiveness of Special Education and Teacher Development programs and to improve overall management and planning. If you care about improving education and want to develop well-crafted Rails applications, we want to talk to you. 
+
+Although our software division is relatively new, we are part of a larger, established company; this allows us to enjoy the agility of a startup combined with the stability of a ten-year-old company. 
+
+**About the position**
+We apply management, leadership and technological solutions to solve the toughest challenges in public education. As a Ruby on Rails Developer with DMC, you will be working on web-based applications that help school districts improve their resource allocation and operational efficiency. You will be responsible for interesting data modeling and algorithmic scheduling challenges that need creative thinking and coding. We believe firmly in mutual respect, professional growth, and learning as a team.
+
+We support our developers with opportunities to improve your skills through built in hack-days, technological screen cast lunches, and we offer reimbursement for classes, conferences or other things you'd like to do to keep your skills sharp.
+
+**Qualifications & Experience **
+Our ideal candidate has experience with more than one Rails application, a familiarity with object-oriented design principles, and a dedication to craftsmanship. Specifically, we are looking for a web developer who has experience in: 
+
+
+  * Ruby on Rails
+  * RSpec
+  * Capybara
+  * Git/GitHub
+  * Heroku
+  * PostgreSQL
+  * JavaScript
+  * jQuery
+  * Haml
+  * Resque
+
+You must be authorized to work in the US.
+No contractors or telecommuters.
+We work in our beautiful office in Downtown Boston each day.
+
+If you believe you're qualified for this position, please apply through the Careers section of our website, http://www.dmcouncil.org/careers. Sample code is required; please point us to code you’ve written on GitHub or email your sample code to careers@dmcouncil.org.
+
+**Why Join Us?**
+
+  * Your work will make the world a better place.
+  * We're a stable, profitable company with a track record of success and a bright future. 
+  * This is an excellent opportunity to be a key player in a growing team.
+  * We work hard, but fire alarms and overtime are rare.
+  * Our development team is passionate about collaborating and improving their skills.
+  * Our offices are in a great location in the heart of Downtown Crossing.
+  * We'll pay for training courses if we believe it will help you keep your skills up to date.
+  * We have a Jura coffee machine and a fridge full of snacks.
+
+Compensation is Highly Competitive (plus you get to feel good for making the world a better place!)
+
+**Other Factors**
+
+We are an equal opportunity employer, and we encourage applications from all individuals regardless of age, gender, race, ethnicity, religion, sexual orientation or physical ability.
+
+
+
 # [JOB]  **RUBY/RAILS SOFTWARE ENGINEER WANTED FOR FULLY FUNDED, PROFITABLE START-UP; BOSTON, MA**
 This fully funded, privately owned e-commerce company is an online fundraising platform. A fairly new offshoot of a very successful parent company, they are fully funded and already profitable Top 200 e-tailer! The ideal candidate will be a strategic thinker and rational designer who can bring new ideas and fresh solutions to the table, while staying true to the customer, our brand and business goals.
 This platform allows crowd funding-campaign organizers to design products online and sell them through the company website, with the profits going toward their chosen social causes. On average, there are more than 3,500 fundraising campaigns running at any time on the company website. We are looking for Software Engineers &amp; Sr. Software Engineers with strong Ruby/Rails chops to help build out the next version of our site. We’re on Rails, Jenkins, Capistrano, New Relic, CoffeeScript --- and deploy multiple times a day in an Agile environment. Everyone pushes to production supported by a clean stack and a solid process. 
@@ -139,56 +195,6 @@ We are looking for a Ruby on Rails developer to join our small but growing devel
   * In Development - National Energy Regulation Tracker - We are building an application that, for the first time, will allow an industry stakeholder or the public to follow and participate in the regulatory process.
 
 Interested? See additional details here: http://careers.joelonsoftware.com/jobs/38637/ruby-on-rails-developer-advanced-energy-economy
-
-# **Full-Time Rails Developer at The District Management Council (Boston, MA) [07/02/13]**
-
-### About Us
-
-The District Management Council is seeking skilled and passionate Rails developers to help us shape the future of public education.
-
-Public schools across America are using our software and services to increase the effectiveness of Special Education and Teacher Development programs and to improve overall management and planning. If you care about improving education and want to develop well-crafted Rails applications, we want to talk to you.
-
-In addition to the applications we build, we also have a significant consulting business. Our consultants are bright, hard-working people from top schools who are dedicated to our mission of improving public education. Our Executive Team has national visibility and is helping to move forward the debate on how to improve America’s school systems. Although our software division is relatively new, we are part of a larger, established company; this allows us to enjoy the agility of a startup combined with the stability of a nine-year-old company.
-
-### Qualifications & Experience
-
-Our ideal candidate is an intelligent, pragmatic generalist looking to identify and create solutions to real-world problems. We believe firmly in mutual respect, professional growth, and learning as a team. We are looking for a web developer who has experience with or can quickly learn:
-
-  * Ruby on Rails
-  * RSpec
-  * Capybara
-  * Git/GitHub
-  * Heroku
-  * PostgreSQL
-  * JavaScript
-  * jQuery
-  * Haml
-  * Resque
-
-You must be authorized to work in the US.
-No contractors or telecommuters.
-We work in our beautiful office in Downtown Boston each day.
-
-If you believe you're qualified for this position, please apply through the Careers section of our website, http://www.dmcouncil.org/careers. Sample code is required; please point us to code you’ve written on GitHub or email your sample code to careers@dmcouncil.org.
-
-### Why Join Us?
-
-  * Your work will make the world a better place.
-  * We're a stable, profitable company with a track record of success and a bright future. 
-  * This is an excellent opportunity to be a key player in a growing team.
-  * We work hard, but fire alarms and overtime are rare.
-  * Our development team is passionate about collaborating and improving their skills.
-  * Our offices are in a great location in the heart of Downtown Crossing.
-  * We'll pay for training courses if we believe it will help you keep your skills up to date.
-  * We have a Jura coffee machine and a fridge full of snacks.
-
-### Compensation
-
-  * Highly Competitive
-
-### Other Factors
-
-We are an equal opportunity employer, and we encourage applications from all individuals regardless of age, gender, race, ethnicity, religion, sexual orientation or physical ability.
 
 # **Full-time Rails Developer at Openbay.com (Cambridge, MA) [06/03/13]**
 
