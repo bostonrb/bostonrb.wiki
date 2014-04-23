@@ -28,11 +28,7 @@ Our ideal candidate has experience with more than one Rails application, a famil
   * Haml
   * Resque
 
-You must be authorized to work in the US.
-No contractors or telecommuters.
-We work in our beautiful office in Downtown Boston each day.
 
-If you believe you're qualified for this position, please apply through the Careers section of our website, http://www.dmcouncil.org/careers. Sample code is required; please point us to code you’ve written on GitHub or email your sample code to careers@dmcouncil.org.
 
 **Why Join Us?**
 
@@ -51,7 +47,11 @@ Compensation is Highly Competitive (plus you get to feel good for making the wor
 
 We are an equal opportunity employer, and we encourage applications from all individuals regardless of age, gender, race, ethnicity, religion, sexual orientation or physical ability.
 
+You must be authorized to work in the US.
+No contractors, telecommuters or agencies.
+We work in our beautiful office in Downtown Boston each day.
 
+If you believe you're qualified for this position, please apply through the Careers section of our website, http://www.dmcouncil.org/careers. 
 
 # [JOB]  **RUBY/RAILS SOFTWARE ENGINEER WANTED FOR FULLY FUNDED, PROFITABLE START-UP; BOSTON, MA**
 This fully funded, privately owned e-commerce company is an online fundraising platform. A fairly new offshoot of a very successful parent company, they are fully funded and already profitable Top 200 e-tailer! The ideal candidate will be a strategic thinker and rational designer who can bring new ideas and fresh solutions to the table, while staying true to the customer, our brand and business goals.
