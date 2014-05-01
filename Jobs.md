@@ -1,3 +1,45 @@
+# [JOB] Full-Tim Ruby Developer at Mullen (Boston, MA)[05/01/14]
+
+## description
+===
+
+Mullen is an advertising agency that harnesses the power of creativity, technology, media and community to help clients achieve their greatest potential.
+
+At Mullen, Creative Technologists are tasked with bringing their deep understanding of the most innovative technologies out there to bear on the agency's creative product.
+
+Advertising creative teams are evolving, and technology needs to be right there in the trenches with art directors, writers, experience designers and beyond. We're looking for a developer who can be a project leader and work closely with other team leads to create bad-ass digital work. This person must be a skilled communicator in both verbal and writing abilities. You'll have to prioritize your work, make quick decisions and collaborate with others on a daily basis. This person has a history developing applications that have been seen in production environments with real customer interactions and continued support and maintenance.
+
+Experience in an agency environment is not mandatory, but a plus. Bonus points for deep experience with social media API integrations including Facebook, Twitter, Instagram and others. Above all else, a passion for making amazing things with amazing people.
+
+##requirements
+===
+Requirements of the Creative Technologist include:
+
+* Degree in computer science or equivalent, related program
+* 3+ years experience with web application development required
+* Proficient with Ruby on Rails
+* MongoDB, Heroku, AWS, Resque, Redis, Git, Rspec, Javascript, and Ember/Backbone experience a plus
+* Ability to understand and complex applications and own architecture designs
+* Ability to coordinate efforts with other dev team members and plan/manage through concepting, planning, development, qa, deployment and evaluation.
+* Social technology API experience (as in: Twitter, Instagram, Facebook, etc.)
+* Experience writing clean unit tests and testable code
+* Excellent problem solving, critical thinking and communication skills.
+* Deeper experience in database design and optimization is a plus, including PostGRES, MongoDB, MySQL etc. 
+* Experience creating, as well as consuming, JSON-based APIs.
+* Familiarity with one or more source control systems (Subversion, Git, etc.)
+* Agency experience a plus
+* Applicants must provide URLs for a portfolio site, Github username, client work, side projects or any other site or application work that shows your development chops and creative spark. Applicants who do not provide a link to their work will not be reviewed
+* You must be eligible to work in the United States to be considered for this role
+
+[Apply Now](https://search6.smartsearchonline.com/mullen/jobs/membership_part2.asp?resume_text=None+Provided&apply=yes&jo_num=1158)
+
+We are an EOE and do not discriminate against applicants due to race, ethnicity, gender, religion, national origin, veteran status or on the basis of disability
+
+You must be eligible to work in the United States to be considered for this role.
+
+
+===
+
 # **Full-Time Rails Developer at The District Management Council (Boston, MA)[04/23/14]**
 
 **About Us**
