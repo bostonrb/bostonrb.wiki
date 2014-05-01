@@ -12,7 +12,7 @@ Format is: Company, interesting details, office location
 * [[Digital Brook Technologies]], Ruby/Rails, project management consultancy, Groton, MA
 * [[DockYard]], Web & Mobile consultancy, Boston, MA
 * [[McKinsey & Company]], management consulting
-* [[Mullen](http://www.mullen.com)], Marketing & Advertising, Boston, MA
+* [Mullen](http://www.mullen.com), Marketing & Advertising, Boston, MA
 * [[Stirling Technologies]], Rails consultancy, Winchester Center
 * [[Terrible Labs]], Ruby on Rails & mobile consultancy, Boston
 * [[thoughtbot]], Rails consultancy, near Boston Common
