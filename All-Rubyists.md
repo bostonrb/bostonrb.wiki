@@ -30,7 +30,7 @@ Format is: Name, nicknames on Github, Twitter, IRC, etc. Please keep the lists a
 * [[Craig Jolicoeur]]
 * [[Dan Croak]], [[croaky|http://github.com/croaky]] [[@croaky|http://twitter.com/croaky]]
 * [[Dan Pickett]]
-* [[Daniel Choi]] [[danchoi|http://github.com/danchoi]] [[@danchoi|http://twitter.com/danchoi]]
+* [[Daniel Choi]] [[danchoi|http://github.com/danchoi]] 
 * [[Dan Seaver]], GitHub: [[danseaver|http://github.com/danseaver]], Stack Overflow: [[Dan Seaver|http://stackoverflow.com/users/53587/DanSeaver]], Twitter: [[@dan_seaver|http://twitter.com/dan_seaver]]
 * [[David Berube]]
 * [[David Clark]], github: [[dmclark|http://github.com/dmclark]], twitter: [[dmclark|http://twitter.com/dmclark]]
