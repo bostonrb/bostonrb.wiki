@@ -1,3 +1,28 @@
+# [JOB] Junior Ruby Developer at Central Square startup (Cambridge, MA)[6/23/14)
+
+## description
+===
+
+Walden Recruiting's client is a seed-funded startup close to getting a Series A round. 
+
+They seek a Software engineer with 1+ years of professional Ruby experience and a BS in Computer Science. The targeted salary is $60K or less. The developer will be working with Ruby on Rails and Backbone.js.
+
+They offer a web application that enables large organizations to execute global-scale projects more effectively and efficiently. 
+ 
+Working with us:
+ 
+●      We need an engineer who can learn new skills quickly, apply them immediately, and think about more than just writing code as the value you’ll be bringing to the company. You will work right alongside your fellow engineers, and contribute your code and ideas immediately.
+●      Some of us are morning people, some of us aren’t. We all try to be in the office early, but the exact time you come in doesn’t matter, so long as you’re in the office and contributing what’s expected of you.
+●      You’ll use whatever language, tools, and frameworks are the best fit for the job, which is up to you to evaluate and decide. Even if it’s new to you, you’ll teach yourself quickly, and share your new skills and knowledge with the team.
+●      You’ll be working with the back end and the front end of our codebase. One day you might be writing queries to gather a bunch of data, and the next day you’ll be planning how to make that data look really cool in the UI.
+●      You’ll innovate new ideas for features, but also argue for what features we should not build, too.
+●      You’ll see your skills grow quickly, your importance in the company will expand, and your career advancement will happen way sooner than you ever thought it could.
+●      You’ll get a chance to see what working for a young, rapidly growing company is like.
+
+Email your resume to msutherland@waldenrecruiting.com. $500 referral reward paid for a placed referred candidate.
+
+===
+
 # [JOB] Full-Tim Ruby Developer at Mullen (Boston, MA)[05/01/14]
 
 ## description
