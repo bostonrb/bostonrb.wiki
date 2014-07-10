@@ -1,8 +1,8 @@
-![ian stanczyk](http://m2.licdn.com/mpr/mpr/shrink_100_100/p/4/000/168/2a4/0c0e4e8.jpg)
+![ian stanczyk](http://media.tumblr.com/02db3f57ad0585c03b4c3c38b4e04e21/tumblr_inline_msts0lg4Ff1qz4rgp.png)
 
-Taking on ruby on rails and mobile projects in my spare time (10-20 hrs per week)
+Taking on ruby on rails and iOS projects in my spare time (10-20 hrs per week)
 
-my baby: [onthebar](http://www.getonthebar.com)
+my baby: [onthebar](http://www.onthebar.com)
 
 ping me via ian.stanczyk@gmail.com or find me on...
 
