@@ -1,5 +1,8 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify. Please make sure to DATE the listing.
 
+## RoR Developer needed for a 2 month contract to work on data collection app (Providence, RI)
+
+Looking for an experienced developer interested in a 2 month part-time contract to help us finish our web application for a September launch. Work can be completed remotely, but some in-person meetings are required. 3 full days a week minimum availability between now and September. Compensation negotiable based on experience and availability. Please contact Stephanie at stephanie@mymetryx.com.
 
 ## RoR multi-vendor e-commerce web app (Cambridge, MA)
 
