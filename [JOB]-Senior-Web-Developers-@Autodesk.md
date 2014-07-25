@@ -1,12 +1,12 @@
 ![](http://www.excitech.co.uk/images/top_image/autodesk-bim-360-field.jpg)<br>
-Autodesk’s BIM 360 Field team is looking for Senior Web Developers who enjoy working on exciting development<br> challenges to deliver high-quality software applications that our customers love to use every day.<br>
+Autodesk’s BIM 360 Field team is looking for Senior Web Developers who enjoy working on exciting development challenges to deliver high-quality software applications that our customers love to use every day.<br>
 
 **Job Title: Senior Web Developer<br>
 Job Number: 14WD15954<br>
 Location: Waltham, MA  **<br>
 
 **About you:**
-You’re highly knowledgeable and experienced working with Ruby on Rails, and want to be part of a <br>software development team that delivers real products to real people. You should ideally have proven experience <br>building robust SaaS products. You also shouldn’t be afraid of working in fast-paced environments where priorities <br>can sometimes change quickly!   
+You’re highly knowledgeable and experienced working with Ruby on Rails, and want to be part of a software development team that delivers real products to real people. You should ideally have proven experience building robust SaaS products. You also shouldn’t be afraid of working in fast-paced environments where priorities can sometimes change quickly!   
 
 **About the job:**<br>
 As one of our Senior Web Developers you will:
