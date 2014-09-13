@@ -9,7 +9,9 @@ Part of each sale is also donated to a local charity in MA. We've been making re
 
 We are a small team of 4 and the company is nearing our first round of funding.
 
-We are looking for someone who is a full stacks Ruby on Rails developer and is a creative thinker. This is a full time Senior Developer position. We have preference to a sooner start date, but are pretty flexible.
+We are looking for someone who is a full stacks Ruby on Rails developer and is a creative thinker. This is a full time Senior Developer position. We have preference to a sooner start date, but are pretty flexible. Salary will range from $60k-$90k, pay will be determined by experience
+
+The candidate will be asked to transfer over our MVP from another language onto Ruby on Rails, and then maintain and update that site. 
 
 If you are interested, please email me at mohsin@gocanary.com
 
