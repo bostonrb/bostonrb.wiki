@@ -13,7 +13,7 @@ We are looking for someone who is a full stacks Ruby on Rails developer and is a
 
 If you are interested, please email me at mohsin@gocanary.com
 
-Mohsin
+
 ===
 
 # [JOB] Junior Ruby Developer at Central Square startup (Cambridge, MA)[6/23/14)
