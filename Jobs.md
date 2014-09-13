@@ -1,3 +1,21 @@
+# [JOB] Full Stacks Ruby on Rails Developer at Financial District startup 
+
+## Description
+===
+
+Canary is a local online marketplace for people to buy and sell their furniture and other household items. The problem we are solving is why can't selling your couch be as easy as selling a book on Amazon. Our office is currently located in the [PayPal Start Tank](starttank.com), which is in the Financial District. 
+
+Part of each sale is also donated to a local charity in MA. We've been making revenue for a while and have donated $25k to charity so far. You can check us out at [gocanary.com](gocanary.com)
+
+We are a small team of 4 and the company is nearing our first round of funding.
+
+We are looking for someone who is a full stacks Ruby on Rails developer and is a creative thinker. This is a full time Senior Developer position. We have preference to a sooner start date, but are pretty flexible.
+
+If you are interested, please email me at mohsin@gocanary.com
+
+Mohsin
+===
+
 # [JOB] Junior Ruby Developer at Central Square startup (Cambridge, MA)[6/23/14)
 
 ## description
