@@ -7,5 +7,3 @@ Offering award-winning [OSS Logistics solutions](http://www.blackducksoftware.co
 As part of the greater open source community, Black Duck connects developers to comprehensive OSS resources through the [Black Duck Open Hub](http://www.openhub.net/), and to the latest commentary from industry experts through the [Open Source Delivers](http://www.opensourcedelivers.com/) blog. Black Duck also hosts the [Open Source Think Tank](http://www.osthinktank.com/), an international event where thought leaders collaborate on the future of open source. 
 
 Founded in 2002, Black Duck is headquartered near Boston and has offices in San Mateo, St. Louis, London, Paris, Frankfurt, Hong Kong, Tokyo, Seoul and Beijing.
-
-- See more at: http://www.blackducksoftware.com/about#sthash.mFRX6SG0.dpuf
