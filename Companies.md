@@ -11,6 +11,7 @@ Format is: Company, interesting details, office location
 * [[Cykod]], Ruby/Rails & Javascript/Node consulting, Fort Point
 * [[Digital Brook Technologies]], Ruby/Rails, project management consultancy, Groton, MA
 * [[DockYard]], Web & Mobile consultancy, Boston, MA
+* [echobind](http://echobind.com), Rails & ember.js consultancy, Stow, MA
 * [[McKinsey & Company]], management consulting
 * [Mullen](http://www.mullen.com), Marketing & Advertising, Boston, MA
 * [[Stirling Technologies]], Rails consultancy, Winchester Center
