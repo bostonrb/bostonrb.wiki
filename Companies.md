@@ -28,7 +28,7 @@ Format is: Company, interesting details, office location
 * [[Autodesk]], building next generation tools for the Architecture, Engineering and Construction industries.
 * [[Backchannel Media]]
 * [[Backupify]], online storage
-* [[Black Duck Software]] - Ohloh.net (http://www.ohloh.net)
+* [[Black Duck Software]] - Black Duck Open Hub (https://www.openhub.net) - Formerly Ohloh.net
 * [[Blueleaf]]
 * [[Brightcove]]
 * [[BuyWithMe]], group buying
