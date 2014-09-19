@@ -10,6 +10,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Cykod]]
 * [[Digital Brook Technologies|http://digitalbrook.com]]
 * [[DockYard]]
+* [[echobind|http://echobind.com]]
 * [[Find & Form|http://www.findandform.com]]
 * [[greenfield|http://greenfieldhq.com]]
 * [[LaunchWare]]
