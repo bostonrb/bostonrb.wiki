@@ -12,7 +12,6 @@ Many Boston Rubyists informally offer their guidance for new developers. You can
 ## Proteges
 * [[David Clark]]
 * [[Lindsey Mysse]]
-* [[Liana Leahy]]
 
 ## Suggestions for a mentoring program
 * [[From Lindsey Mysse]]
