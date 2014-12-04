@@ -1,4 +1,4 @@
-# [JOB] Web Development Instructor at Launch Academy
+# [JOB] Web Development Instructor at Launch Academy [12/4/2014]
 
 Launch Academy is looking for instructors that are interested in teaching the fundamentals of programming and web development using Ruby and Rails. We offer an intensive, 10-week web development course that focuses on an understanding of how the web works and how to tackle technical challenges.
 
