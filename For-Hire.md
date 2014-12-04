@@ -16,7 +16,6 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[LaunchWare]]
 * [[Mojo Tech|http://www.mojotech.com]]
 * [[Panoptic Development|http://panopticdev.com]]
-* [[Terrible Labs]]
 * [[thoughtbot]]
 * [[Vermonster]]
 
