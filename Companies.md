@@ -40,6 +40,7 @@ Format is: Company, interesting details, office location
 * [[H Engage]], Back Bay Boston (http://hengage.com)
 * [[Iora Health]], Kendall Square (http://iorahealth.com)
 * [[LevelUp]], pay with your phone, Government Center
+* [[Localytics]], mobile analytics and marketing, Downtown Crossing
 * Litmus, testing platform for email designs, the bohemian Central Sq. Cambridge, MA (http://litmus.com/careers)
 * [[MyPunchBowl]], event scheduling
 * [[PatientsLikeMe]]
