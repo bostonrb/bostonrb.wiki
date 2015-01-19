@@ -1,3 +1,20 @@
+# [JOB] Experienced Rails Dev with UI/UX experience; remote OK [1/19/2015]
+
+Successful company producing software for the entertainment industry seeks Rubyon Rails programmer. Fulltime; remote OK. Availability for conference calls in EST/PST is a must. Our headquarters are in Los Angeles; proximity is also a plus, but not required. Our work is difficult, but highly rewarding and extremely interesting, and we are in a high profile industry with high visibility clients.
+
+UX/UI skills a big plus.
+Must be above average in qualifications and skills.
+Must have an in depth knowledge of Ruby on Rails.
+Must be able to deliver code in an efficient and high quality manner.
+
+**Must be comfortable working with large databases / complex schemas.**
+
+Experience with large apps (100+ models) a big plus.
+
+Required skills: Ruby on Rails, Javascript, HTML, MySQL, MongoDB, Haml, jQuery, SQL
+
+Email jobs@castingfrontier.com for more information.
+
 # [JOB] Web Development Instructor at Launch Academy [12/4/2014]
 
 Launch Academy is looking for instructors that are interested in teaching the fundamentals of programming and web development using Ruby and Rails. We offer an intensive, 10-week web development course that focuses on an understanding of how the web works and how to tackle technical challenges.
