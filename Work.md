@@ -10,7 +10,7 @@ So you'd like to post a job to the mailing list? Outstanding! There are four sim
 
 3. **Explain what makes your opening interesting.** The job market for Rails currently is overwhelmingly in the workers' favor. A competent Rails programmer can usually take their pick of several opportunities. What makes yours stand out?
 
-4. **Don't flood the list.** If you don't get applications right away, don't immediately re-post. If you've got a lot of openings, don't post them continually: consider posting a digest of several openings less frequently.
+4. **Don't flood the list.** If you don't get applications right away, don't immediately re-post. If you've got a lot of openings, don't post them continually: post a digest of several openings less frequently.
 
 ## Seeking Developers and Designers
 
