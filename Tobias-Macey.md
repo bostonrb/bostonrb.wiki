@@ -3,7 +3,7 @@ Tobias is a software engineer with a degree in computer engineering. He is comfo
 He has a full-time position and is available for 20-30 hours/week of consulting work as the sole proprietor of Boundless Notions, LLC
 
 More about Tobias:
-[LinkedIn](https://linkedin.com/in/tmacey) | [GitHub](https://github.com/blarghmatey) | [BitBucket](https://bitbucket.org/blarghmatey)
+[LinkedIn](https://linkedin.com/in/tmacey) | [GitHub](https://github.com/blarghmatey) | [BitBucket](https://bitbucket.org/blarghmatey) | [WebSite](http://www.boundlessnotions.com)
 
 tmacey@boundlessnotions.com
 (617) 657-3451
