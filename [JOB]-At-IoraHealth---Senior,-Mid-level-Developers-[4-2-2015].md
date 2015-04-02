@@ -14,19 +14,19 @@ In our primary care practices we needed new technologies and tools that focus on
 * All our users are on Chrome or better :)
 
 ### Our great culture 
-** High retention 
-** Hiring biased toward people who want to improve the world around them.
-** Learning culture
-** Company hackfests where we work on what we think may help our patients or coworkers.
-** Brown bag lunches
-** Always trying new technologies
-** Annual tech conferences
-** Tuition Reimbursement
+* High retention 
+* Hiring biased toward people who want to improve the world around them.
+* Learning culture
+  ** Company hackfests where we work on what we think may help our patients or coworkers.
+  ** Brown bag lunches
+  ** Always trying new technologies
+  ** Annual tech conferences
+  ** Tuition Reimbursement
 * Work on teams with doctors, nurses, health coaches, data scientists, patients. our CFT's have direct, synchronous time directly with the people who use our software.
 * 12 practices across the country - Las Vegas, New York, Boston, Seattle, Phoenix . . . more on the way . . .
-** Engineers visit our primary care practices and see our code being used to care for people;
-** See the amazing care and results;
-** Get ideas about how we can help improve care with great new features.
+  ** Engineers visit our primary care practices and see our code being used to care for people;
+  ** See the amazing care and results;
+  ** Get ideas about how we can help improve care with great new features.
 * All levels. Junior to Senior. Crazy smart and don't have a BA? Talk to us. Advanced in your career and completely bored? We should chat.
 * We recently closed a $28M C round.
 * Plans to open at least 10 practices in the next 12 months.
