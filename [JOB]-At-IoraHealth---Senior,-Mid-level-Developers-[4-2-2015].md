@@ -23,6 +23,9 @@ In our primary care practices we needed new technologies and tools that focus on
   * Annual tech conferences
   * Tuition Reimbursement
 * Work on teams with doctors, nurses, health coaches, data scientists, patients. our CFT's have direct, synchronous time directly with the people who use our software.
+
+### Our Company
+
 * 12 practices across the country - Las Vegas, New York, Boston, Seattle, Phoenix . . . more on the way . . .
   * Engineers visit our primary care practices and see our code being used to care for people;
   * See the amazing care and results;
