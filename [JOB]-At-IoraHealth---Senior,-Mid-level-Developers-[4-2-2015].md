@@ -39,5 +39,3 @@ Read more about how our tech team operates in this blog post “[Bad Medicines](
 [Apply here](http://iorahealth.theresumator.com/apply/jobs?form_id=search_jobs&search=1&q=software+engineer) or email me directly.
 
 We are based in Cambridge but will be moving to Park Street area in a few months.
-
-Will
