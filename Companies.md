@@ -54,6 +54,7 @@ Format is: Company, interesting details, office location
 * [[Troopswap]], online marketplace for the military
 * [[WegoWise]]
 * [[Where.com]], location-based mobile, North End
+* [WeSpire](http://www.wespire.com), Building purposeful organizations, Downtown Boston
 * [[Wowize]]
 * [[Yesware]], email for salespeople (http://yesware.com), South Station
 * [The District Management Council](http://www.dmcouncil.org), Public school district consulting, Downtown Boston
