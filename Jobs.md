@@ -1,3 +1,22 @@
+# [JOB] Full Stack Rails Senior Engineer/Architect [5/11/2015]
+Are you a Powerhouse Full-Stack Engineer looking for the next Billion-Dollar Swing?
+
+We’re a small group backed by some heavyweight investors--the kind who knew enough to jump on the Twitter bandwagon and are ready to do it again. Our product is brand new to the marketplace. It helps small businesses get new customers. It’s guaranteed. And it’s working. 
+If you’ve got a Robin Hood streak and a knack for Ruby and Big Data, we want to hear from you. 
+
+Our team is… Are you one of us?
+Intelligent, with a can-do attitude and the focus needed to make things happen on time.
+Interested in being a part of a small core development team that’s growing fast and building something HUGE and exciting.
+Customer focused and determined to build a product that succeeds in the marketplace 
+
+We’re seeking an engineer with significant web experience and 4+ years of full-stack Ruby on Rails development. It’s an amazing opportunity for someone who’s at the point in their career where they’re ready to build a highly scalable and successful service from early stage through to IPO. Set the architecture, make the tech stack decisions, mentor new developers, and help us grow. 
+
+Email careers@ogwee.com for more information
+
+
+
+
+
 # [JOB] Experienced Rails Dev with UI/UX experience; remote OK [1/19/2015]
 
 Successful company producing software for the entertainment industry seeks Rubyon Rails programmer. Fulltime; remote OK. Availability for conference calls in EST/PST is a must. Our headquarters are in Los Angeles; proximity is also a plus, but not required. Our work is difficult, but highly rewarding and extremely interesting, and we are in a high profile industry with high visibility clients.
