@@ -14,4 +14,4 @@ Candidates should possess some or all of the following:
 * Experience in a fast paced Agile/Scrum environment
 * Familiarity with load performance testing a plus
 
-Please respond with resume, job experience, code sample, references and hourly rate requirements to John Stephens <johns@subtext.org>.
+Please respond with resume, job experience, code sample, references and hourly rate requirements to John Stephens <jobs@subtext.org>.
