@@ -8,4 +8,3 @@ Wyatt is a Ruby on Rails developer who uses his coding skills to [improve the li
 * [Blog](http://techiferous.com)
 * [Github](http://github.com/techiferous)
 * [Twitter](http://twitter.com/techiferous)
-* [WorkingWithRails](http://workingwithrails.com/person/13267-wyatt-greene)
