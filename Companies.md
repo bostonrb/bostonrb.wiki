@@ -49,6 +49,7 @@ Format is: Company, interesting details, office location
 * [[Ravid]], mobile video messaging (http://www.getravid.com)
 * [[RBM Technologies]], SaaS retail collaboration hub, Boston
 * [[ReferralBonus]], match your social network connections to awesome jobs and get paid
+* [[Salsify]], cloud-based product content management and syndication solution. South Station Boston, MA (http://www.salsify.com/careers)
 * [[Savingstar]] Inc., e-coupon grocery savings program tied to users' store loyalty cards, Waltham
 * [[Sermo]], social software for physicians, Kendall Square
 * [[Shareaholic]], reading, sharing and discovery used by over 100K websites, Central Square
