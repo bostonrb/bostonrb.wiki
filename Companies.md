@@ -33,6 +33,7 @@ Format is: Company, interesting details, office location
 * [[Brightcove]]
 * [[BuyWithMe]], group buying
 * [[Carbonrally]], social energy saving game
+* [[CoachUp]], private coaching marketplace
 * [[Constant Contact]], email marketing, Local Deals (Rails, jruby) 
 * [[CS2 Technologies]], risk management software
 * [[emuze]], social media aggregator and content discovery platform (http://www.emuze.com)
