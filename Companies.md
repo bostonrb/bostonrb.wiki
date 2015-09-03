@@ -15,7 +15,6 @@ Format is: Company, interesting details, office location
 * [[McKinsey & Company]], management consulting
 * [Mullen](http://www.mullen.com), Marketing & Advertising, Boston, MA
 * [[Stirling Technologies]], Rails consultancy, Winchester Center
-* [[Terrible Labs]], Ruby on Rails & mobile consultancy, Boston
 * [[thoughtbot]], Rails consultancy, near Boston Common
 * [[Vermonster]], Ruby/Rails (some Python and Perl) consultancy, Post Office Sq. Boston
 * [[Blue State Digital]], a full service new media agency, Fort Point Channel Boston
