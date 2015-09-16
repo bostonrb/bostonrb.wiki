@@ -15,7 +15,7 @@ You must have an aptitude for discovering, applying, and combining existing and 
 * Conduct technology assessments for build / buy / acquire strategy for any components to be included in the solution or products to add to our platform.
 
 
-**Skills and Profile
+**Skills and Profile**
 * 10+ years commercial-grade SaaS software development experience; very strong RoR (but experience with other languages), DB, modern front-end stacks, distributed systems, mobile application development, devOps tools/practices
 * Experience managing a team of 6-10 software engineers on multiple projects, desire to scale your successes to larger teams, positive experience(s) with distributed development.
 * Experience in setting direction, creating and communicating broad plans, prioritizing development activities, driving new product development investments and holding teams accountable to timely and quality delivery
