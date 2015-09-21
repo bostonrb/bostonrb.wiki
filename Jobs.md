@@ -1,3 +1,18 @@
+# [JOB] Entry-level Engineer to develop Core Operational Software for Mission-Driven Organizations [9/21/2015]
+Are you interested in using technology to make the world a better place?  **Annkissam** is a small, growing organization that provides operational and technology consulting to nonprofits in the Boston area and across the country. We are looking to hire a cohort of entry-level full-time software developers who will join our tight-knit team and help us build complex systems using Ruby on Rails.  Experience with Rails is not required, but applicants should have a background in computer science or programming experience. 
+
+The ideal candidate is a quick learner who is creative and a good problem solver, someone who approaches life with curiosity, an individual who is passionate about using technology to help people , someone who is comfortable working autonomously and an individual with strong programming fundamentals.
+
+We require **Honesty , Kindness, and Quality**, an entrepreneurial mindset , excellent communication and analytical skills and a bachelor’s degree.
+
+Nice to have skills, but not required - Ruby on Rails, SQL, *nix scripting, JavaScript, HTML & CSS, Rspec, Git, Apache.
+
+Annkissam offers full health coverage, retirement contribution, paid time off, flexible schedules, profit sharing, and a generous holiday schedule.  Employees can work remotely or in our office stocked with coffee, snacks, and a treadmill desk. Work/life balance is at the core of our culture, and our after-work events calendar is filled with fun events. 
+
+If you are interested in this opportunity, please contact us with a cover letter and resume at careers@annkissam.com. 
+
+
+
 # [JOB] Full Stack Rails Senior Engineer/Architect [5/11/2015]
 Are you a Powerhouse Full-Stack Engineer looking for the next Billion-Dollar Swing?
 
