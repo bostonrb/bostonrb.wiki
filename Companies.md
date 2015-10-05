@@ -22,6 +22,7 @@ Format is: Company, interesting details, office location
 
 * [[3Play Media]], video transcription
 * [[Advanced Energy Economy]], Business association working to make energy secure, clean, and affordable (http://www.aee.net)
+* [[Alignable]], Social network for Local Businesses (http://www.alignable.com/)
 * [[America's Test Kitchen]], digital publishing across web and mobile - (http://www.americastestkitchen.com/)
 * [[Autodesk]], building next generation tools for the Architecture, Engineering and Construction industries.
 * [[Backchannel Media]]
