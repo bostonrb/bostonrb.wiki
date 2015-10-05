@@ -8,7 +8,6 @@ Format is: Company, interesting details, office location
 * [[Big Room Technology]]
 * [[Bocoup]], Javascript consultancy, Fort Point Channel
 * [[Boston Agile Partners]], Ruby/Rails, Agile Development, Kendal Sq, Cambridge, MA
-* [[Cykod]], Ruby/Rails & Javascript/Node consulting, Fort Point
 * [[Digital Brook Technologies]], Ruby/Rails, project management consultancy, Groton, MA
 * [[DockYard]], Web & Mobile consultancy, Boston, MA
 * [echobind](http://echobind.com), Rails & ember.js consultancy, Stow, MA
