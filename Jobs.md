@@ -1,3 +1,54 @@
+# [JOB] Full Stack - Senior Engineer
+
+[Zipcar](www.zipcar.com), the world’s largest car-sharing company, is looking to add new senior talent to our Engineering team.
+
+Today, [Zipcar](www.zipcar.com) provides hundreds of thousands of people with a viable alternative to traditional car ownership, saving them money, time and headaches. Around the world—from coast to coast, across Canada, the UK, and college campuses in between—people are making the decision to live car free and enjoying the convenience and environmental benefits of having “wheels when you want them”.
+
+We’re working to transform [Zipcar](www.zipcar.com) from its ‘startup roots’ into ‘a world-class engineering organization’. We're building a global platform to take the car-sharing and [Zipcar](www.zipcar.com) experience all over the world.
+
+The technology choices we’re standardizing on are:
+
+Native Mobile applications on Android and iOS. Our goal is to launch new functionality on ‘mobile first’ wherever it makes sense.
+Big Data technologies like Hadoop, Cassandra, Apache Spark, Clojure, Haskel, machine learning, etc are going to be core to what we do.
+All back-end services are going to be written in Ruby, Scala or Java. Mobile apps are all native.
+Responsibilities:
+
+Senior member of an agile team focused on delivering components of the next generation Zipcar technology platform.
+Work to achieve engineering quality standards that our members will love and that you and your team will be proud of.
+Responsible for the delivery a series of small, discrete applications leveraging Ruby, Java and/or Scala in a fast-paced, team-focused environment
+Lead the development of applications leveraging traditional and non-traditional data stores, such as Hadoop, Cassandra and others.
+Requirements:
+
+5+ years of experience in Scala/Play, Java, or Ruby development for the web
+Must have experience using non-traditional data stores such as Hadoop, Cassandra or MongoDB.
+The skill and desire to create well-tested software using current tools.
+Experience with SOA, microservice and/or RESTful design patterns
+Experience with applications having 100s to 1000s or more concurrent users.
+Experience building web applications using HTML, CSS, and JavaScript
+The Ideal Candidate Has:
+
+Experience with multiple programming languages, with at least one being JVM-based, such as Java, JRuby or Scala.
+An understanding of Continuous Integration and Continuous Delivery
+Experience in deploying applications using tools such as AWS, Docker, or Cloud Foundry
+Experience using JavaScript frameworks such as Backbone, Ember or Angular
+Experience using data with predictive and other analytic approaches
+Experience deploying and tuning large-scale applications built on top of the JVM
+Exposure to mobile development on iOS or Android
+Experience interfacing with telematics infrastructure and geospatial data
+A commitment to Zipcar’s ideals of sustainable resource sharing and urban mobility
+As a member of the [Zipcar](www.zipcar.com) Team you will receive:
+
+Competitive Compensation
+Competitive Benefits Package
+Free Membership
+Discounts on services, products and much more
+While we appreciate every applicant’s interest, only those under consideration will be contacted. We regret that phone calls will not be accepted.
+
+If you're interested in this opportunity, please apply at [Zipcar Jobvite page](http://app.jobvite.com/m?3CAtPhwg)
+[Zipcar](www.zipcar.com) is an EEO Employer - Minorities / Females / Protected Veterans / Disabled
+
+
+
 # [JOB] Entry-level Engineer to develop Core Operational Software for Mission-Driven Organizations [9/21/2015]
 Are you interested in using technology to make the world a better place?  **[Annkissam](http://annkissam.com)** is a small, growing organization that provides operational and technology consulting to nonprofits in the Boston area and across the country. We are looking to hire a cohort of entry-level full-time software developers who will join our tight-knit team and help us build complex systems using Ruby on Rails.  Experience with Rails is not required, but applicants should have a background in computer science or programming experience. 
 
