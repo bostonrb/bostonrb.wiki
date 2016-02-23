@@ -45,6 +45,7 @@ Discounts on services, products and much more
 While we appreciate every applicant’s interest, only those under consideration will be contacted. We regret that phone calls will not be accepted.
 
 If you're interested in this opportunity, please apply at [Zipcar Jobvite page](http://app.jobvite.com/m?3CAtPhwg)
+
 [Zipcar](www.zipcar.com) is an EEO Employer - Minorities / Females / Protected Veterans / Disabled
 
 
