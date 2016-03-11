@@ -34,3 +34,4 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 
 * [[Margaret Scott]]
 * [[Staphany Park]]
+* [[Lily Barrett|https://www.linkedin.com/in/lilybarrett]]
