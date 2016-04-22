@@ -50,7 +50,7 @@ Flexible work schedule (including telecommuting options) with ability to attend 
 
 *Location: *Greater Boston Area (remote)
 
-To apply, please send cover letter, resume and any additional materials requested above tocareers@aee.net. AEE is an equal opportunity employer.
+To apply, please send cover letter, resume and any additional materials requested above to careers@aee.net. AEE is an equal opportunity employer.
 
 
 
