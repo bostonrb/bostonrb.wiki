@@ -1,6 +1,6 @@
 # [JOB] **Ruby on Rails Software Developer**
 
-Join Advanced Energy Economy (AEE) as we work to make the global energy system more secure, clean, and affordable. Just as the Internet economy transformed society in unexpected ways, the advanced energy economy has the potential to create dramatic new opportunities for economic growth in the U.S. and around the world. In working to create a better business climate for advanced energy, you will have an unprecedented opportunity to work on the cutting edge of energy policy. We are looking for the best and the brightest to join our team.
+Join [Advanced Energy Economy (AEE)](https://www.aee.net/) as we work to make the global energy system more secure, clean, and affordable. Just as the Internet economy transformed society in unexpected ways, the advanced energy economy has the potential to create dramatic new opportunities for economic growth in the U.S. and around the world. In working to create a better business climate for advanced energy, you will have an unprecedented opportunity to work on the cutting edge of energy policy. We are looking for the best and the brightest to join our team.
 
 #### **Description:**
 
