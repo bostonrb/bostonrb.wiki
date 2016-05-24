@@ -13,6 +13,7 @@ Format is: Company, interesting details, office location
 * [echobind](http://echobind.com), Rails & ember.js consultancy, Stow, MA
 * [[McKinsey & Company]], management consulting
 * [Mullen](http://www.mullen.com), Marketing & Advertising, Boston, MA
+* [Prela](http://www.prela.io), Data insights and fast prototyping with Ruby on Rails, iOS and Android, Cambridge, MA
 * [[Stirling Technologies]], Rails consultancy, Winchester Center
 * [[thoughtbot]], Rails consultancy, near Boston Common
 * [[Vermonster]], Ruby/Rails (some Python and Perl) consultancy, Post Office Sq. Boston
