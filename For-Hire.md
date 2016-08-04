@@ -18,6 +18,7 @@ Add yourself to the "Consultancies" or "Freelancers" sections if you're availabl
 * [[Panoptic Development|http://panopticdev.com]]
 * [[thoughtbot]]
 * [[Vermonster]]
+* [[Subvisual]]
 
 ## Freelancers
 
