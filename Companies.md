@@ -54,6 +54,7 @@ Format is: Company, interesting details, office location
 * [[Savingstar]] Inc., e-coupon grocery savings program tied to users' store loyalty cards, Waltham
 * [[Sermo]], social software for physicians, Kendall Square
 * [[Shareaholic]], reading, sharing and discovery used by over 100K websites, Central Square
+* [TaxJar](http://developers.taxjar.com), Sales tax automation for ecommerce. Boston (remote)
 * [[Troopswap]], online marketplace for the military
 * [[WegoWise]]
 * [[Where.com]], location-based mobile, North End
