@@ -1,4 +1,29 @@
 # [JOB] **Ruby on Rails Software Developer**
+[Skillsoft](http://skillsoft.com) is the global leader in eLearning – we train more professionals than any other company in the World, over 400 million learners and currently support more than 6000 customers including half the Fortune 500.
+
+We are currently undertaking the big challenge of reinventing our product and solution by building our next generation SaaS platform from scratch. We believe that our customers deserve the best platform and we are delivering on those needs with the platform you will be working on. Our vision is that technology and product should come together to build the most beautiful product possible.
+
+#### **Description:**
+To succeed in the challenging journey we have set up multiple co-located teams across the globe and are embracing the Spotify agile framework, a Micro Services approach combined with the DevOps model. We have teams of engineers working full time on this new platform and are building another development squad in a new office in downtown Boston– and it’s only the beginning. You will have the chance to work with brilliant people and two of the best development and design firms in the US, Thoughtbot and Bocoup, in addition of working with cutting edge technology such as Ruby, Elixir, Docker, and Kubernetes.
+
+
+We are looking for exceptional Ruby developers to join our team. You will also have the ability to learn new technology such as Elixir which some of our members are already using. Our Ruby developers are building Backend services and lots of API! You will work jointly with Frontend developers, an Architect and DevOps to form an autonomous development squad and be fully in charge of one piece of the product.
+
+#### **Desired Experience:**
+ - Minimum of 3+ years of experience in Web Development – primarily on backend
+ - Strong skills in Ruby with good knowledge of its Design Pattern
+ - Demonstrated ability to ship code in production
+ - Passionate, curious and open to new ideas
+ - Experience in Testing frameworks (Rspec, Capybara, Webmock, etc) and mocking API
+ - Experience with code versioning tools, preferably Git (Github, Gitlab, etc) and the feature branch workflow
+ - Experience working in an Agile/Scrum environment
+ - Proven experience learning new concepts and technology quickly
+
+http://www.hirebridge.com/jobseeker2/viewdetail3.asp?joblistid=402707&come=&bid=3&page=2&logo=yes&s=7d0ee5f5-a189-4dfa-bdea-ff7087fa18c7&cid=6554&acceptShift=0
+
+
+
+# [JOB] **Ruby on Rails Software Developer**
 
 Join [Advanced Energy Economy (AEE)](https://www.aee.net/) as we work to make the global energy system more secure, clean, and affordable. Just as the Internet economy transformed society in unexpected ways, the advanced energy economy has the potential to create dramatic new opportunities for economic growth in the U.S. and around the world. In working to create a better business climate for advanced energy, you will have an unprecedented opportunity to work on the cutting edge of energy policy. We are looking for the best and the brightest to join our team.
 
