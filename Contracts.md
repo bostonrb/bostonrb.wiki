@@ -1,5 +1,19 @@
 The following people/organizations have work they would like to contract out to Boston Rubyists. Contact them however they specify. Please make sure to DATE the listing.
 
+## Full Stack RoR Developer for ongoing work  (Boston, MA - Financial District)
+
+We’re looking for a mid to senior level RoR full stack developer for ongoing development work on an existing application.
+
+We are a privately funded software company in the ecommerce space. We have been profitable and in business for several years now. Our application has an existing code and user base. We have a full time developer but are looking to increase our development capacity. Work includes any where from small bug fixes to new feature development.
+
+We’re looking for someone who is experienced with Ruby on Rails and can be up and running quickly. Work ranges from front end UI, server side/back end and database performance. Front end is based on Bootstrap and uses some jQuery. Backend application servers are processing jobs via Resque. Also, you should be familiar with git and capistrano (or similar).
+
+We would like work to begin right away. To get started we’re looking for a commitment of 2 part-time days per week onsite at our Boston office (53 State St). We are looking for someone who is available sometime between Monday - Friday during 9-5 hours. If all goes well overtime we can increase hours up to full-time. Also, the same goes for working in the office, to start work would be onsite but if it goes well we have flexibility for some remote work.
+
+Finally, this is a fast based but casual environment. We are also developers and our goal is to give you the opportunity to do your best work. We’re not into long meetings, red tape or unreasonable deadlines. If you like to work, develop great software and built things please contact [Charles](mailto:charles@sparkshipping.com) - Thanks!
+
+Posted 10/24/2016
+
 ## RoR Developer needed for a 2 month contract to work on data collection app (Providence, RI)
 
 Looking for an experienced developer interested in a 2 month part-time contract to help us finish our web application for a September launch. Work can be completed remotely, but some in-person meetings are required. 3 full days a week minimum availability between now and September. Compensation negotiable based on experience and availability. Please contact Stephanie at stephanie@mymetryx.com.
