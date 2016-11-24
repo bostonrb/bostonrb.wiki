@@ -22,62 +22,53 @@ We are looking for exceptional Ruby developers to join our team. You will also h
 http://www.hirebridge.com/jobseeker2/viewdetail3.asp?joblistid=402707&come=&bid=3&page=2&logo=yes&s=7d0ee5f5-a189-4dfa-bdea-ff7087fa18c7&cid=6554&acceptShift=0
 
 
+# [JOB] **Ruby on Rails Software Developer (Applications due 12/5/2016)**
 
-# [JOB] **Ruby on Rails Software Developer**
+Join Advanced Energy Economy (AEE) as we work to make the global energy system more secure, clean, and affordable. Just as the Internet economy transformed society in unexpected ways, the advanced energy economy has the potential to create dramatic new opportunities for economic growth in the U.S. and around the world. In working to create a better business climate for advanced energy, you will have an unprecedented opportunity to work on the cutting edge of energy policy. We are looking for the best and the brightest to join our team.
 
-Join [Advanced Energy Economy (AEE)](https://www.aee.net/) as we work to make the global energy system more secure, clean, and affordable. Just as the Internet economy transformed society in unexpected ways, the advanced energy economy has the potential to create dramatic new opportunities for economic growth in the U.S. and around the world. In working to create a better business climate for advanced energy, you will have an unprecedented opportunity to work on the cutting edge of energy policy. We are looking for the best and the brightest to join our team.
+####Description:
+We are looking for a Ruby on Rails developer to join our small but growing agile (Scrum) development team.
 
-#### **Description:**
+You’ll work on a variety of web projects, from implementing interactive front-ends to designing and building back-end solutions. Working closely with our Vice President of Product Development and Senior Software Architect, you will contribute to our [PowerSuite policy platform](http://powersuite.aee.net) that includes a data store larger than the English Wikipedia, a state of the art data pipeline stretching from a Python based scraping engine to a Ruby on Rails front end application, an Elasticsearch full text search service and integrations with both Microsoft Azure's and AWS' machine learning services.
 
-We are looking for a Ruby on Rails developer to join our small but growing development team. You’ll work on a variety of web projects, from implementing interactive front-ends to designing and building back-end solutions. Working closely with our Director of Engineering and Senior Developer, you will be directly involved in managing a document data store larger than the English Wikipedia and a state of the art data pipeline stretching from a Python based scraping engine to a Ruby on Rails front end application and an Elasticsearch full text search service.
+PowerSuite allows [our customers](http://aee.net/members) (such as, but not limited to: Opower, Apple, Microsoft, GE, SolarCity and EnerNOC) to identify and manage energy policy risks and opportunities across the country.
 
-#### **Experience:**
+Our development team is distributed across the Greater Boston Area and **we are committed to working from our local Boston office at least once a week for retrospective and sprint planning sessions but enjoy flexible remote work the rest of the week.**
 
+####Experience:
 * Bachelor's degree in Computer Science or equivalent industry experience
-
 * Minimum 2 years experience with Ruby on Rails in a production environment or coding bootcamp equivalent
-
-* Excellent knowledge of Javascript, HTML, CSS
-
+* Agile (Scrum, weekly sprints) and Test Driven Development
+* Excellent knowledge of Ruby on Rails, Javascript, HTML and CSS
 * Git version control
 
-* Agile (weekly iterations) and Test Driven Development
-
-#### **Ability to:**
-
+####Ability to:
 * Work with our development team and other internal and external customers in a fast-paced deadline-oriented environment
-
 * Communicate clearly with other members of the team, both internal and external, and work on multiple projects under light supervision
 
-#### **Additional Desirable Qualifications:**
-
-* While your core responsibilites will center around Ruby on Rails, experience with other languages (Python, Objective-C), technologies (MongoDB, jQuery, Bootstrap.js, Backbone.js, Underscore.js, Elastic) and platforms (HubSpot, Salesforce) is a big bonus. In general we prefer Ruby on Rails but we encourage use of new technologies if they help to uniquely solve a problem.
-
+####Additional Desirable Qualifications:
+* Experience working with a geographically dispersed team
+* Experience in the Advanced or Clean Energy public or private sectors
+* Passion for AEE’s mission of moving the world to a secure, clean, affordable energy future
+* While your core responsibilities will center around Ruby on Rails, experience with other languages (Python, Objective-C), technologies (Elasticsearch, jQuery, Bootstrap.js, React.js) and platforms (HubSpot, Salesforce) is a big bonus. In general we prefer Ruby on Rails but we encourage use of new technologies if they help to uniquely solve a problem.
 * Experience building supervised and unsupervised machine learning (ML) models with applications in areas such as document classification and sentiment analysis
-
-* Experience and interest in visualization technologies such as Kibana, machine learned services like AWS Prediction API, and statistical data analysis experience such as (R) will be especially desireable
-
+* Experience and interest in visualization technologies such as Kibana, machine learning services like AWS Prediction API, and statistical data analysis experience such as (R) will be especially desirable
 * Experience deploying applications to Heroku and/or AWS
 
-* Experience working with a geographically dispersed team
-
-* Passion for AEE’s mission of moving the world to a secure, clean, affordable energy future
-
-#### **Compensation:**
-
+####Compensation:
 AEE pays competitive salaries, which are dependent on individual experience.
 
-#### **Benefits:**
-
+####Benefits:
 Flexible work schedule (including telecommuting options) with ability to attend sprint planning/design days at least one day a week in Boston area, generous health insurance plans from which to choose, a 401(k) plan with an employer contribution, and the availability of an annual performance-based bonus.
 
-*Job type: *Full-time
+###Special Application Instructions:
+To apply, you must submit:
 
-*Location: *Greater Boston Area (remote)
-
-To apply, please send cover letter, resume and any additional materials requested above to careers@aee.net. AEE is an equal opportunity employer.
-
-
+* Your resume
+* A cover letter explaining:
+* Why you are interested in the position
+* Why you are a great fit for the job
+* What makes you a stand out candidate
 
 # [JOB] Full Stack - Senior Engineer
 
