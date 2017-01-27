@@ -39,6 +39,7 @@ Format is: Company, interesting details, office location
 * [[emuze]], social media aggregator and content discovery platform (http://www.emuze.com)
 * [[Fashion Project]], the industry leader in online clothing donation, Design Center (https://www.fashionproject.com)
 * [[Fundraise.com]], online fundraising
+* [Good & Co Labs Inc](https://good.co/corporate/careers/), personality and culture fit assessment.
 * [[H Engage]], Back Bay Boston (http://hengage.com)
 * [[Iora Health]], Kendall Square (http://iorahealth.com)
 * [[LevelUp]], pay with your phone, Government Center
