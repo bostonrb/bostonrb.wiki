@@ -18,7 +18,7 @@ Format is: Company, interesting details, office location
 * [[thoughtbot]], Rails consultancy, near Boston Common
 * [[Vermonster]], Ruby/Rails (some Python and Perl) consultancy, Post Office Sq. Boston
 * [[Blue State Digital]], a full service new media agency, Fort Point Channel Boston
-* [[IQ Giant]], rails consultancy, Boston, MA
+* [IQ Giant](http://iqgiantconsulting.com/), rails consultancy, Boston, MA
 
 ## Product companies
 
