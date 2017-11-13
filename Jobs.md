@@ -1,3 +1,34 @@
+# [JOB] **Senior Full-Stack Engineer @ Wellframe, 07/26/2017** . 
+
+As a software engineer on the platform team at Wellframe you'll be responsible for building APIs and fundamental services that enable our state-based clinical care plans. We’re a passionate team dedicated to providing core capabilities that the front-end, mobile, and clinical teams can build upon. We're looking for an experienced engineer with a strong sense of ownership to help build out our vision of a new generation of mobile health care delivery.  
+
+Example projects you’ll work on:  
+
+- Develop next generation capabilities for care delivery by combining clinical medicine, machine learning, and mobile technology. 
+- Develop a dashboard for care managers that prioritizes patient follow-up based on rich data analysis of user activity patterns, clinical protocols and behavior anomalies.
+- Deliver personalized tasks and content to patients based on clinical disease treatment protocols, as well as user engagement / adherence, to maximize clinical outcomes.
+- Abstract away integrations with customer enterprise back-office systems, electronic medical records, pharmacy data, patient subscriber and claims information.  
+
+Our ideal candidate:  
+
+- B.S. or M.S. degree in Computer Science, Computer Engineering, or closely related field of study.  
+- At least 3 years of development experience building SaaS or cloud-based commercial software products.
+- Experienced with backend web frameworks such as Ruby on Rails (or Django, Play, etc.).
+- Proficient with a modern scripting language such as Ruby or Python.
+- Makes good trade-offs for core design and API decisions — knows when to stick to convention, but also when to break it.
+- Excellent communicator, comfortable explaining technical problems and plans in person and in writing.
+- Values the difference between good code and correct code, and cares about test-driven development without dogma.
+- Thrives on diverse technical challenges — our system integrates a wide variety of healthcare and other technologies.
+- Works effectively in fast-paced, agile startup environment, and finds fulfillment delivering innovative solutions. 
+
+Tools we use include:
+- Ruby on Rails, Python, React, ES6, MySQL.
+- Spark, Scala, Cassandra, Elastic Search.
+- Amazon Web Services. 
+
+Click here to apply: https://jobs.lever.co/wellframe/0a1b7685-27bc-4650-b333-c931344ad082  
+
+
 # [JOB] **Ruby on Rails Software Engineer, 07/26/2017**
 [Sober Grid](https://www.sobergrid.com/) is building a living laboratory for scientifically validating exercises to maintain sobriety. Working with world class medical researchers to build a clinical researcher interface for designing and promoting sobriety treatment exercises to be delivered to real patients. Sober Grid is seeking an experienced software engineer with at least 2 years experience building production applications. A bachelors in computer science, physical science or engineering is required. While the project is a RoR, experience with Ruby on Rails is a plus but not required. Understanding of the scientific method and statistical significance in experiments is a strong plus.
 Contact Chris at chris@sobergrid.com
