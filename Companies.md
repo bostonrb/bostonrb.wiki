@@ -50,7 +50,7 @@ Format is: Company, interesting details, office location
 * [[MyPunchBowl]], event scheduling
 * [[Outlearn]], publishing platform for great software developer learning content, South Station Boston (http://www.outlearn.com/)
 * [[PatientsLikeMe]]
-* [[PillPack]], online pharmacy for people managing multiple medications, Somerville (https://www.pillpack.com/careers)
+* [PillPack](https://www.pillpack.com/careers), online pharmacy for people managing multiple medications, Somerville
 * [[Ravid]], mobile video messaging (http://www.getravid.com)
 * [[RBM Technologies]], SaaS retail collaboration hub, Boston
 * [[ReferralBonus]], match your social network connections to awesome jobs and get paid
