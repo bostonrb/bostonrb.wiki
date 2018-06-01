@@ -7,3 +7,5 @@ Full-stack Ruby on Rails developer
 * Compensation amount and form to be negotiated
 * Hourly rate or monthly stipend based on experience, including equity compensation
 * Candidate may have varying degree of experience, but minimum of 4-5 years preferred. Less experienced, but passionate engineers would be considered
+
+Contact to discuss the opportunity:  yourcaddy@openrounds.com
